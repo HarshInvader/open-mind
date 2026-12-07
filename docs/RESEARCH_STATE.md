@@ -1138,3 +1138,7 @@ Full list: `experiments/rules/round23_draft.md`. Gates are checked by arithmetic
 3. **ORIGINAL:** in ds006171, is a stimulus that will be seen coded better at 100–162 ms, or only from 162 ms? Runs only if #2 does not return slow-state. Power 0.85.
 4. **ORIGINAL:** in Sergent 2021, at a matched sound level, is the 100–250 ms response larger when the sound is heard? Power 0.7.
 - Next: build #1, with its label-free kill test first. Round 22 #4 is being built in parallel.
+- **Round 23 #1 (false_alarm_late): sealed (3f4a7f0) and run once. Result: STIMULUS-BOUND (narrow sense).**
+  - Late D on no-sound trials, rated ≥ 1 vs 0, is +0.046 [−0.055, 0.148] (N 17).
+  - Dose check (≥ 3 vs 0) is +0.158 [−0.018, 0.334]. Its upper bound is ≥ 0.27, so the pre-stated rule says this is not read against report-bound.
+  - A seal slip was caught by the guard: zsh did not split the file list, f026300 had a malformed HASHES line, and no run happened. It was fixed in 3f4a7f0.

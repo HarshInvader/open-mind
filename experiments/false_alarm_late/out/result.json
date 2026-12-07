@@ -1,0 +1,182 @@
+{
+ "verdict": "STIMULUS-BOUND",
+ "D_late": {
+  "mean": 0.046194314939370186,
+  "se": 0.047525443746136715,
+  "lo": -0.055466486833391525,
+  "hi": 0.1478551167121319,
+  "n": 17,
+  "n_eff": 15.409563882816272
+ },
+ "bounds": [
+  0.08,
+  0.2
+ ],
+ "window_ms": [
+  250.0,
+  600.0
+ ],
+ "n_eligible": 17,
+ "per_subject": {
+  "S1": {
+   "D": -0.23588470053704985,
+   "weight": 29.077380952380953,
+   "n": 138,
+   "n_rep": 51,
+   "n_zero": 87,
+   "n_dose": 28
+  },
+  "S2": {
+   "D": -0.1551133072684617,
+   "weight": 25.80595238095238,
+   "n": 142,
+   "n_rep": 41,
+   "n_zero": 101,
+   "n_dose": 19
+  },
+  "S3": {
+   "D": 0.057062264471902706,
+   "weight": 26.660714285714292,
+   "n": 156,
+   "n_rep": 42,
+   "n_zero": 114,
+   "n_dose": 10
+  },
+  "S5": {
+   "D": 0.021518867879418965,
+   "weight": 28.72142857142857,
+   "n": 149,
+   "n_rep": 70,
+   "n_zero": 79,
+   "n_dose": 17
+  },
+  "S6": {
+   "D": 0.315762460200739,
+   "weight": 17.327380952380953,
+   "n": 148,
+   "n_rep": 28,
+   "n_zero": 120,
+   "n_dose": 8
+  },
+  "S7": {
+   "D": -0.03038260999193597,
+   "weight": 18.160714285714285,
+   "n": 151,
+   "n_rep": 48,
+   "n_zero": 103,
+   "n_dose": 2
+  },
+  "S8": {
+   "D": -0.09637959523882446,
+   "weight": 30.05595238095238,
+   "n": 140,
+   "n_rep": 77,
+   "n_zero": 63,
+   "n_dose": 26
+  },
+  "S9": {
+   "D": 0.1939754560540115,
+   "weight": 30.25,
+   "n": 156,
+   "n_rep": 79,
+   "n_zero": 77,
+   "n_dose": 39
+  },
+  "S10": {
+   "D": 0.27248034261471654,
+   "weight": 27.714285714285715,
+   "n": 152,
+   "n_rep": 49,
+   "n_zero": 103,
+   "n_dose": 11
+  },
+  "S12": {
+   "D": -0.002507488005987399,
+   "weight": 32.86071428571428,
+   "n": 151,
+   "n_rep": 58,
+   "n_zero": 93,
+   "n_dose": 16
+  },
+  "S13": {
+   "D": 0.08137719157317305,
+   "weight": 19.51190476190476,
+   "n": 145,
+   "n_rep": 39,
+   "n_zero": 106,
+   "n_dose": 6
+  },
+  "S14": {
+   "D": -0.36174699146526723,
+   "weight": 9.56547619047619,
+   "n": 154,
+   "n_rep": 12,
+   "n_zero": 142,
+   "n_dose": 5
+  },
+  "S15": {
+   "D": 0.23467741818966212,
+   "weight": 9.297619047619047,
+   "n": 153,
+   "n_rep": 12,
+   "n_zero": 141,
+   "n_dose": 8
+  },
+  "S17": {
+   "D": 0.09452569913188456,
+   "weight": 19.31547619047619,
+   "n": 155,
+   "n_rep": 32,
+   "n_zero": 123,
+   "n_dose": 16
+  },
+  "S18": {
+   "D": -0.00022895512827980145,
+   "weight": 29.75,
+   "n": 160,
+   "n_rep": 58,
+   "n_zero": 102,
+   "n_dose": 15
+  },
+  "S19": {
+   "D": -0.15963790276882062,
+   "weight": 14.607142857142858,
+   "n": 156,
+   "n_rep": 21,
+   "n_zero": 135,
+   "n_dose": 4
+  },
+  "S20": {
+   "D": 0.3620185481274266,
+   "weight": 33.55357142857143,
+   "n": 158,
+   "n_rep": 59,
+   "n_zero": 99,
+   "n_dose": 11
+  }
+ },
+ "secondary_early_100_250": {
+  "mean": 0.02275244267135178,
+  "se": 0.06048891702839406,
+  "lo": -0.10663828614162164,
+  "hi": 0.1521431714843252,
+  "n": 17,
+  "n_eff": 15.409563882816272
+ },
+ "dose_check_ge3_vs_0": {
+  "mean": 0.15810782024688164,
+  "se": 0.08040603115789297,
+  "lo": -0.01825970426422513,
+  "hi": 0.3344753447579884,
+  "n": 15,
+  "n_eff": 12.318099851938419
+ },
+ "sha": {
+  "experiments/false_alarm_late/DESIGN.md": "5db8be1ade15dc0b298499fb50594b0d511951ca2eb02c59f8a72f60c9faf7b6",
+  "experiments/false_alarm_late/run.py": "182a755f73a4e6f5099a75f1d28a6dc8e14d423c6ad58f5f9c3a78a4a74615cf",
+  "experiments/false_alarm_late/killtest.py": "7459dc406ce048189b9867eafbc3b1b3e41275eb19a3c24d3e24542037e781e3",
+  "experiments/false_alarm_late/out/killtest.json": "fdbc51a1bc4b1f57e27a9a78dfab9c682175af60dadfed257b252f2c4bc4a3b6",
+  "experiments/false_alarm_late/inputs_manifest.txt": "3d8cad6af9a0e243bbd2b9ffb0ee704014048df524a2f103840f1111a949ae14"
+ },
+ "reading": "Verdict = the call on D_late alone (DESIGN.md 5, 8). REPORT-BOUND does not separate experience from decision. STIMULUS-BOUND bounds D (locked to nominal onset) below 0.20; a true D up to about 0.10 gives it, so it does not show the late pattern is absent or needs a sound (read against report-bound only if the dose-check upper bound < 0.27)."
+}
