@@ -1,0 +1,7 @@
+D 0.00 (null world): estimate +0.000 (SD 0.028, mean SE 0.028) {'ABOVE-0': 0.03, 'BELOW-0.08': 0.751, 'ABOVE-0-BELOW-0.08': 0.001, 'UNRESOLVED': 0.218, 'INVALID': 0.0} {'lower bound > 0': 0.031, 'upper bound < 0.08': 0.752}  [6 s]
+D 0.08: estimate +0.081 (SD 0.027, mean SE 0.028) {'ABOVE-0': 0.774, 'BELOW-0.08': 0.018, 'ABOVE-0-BELOW-0.08': 0.003, 'UNRESOLVED': 0.205, 'INVALID': 0.0} {'lower bound > 0': 0.777, 'upper bound < 0.08': 0.021}  [12 s]
+D 0.12: estimate +0.121 (SD 0.028, mean SE 0.027) {'ABOVE-0': 0.987, 'BELOW-0.08': 0.0, 'ABOVE-0-BELOW-0.08': 0.0, 'UNRESOLVED': 0.013, 'INVALID': 0.0} {'lower bound > 0': 0.987, 'upper bound < 0.08': 0.0}  [18 s]
+G1: lower bound > 0 at D = 0.00: 0.031 (<= 0.07) -> PASS
+G2: upper bound < 0.08 at D = 0.00: 0.752 (>= 0.8) -> FAIL
+G3: lower bound > 0 at D = 0.12: 0.987 (>= 0.8) -> PASS
+KILL TEST FAIL

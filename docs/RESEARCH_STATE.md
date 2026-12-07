@@ -1150,3 +1150,4 @@ Full list: `experiments/rules/round23_draft.md`. Gates are checked by arithmetic
 - **Round 23 #3 (first_response): sealed (faf9498) and run once. Result: FIRST-PASS, with no tags.**
   - D1 (W1, true about 119–166 ms) is +0.090 [0.054, 0.126]; D2 is +0.094; W0 control +0.006 (N 29).
   - **General caveat found by the review:** all 64 Hz `prep_tg` epochs lag their time labels by about 6.8 ms. This applies to round 21 #1, round 23 #2 and round 23 #3; window labels there are nominal.
+- **Round 23 #4 (early_heard) DROPPED at its kill test.** In the no-effect world, the upper bound fell below 0.08 in only 0.752 of runs (gate ≥ 0.80). The other gates passed. No re-cut. Round 23 is now spent: #1 STIMULUS-BOUND (narrow), #2 TRIAL-SPECIFIC, #3 FIRST-PASS, #4 dropped.
