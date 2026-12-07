@@ -1,3 +1,5 @@
+**STATUS: DROPPED before sealing (2026-12-07T19:50Z). The J reference cannot be built at real SNR (see the diagnosis at the end). No seen/unseen label was read; no re-cut.**
+
 # Round 20 #3 (AUDIT): does the late TG "square" survive a trial-latency-jitter null on real data? (DESIGN DRAFT, not sealed)
 
 Status: draft, 2026-12-08. Data: ds006171 no-cue task only (CC0, on disk, no hold). No seen/unseen answer (codes 124/125) has been read for this study. `prep_tg.py` and `killtest.py` exist as drafts; `run.py` is not written.
@@ -128,3 +130,8 @@ SQ, D, r_split are defined in section 3.
   - Smoke (3 subjects, 4 halvings, 2 runs per world): runs end to end in 13 s; nothing can be read from 3 subjects.
   - Direction check with an oversized plant (10 µV, no between-subject spread, 24 subjects, 4 halvings, 2 runs per world): S world D = −0.02 and −0.26 (called SURVIVES both times). J world D = 0.66 [0.50, 0.82] and 0.14 [0.05, 0.83]; other amplitude variants 0.59–0.69 with lower bounds 0.44–0.55 (INCONCLUSIVE both times). r_split 0.21–0.24 in J, 0.03–0.05 in S.
   - Reading: the direction is right, but a true J world gives D near 0.6, not 1, even at three times the planted amplitude: the J reference sharpens more than the planted J world does (G 1.6–1.8 against 1.4). One run also had a subject-level G ratio large enough to move the group value (G_J 4.78). As written, the J requirement (≥ 0.80 called JITTER at a lower bound of 0.67) is unlikely to be met. The cause is not yet identified.
+- **J-world bias diagnosed (2026-12-08, label-free, 24 subjects, 3 halvings; scripts were scratch, `killtest.py` unchanged).** An oracle J reference (true topography, true latency law, true amplitude, same unseen-A noise) was compared with the built one.
+  - (a) The built J reference does not match the planted world. Its latency SD is about 185–220 ms against 64 ms, with about 40% of the weight outside 300–600 ms, and its topography norm is 1.4 times the true one at 10 µV. The non-negative deconvolution fits noise in the training-fold difference wave. A whitened (LDA) projection with a 3-sample topography did not change this (latency SD 185 ms).
+  - (b) At 10 µV the oracle works: G observed 1.42, S reference 0.83, oracle J 1.34 (D 1.16); built J reference 1.7–1.8 (D 0.59–0.66). At 3.2 µV the oracle J reference sharpens no more than the S reference (G 0.75 ± 0.06 against 0.91 ± 0.02 in the J world; 0.90 against 0.90 in the S world), while the built J reference still gives 1.8–2.0 from its noise.
+  - (c) No indexing or scaling fault found: observed and reference sets share trial counts, folds, filter and low-pass, and observed equals oracle within error at 10 µV.
+  - Reading: at the sourced amplitude (itself an upper bound) Woody alignment on held-out trials cannot separate a brief jittered component from a sustained one, even with perfect references. The limit is single-trial SNR, not a code fault.

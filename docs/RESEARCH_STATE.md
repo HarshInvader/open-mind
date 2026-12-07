@@ -907,3 +907,11 @@ Ranked list. All four use data already on disk. Novelty is unverified until a ci
   3. checking whether the screen delay runs from Gabor onset or offset;
   4. a citation check (Vidaurre 2019, Hutchinson 2026).
 - **Cohen hold:** item 4 and round 20 #1 are publishable from 2026-12-08 (no reuse reply seen). They will be published at 00:00Z UTC.
+- **Item 2 complete (e3ae13d):** R1 3-model replication PASS (6/6 windows); sealed 5-model result UNRESOLVED (tier 2, low power). Puzzle (a), a stronger window-averaged signal, explains it in part. No heavy tails or separated high states.
+- **Round 20 #3 (TG square vs latency jitter): DROPPED before sealing.**
+  - The label-free report-screen check worked: catch-trial VEP at 409 ms, screen onset about 300–330 ms.
+  - Fable's diagnosis is the blocker. At the real P3b size (3.2 µV, itself an upper bound), the J reference cannot be built. Deconvolving the noisy training-fold wave gives a latency SD of 185–220 ms (true 64 ms), and Woody alignment recovers no more sharpening than the S reference does. With a 10 µV plant the oracle reference works but the buildable one does not (J world D 0.59).
+  - The method is blind at this SNR, so the study is dropped with no re-cut. No seen/unseen label was read.
+- **Ranked list now:**
+  1. Publish item 4 and round 20 #1 at 2026-12-08T00:00Z (Cohen hold ends).
+  2. Fable round 21: new candidates. Round 20 #2 needs a blind author, because this thread knows item 4's outcome. Round 20 #4 (prestimulus alpha → early gain) has dense prior art and is a likely drop.
