@@ -1130,3 +1130,11 @@ Four studies, all on ds006171 (CC0) files already on disk; zero download. Mix: 3
   - The builder's own pre-run gate failed: REVERSED in the null world 0.073, against ≤ 0.05.
   - Drop on fail, no re-cut. Round 22 #3 was dropped with #1.
   - Next: round 22 #4 (next-trial same-place priming, behaviour only; kill test only, drop if detection at 3 points < 0.80), with Fable round 23 planned in parallel.
+
+### Fable round 23 (2026-12-07 ~22:50Z)
+Full list: `experiments/rules/round23_draft.md`. Gates are checked by arithmetic against their null worlds; false-call limits are ≤ 0.07, against an expected 0.025.
+1. **ORIGINAL, top pick:** in Sergent 2021, on no-sound trials, is the late (250–600 ms) decoder output higher when audibility is rated ≥ 1 than when it is rated 0? Calls: report-bound or stimulus-bound. Power 0.92; score 2.4.
+2. **AUDIT:** in ds006171, is round 21 #1's early seen advantage at "matched contrast" a slow-state effect created by the staircase? Power 0.95; score 1.7.
+3. **ORIGINAL:** in ds006171, is a stimulus that will be seen coded better at 100–162 ms, or only from 162 ms? Runs only if #2 does not return slow-state. Power 0.85.
+4. **ORIGINAL:** in Sergent 2021, at a matched sound level, is the 100–250 ms response larger when the sound is heard? Power 0.7.
+- Next: build #1, with its label-free kill test first. Round 22 #4 is being built in parallel.
