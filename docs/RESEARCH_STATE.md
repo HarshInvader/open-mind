@@ -915,3 +915,84 @@ Ranked list. All four use data already on disk. Novelty is unverified until a ci
 - **Ranked list now:**
   1. Publish item 4 and round 20 #1 at 2026-12-08T00:00Z (Cohen hold ends).
   2. Fable round 21: new candidates. Round 20 #2 needs a blind author, because this thread knows item 4's outcome. Round 20 #4 (prestimulus alpha → early gain) has dense prior art and is a likely drop.
+
+### Fable round 21 (2026-12-07)
+Five studies, all on data already on disk; zero download. Mix: 4 original (#1 is a replication with a new control) and 1 audit. Ranked by value × power ÷ hours. Prior art is from web-search summaries only: **unverified** until full texts are read. No seen/unseen answer was read for this plan.
+
+**Planner's label-free anchors (throwaway, 30 of 35 ds006171 subjects with ≥ 100 kept Gabor trials; stimulus code, side and merged response time only):**
+- Left-vs-right Gabor decoding on all Gabor trials (20 PCA components, shrinkage LDA, 5-fold, 62 ms bins):
+
+  | Channels | AUC 100–250 ms | AUC 300–600 ms |
+  |---|---|---|
+  | All 128 | 0.577 (dz 1.10) | 0.545 (dz 1.15) |
+  | 37 posterior | 0.576 (dz 0.91) | 0.525 (dz 0.52) |
+  | 38 frontal | 0.521 (dz 0.47) | 0.519 (dz 0.43) |
+
+- Pz single-trial SD over 320–600 ms: 7.4 µV. Log response-time SD: 0.21 (Gabor), 0.22 (catch).
+- Five subjects keep under 25 Gabor trials in the `tg_jitter_audit` prep (sub-01, 09, 19, 24, 29), so the usable n is 30.
+
+**Round 20 #2 (ds006171-trained decoder on Cohen no-report): DROPPED. It cannot be made blind-safe at a sensible cost.**
+- Item 4 and round 20 #1 are published from 2026-12-08, so no author with repo or site access is blind. A fresh agent given only a frozen spec could fix the analysis choices, but the choice to run it, and its reading, would still be made by a thread that knows both outcomes.
+- It also fails on power, whatever the blinding. The ds006171 early signal is weak (round 20 #1's label-free planted gate: early detection 0.30 if the Gabor VAN is local to the posterior ROI). The late signal is report-stage (screen at 300–330 ms). The Cohen target, face vs mask-only, cannot separate awareness from stimulus residue.
+- It may be run only as a labelled descriptive appendix to round 20 #1.
+
+**Ranked list**
+
+1. **ORIGINAL (replication with a new control), TOP PICK: is the stimulus's location still coded late only when it is seen?**
+   - **Question:** in ds006171, does left-vs-right Gabor decoding at 300–600 ms differ between seen and unseen trials at matched contrast?
+   - **Data:** ds006171 no-cue task (CC0), raw BDFs on disk, 30 subjects. The answer positions are randomised and independent of Gabor side, so the report screen cannot create a side code.
+   - **Rivals (stated first):** (a) late location code only when seen (broadcast, or attention moving to the detected location; not separable here, named together); (b) the code persists whether or not it is reported (unconscious maintenance, King 2016); (c) ocular: gaze drifts to the Gabor side (live: frontal-only late AUC is 0.519); (d) amplitude scaling: seen trials decode better everywhere, so the 100–250 ms window is the control and the test is the window × awareness interaction.
+   - **Both outcomes:** SEEN-ONLY contradicts generic unconscious maintenance in a dataset where unseen orientation is at chance. PERSISTS shows stimulus information outliving the report, and with #2 it would dissociate content from the late positivity.
+   - **Kill test (label-free):** pseudo-seen at each subject's real count. Equal world: "no difference" in ≥ 95%. Seen-only world: late segments swapped across sides within pseudo-unseen trials, detection ≥ 0.80. Ocular gate: HEOG-only decoding, and posterior decoding after HEOG regression, must leave the late AUC above 0.5.
+   - **Estimated power at real size:** seen-only predicts seen − unseen of about 0.053 AUC on posterior channels against a group SE of about 0.018 (z 3.0, power about 0.85), and about 0.096 on all channels (z > 5). A half-strength unseen code: about 0.4. Chance the ocular gate passes: about 0.6 (posterior late dz is only 0.52).
+   - **Prior art (unverified):** Salti 2015 (location decoding; seen > unseen from 270 ms; unseen-correct decodable to 800 ms) and King 2016 (unseen orientation maintained) did this with MEG and masks. No search hit used an unmasked Gabor at matched contrast, or raised the ocular rival for awareness decoding.
+   - **Value 7, about 3.5 h (0.7 h if the gate fails). Score 1.5.**
+
+2. **ORIGINAL: does the late seen-trial positivity depend on what happened on the previous trial?**
+   - **Question:** on seen trials in ds006171, is the 320–600 ms Pz positivity larger after an unseen or absent run than after a seen trial?
+   - **Data:** ds006171 (CC0) epochs in `tg_jitter_audit/out/prep` plus the events files. Secondary: Cohen SOA-50 report epochs with the previous trial's SOA and answer from the marker files (derived statistics only).
+   - **Rivals:** (a) fixed ignition signature: no history effect, within ±25%; (b) context updating or surprise: larger after unseen runs, growing with run length; (c) slow state drift with graded selection: larger after seen; (d) staircase: contrast falls after a seen trial, so contrast is a covariate and history is taken within hemifield. Answer positions are randomised, so response repetition is not a rival. The screen is the same in every history cell.
+   - **Both outcomes:** (b) says the late positivity tracks expectation, not seeing, even in a report task. (a) says it behaves like a fixed marker. (c) points to slow state.
+   - **Kill test (label-free):** real answer sequences circularly shifted by ≥ 50 trials against the EEG; planted positivity on pseudo-seen trials at 3.2 µV (upper bound) and 2.4 µV, modulated ±25% by history. Pass: detection ≥ 0.80, and false calls ≤ 5% with no modulation (this also tests drift × streaks).
+   - **Estimated power at real size:** about 70 seen trials per history cell gives a group SE of about 0.25–0.28 µV. A 25% modulation is 0.8 µV at 3.2 µV (power about 0.8) and 0.6 µV at 2.4 µV (about 0.63). The real modulation size is unknown; oddball work reports 20–40%. Cohen secondary: about 0.5 at 30%.
+   - **Prior art (unverified):** oddball sequence and target-to-target-interval effects on the P300 are dense (Gonsalvez & Polich 2002; Sommer 1998). No hit tests the previous trial's seen/unseen report on the late positivity in near-threshold detection.
+   - **Value 6.5, about 3 h. Score 1.4.**
+
+3. **AUDIT: does "unseen equals absent" at the late positivity have the power to exclude a graded account?**
+   - **Claim audited:** misses equal correct rejections at the P3b, so access is all-or-none (Sergent 2005; Del Cul 2007; for this dataset, the GitHub reanalysis's BF10 of 0.2). The generic flaw: a null on about 36 catch trials is read as equivalence, with no graded prediction to test against.
+   - **Data:** ds006171 (CC0). R = (miss − CR) / (hit − CR) at Pz, 320–600 ms. Miss and CR give the same answer on the same screen, so the screen cancels.
+   - **Rivals:** (a) all-or-none, R ≤ 0.12; (b) the late signal is linear in a graded decision variable: R about 0.42 at equal variance from this dataset's rates (hit 0.47, false alarm about 0.03), about 0.30 at unequal variance; (c) the positivity follows the answer and not the evidence: R about 0, which is not separable from (a). So only R > 0 splits theories; R ≈ 0 gives a bound.
+   - **Kill test (label-free):** `ds006171_r/killtest.py` logic at the late window, plants R = 0, 0.30, 0.42, criteria fixed before running.
+   - **Estimated power at real size:** group SE of miss − CR is about 0.27 µV (7.4 µV trials, about 30 kept CRs, 30 subjects). At R = 0 the half-width is about 0.17, so the old 0.12 bar fails, but a cut at 0.25 is met in about 0.75–0.85. Rejecting R = 0 has power about 0.9 at R = 0.42 and about 0.77 at 0.30.
+   - **Governance flag:** round 19 #3 was dropped with "no re-cut". This is a new window and a new question, but it needs a coordinator ruling before any work. If refused, skip it.
+   - **Prior art (unverified):** Schröder 2021 argues the P300 is post-perceptual in touch. No hit quantifies miss vs CR against a graded prediction.
+   - **Value 4, about 2 h. Score 1.4 (after the flag).**
+
+4. **ORIGINAL: do unreported stimuli slow the "no" answer, and does it grow with stimulus strength?**
+   - **Question:** is a miss slower than a correct rejection, with a dose–response over stimulus strength?
+   - **Data:** behaviour only. ds006171 events (CC0); Cohen marker files, all SOAs (derived statistics only); Sergent `trialinfo` timing columns if they hold response times (CC BY 4.0, to check).
+   - **Rivals:** (a) high-threshold, all-or-none: miss = CR, flat across strength; (b) graded evidence near the criterion: misses slower, more so at higher strength; (c) delayed report absorbs the difference, so a null in ds006171 alone is not informative (the screen comes 250–350 ms later with randomised positions).
+   - **Kill test (label-free):** miss/CR labels shuffled within subject, a planted slowing of 1.5% and 3%.
+   - **Estimated power at real size:** ds006171 group SE is about 0.8–1% of response time. At 3% power is about 0.9; at the 1.6% hit-vs-miss gap Schröder 2021 reports, about 0.4–0.5. Honest overall: about 0.6, resting on Cohen's dose–response.
+   - **Prior art (unverified):** latency–distance work from the 1970s and Waszak, Cardoso-Leite & Gorea 2007 (speeded responses split by hit, miss and CR). A positive result is a replication in awareness datasets; a tight null across three paradigms would be new.
+   - **Value 4, about 2 h. Score 1.2.**
+
+5. **ORIGINAL: is the late auditory response later for weaker sounds that were still heard?**
+   - **Question:** among heard trials in Sergent 2021, does the late decoder component's latency shift with SNR at matched audibility rating?
+   - **Data:** `datasets/local/sergent2021_decoded` (18 subjects, about 850–930 trials each, diagonal decoder output at 500 Hz; CC BY 4.0). Not CC0, so it ranks below near-ties.
+   - **Rivals:** (a) fixed-latency ignition: no shift; (b) accumulation to a bound: later at lower SNR, same amplitude; (c) graded: amplitude changes, latency fixed; (d) decoder artefact: the per-time decoder is trained on the strongest level, so a smaller response can look later. The kill test must show that amplitude-only plants give no latency call.
+   - **Kill test (label-free):** stimulus-absent trials as noise, an analytic late bump planted at real counts per level, shifts of 0, 30 and 60 ms and an amplitude-only world. Jackknife 50%-area latency.
+   - **Estimated power at real size:** decoder d′ about 1.2 at the top level gives a group latency SE of about 10 ms per level pair. Power about 0.8 at 40 ms, about 0.5 at 25 ms; it falls at the lowest levels, where heard trials are few.
+   - **Prior art (unverified):** P3 latency grows as detectability falls (1978 and 1981 threshold-detection papers; Polich). Whether Sergent 2021 tested latency by SNR within heard trials is unclear from the snippets; read the paper first.
+   - **Value 6, about 4 h. Score 1.1.**
+
+**Considered and dropped by the planner (power arithmetic, no data read):**
+- Previous-trial report shifting the all-trial VAN (Cohen): predicted 0.06 µV against a group SE of 0.23 µV.
+- Item-level seen rate vs no-report VAN across the 40 faces: predicted item SD 0.1 µV against a 0.7 µV item SE; it also touches item 4.
+- Single-trial VAN-to-P3b coupling within seen trials: maximum r about 0.03, with shared noise as a confound.
+- Report-screen VEP after seen vs unseen: not identifiable without a screen trigger.
+- Staircase-history audit of prestimulus alpha: the effect size is not on record and the retained-share CI would be about ±0.5.
+- Cohen VAN left vs right hemisphere: powered (about 0.8 at 0.45 µV) but low theory value, and the same family as the dropped topography study.
+- Late code vs decision build-up (27 Nov list): prior art dense (Twomey 2015, Pereira 2021).
+
+**Do first (top pick, #1):** re-run the label-blind ds006171 prep keeping the HEOG and VEOG channels (raw BDFs on disk, about 15 min), then the label-free ocular gate on all Gabor trials: HEOG-only side decoding, and posterior decoding after HEOG regression, at 300–600 ms. If the posterior late AUC no longer exceeds 0.5, drop #1 and go to #2. If it holds, read Salti 2015 and King 2016 in full, then write the prereg.
