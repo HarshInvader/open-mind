@@ -1,6 +1,6 @@
 # When people report a sound that was not there, does the late "sound" pattern appear? Result (round 23 #1)
 
-Sealed 2026-12-07 () (commit 3f4a7f0; hashes in `docs/prereg/HASHES.txt`). Run once, `run.py run`, exit 0. Data: Sergent et al. 2021 decoded outputs (CC BY 4.0), 17 eligible subjects.
+Sealed 2026-12-07T23:04:16Z (commit 3f4a7f0; hashes in `docs/prereg/HASHES.txt`). Run once, `run.py run`, exit 0. Data: Sergent et al. 2021 decoded outputs (CC BY 4.0), 17 eligible subjects.
 
 **Sealed verdict: STIMULUS-BOUND, in the narrow sense fixed before the run.** On no-sound trials, the late decoder output (250–600 ms, locked to the nominal onset) is only slightly higher when audibility is rated ≥ 1 than when it is rated 0.
 
