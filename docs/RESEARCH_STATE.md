@@ -1143,3 +1143,7 @@ Full list: `experiments/rules/round23_draft.md`. Gates are checked by arithmetic
   - Dose check (≥ 3 vs 0) is +0.158 [−0.018, 0.334]. Its upper bound is ≥ 0.27, so the pre-stated rule says this is not read against report-bound.
   - A seal slip was caught by the guard: zsh did not split the file list, f026300 had a malformed HASHES line, and no run happened. It was fixed in 3f4a7f0.
 - **Round 22 #4 (next_trial_priming) DROPPED.** Detection at 3 points was 0.48 (gate ≥ 0.80) and false calls at 0 were 0.068 (gate ≤ 0.05). Every subject's contrast follows a per-side staircase. Round 22 is now spent.
+- **Round 23 #2 (slow_state_audit): sealed (a413fdf) and run once. Result: TRIAL-SPECIFIC.**
+  - Within 39 s same-side strata, D_w is +0.119 [0.084, 0.155] (N 29). The slow-state gap (matched − D_w) is +0.011 [−0.012, 0.035].
+  - Round 21 #1's early seen advantage is not a staircase artefact.
+  - Next: round 23 #3 (that condition is met).
