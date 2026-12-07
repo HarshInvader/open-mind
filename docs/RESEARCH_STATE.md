@@ -1009,3 +1009,12 @@ Five studies, all on data already on disk; zero download. Mix: 4 original (#1 is
 - **Round 21 #4 (is a miss slower than a correct rejection?): SEALED (bc4c7da, hashes 2026-12-07T21:09:33Z).**
   - Primary: Cohen, levels with a not-seen rate ≥ 0.9. The kill test passed, including the short-lapse worlds the independent review added: false calls ≤ 0.035, detection at 3% 1.00.
   - The sealed run.py refuses to run before the Cohen hold ends, so the single run happens at 2026-12-08T00:01Z.
+- **Round 21 #5 (later auditory response for weaker heard sounds?): DROPPED before sealing.**
+  - Kill-test detection of a 40 ms brain delay was 0.52 (gate 0.80). The decoder, trained on the top level, halves a real delay. All no-shift worlds gave ≤ 0.018 false calls.
+  - Still blind: no audibility-by-level decoder output was read.
+- **Round 21 status:**
+  - #1 run: INCONCLUSIVE, unseen late code persists.
+  - #2 and #5 dropped at their kill tests.
+  - #4 sealed; its single run is at 00:01Z.
+  - #3 waits on a coordinator ruling.
+  - Next: Fable round 22.
