@@ -1,0 +1,146 @@
+{
+ "nrun": 1000,
+ "thin": 0.6666666666666666,
+ "hide": 0.3,
+ "calibration": {
+  "E": {
+   "C": 1.9609375,
+   "alltrial_target": 0.5937758249487866,
+   "alltrial_planted_fresh": 0.5930317875824491
+  },
+  "L": {
+   "C": 2.6796875,
+   "alltrial_target": 0.5714635054257605,
+   "alltrial_planted_fresh": 0.5718360628442996
+  }
+ },
+ "seconds": 930.9608311653137,
+ "worlds": {
+  "NEURAL": {
+   "NEURAL": 0.99,
+   "GAZE-BORNE": 0.0,
+   "WEAKER-TRIALS": 0.0,
+   "REVERSED": 0.0,
+   "INCONCLUSIVE": 0.01,
+   "n_subjects_min": 28,
+   "mean": {
+    "R_late": 0.9972594235390566,
+    "R_early": 0.8805642469921791,
+    "interaction": 0.11669517654687772,
+    "free_n": 99.39729481107969,
+    "look_rate_seen": 0.27118165850794795
+   },
+   "sd_over_runs": {
+    "R_late": 0.07759671768573315,
+    "R_early": 0.05613125857734329,
+    "interaction": 0.09292223449087565
+   }
+  },
+  "GAZE": {
+   "NEURAL": 0.0,
+   "GAZE-BORNE": 0.989,
+   "WEAKER-TRIALS": 0.011,
+   "REVERSED": 0.0,
+   "INCONCLUSIVE": 0.0,
+   "n_subjects_min": 28,
+   "mean": {
+    "R_late": 0.18064491223273824,
+    "R_early": 0.8805642469921791,
+    "interaction": -0.6999193347594408
+   },
+   "sd_over_runs": {
+    "R_late": 0.1237765719929754,
+    "R_early": 0.05613125857734329,
+    "interaction": 0.1383336748438276
+   }
+  },
+  "HIDDEN": {
+   "NEURAL": 0.034,
+   "GAZE-BORNE": 0.92,
+   "WEAKER-TRIALS": 0.006,
+   "REVERSED": 0.0,
+   "INCONCLUSIVE": 0.04,
+   "n_subjects_min": 28,
+   "mean": {
+    "R_late": 0.49847575219861995,
+    "R_early": 0.9357531092587609,
+    "interaction": -0.4372773570601409
+   },
+   "sd_over_runs": {
+    "R_late": 0.0816286640188134,
+    "R_early": 0.044372868413600566,
+    "interaction": 0.09130884297535244
+   }
+  },
+  "WEAK": {
+   "NEURAL": 0.0,
+   "GAZE-BORNE": 0.051,
+   "WEAKER-TRIALS": 0.948,
+   "REVERSED": 0.001,
+   "INCONCLUSIVE": 0.0,
+   "n_subjects_min": 28,
+   "mean": {
+    "R_late": 0.18422434692796094,
+    "R_early": 0.22940436214028592,
+    "interaction": -0.045180015212324995
+   },
+   "sd_over_runs": {
+    "R_late": 0.1184968400056191,
+    "R_early": 0.10337416355607554,
+    "interaction": 0.13613074139605164
+   }
+  },
+  "AMP": {
+   "NEURAL": 0.942,
+   "GAZE-BORNE": 0.0,
+   "WEAKER-TRIALS": 0.0,
+   "REVERSED": 0.0,
+   "INCONCLUSIVE": 0.058,
+   "n_subjects_min": 26,
+   "mean": {
+    "R_late": 0.9368785134240372,
+    "R_early": 0.9121140617543072,
+    "interaction": 0.02476445166973005,
+    "free_n": 90.10916842821827,
+    "look_rate_seen": 0.3510340027857008
+   },
+   "sd_over_runs": {
+    "R_late": 0.08001802757189602,
+    "R_early": 0.06332434720688045,
+    "interaction": 0.09098019140129475
+   }
+  },
+  "LAPSE": {
+   "NEURAL": 0.924,
+   "GAZE-BORNE": 0.0,
+   "WEAKER-TRIALS": 0.0,
+   "REVERSED": 0.0,
+   "INCONCLUSIVE": 0.076,
+   "n_subjects_min": 26,
+   "mean": {
+    "R_late": 0.9570017014593318,
+    "R_early": 0.891912362415697,
+    "interaction": 0.06508933904363468,
+    "free_n": 89.17531312268716,
+    "look_rate_seen": 0.355428686465613
+   },
+   "sd_over_runs": {
+    "R_late": 0.08752364566778632,
+    "R_early": 0.06811675888431196,
+    "interaction": 0.09777735596422378
+   }
+  }
+ },
+ "gates": {
+  "neural_detection": 0.99,
+  "neural_false_gaze": 0.0,
+  "gaze_detection": 0.989,
+  "gaze_false_neural": 0.0,
+  "hidden_false_neural": 0.034,
+  "weak_false_gaze": 0.051,
+  "amp_false_gaze": 0.0,
+  "lapse_false_gaze": 0.0,
+  "worst_reversed": 0.001
+ },
+ "PASS": false
+}

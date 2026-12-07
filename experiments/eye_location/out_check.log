@@ -1,0 +1,72 @@
+sub-01: join ok; kept Gabor 10, with contrast 10
+sub-02: join ok; kept Gabor 298, with contrast 298, looks 137
+sub-03: join ok; kept Gabor 177, with contrast 177, looks 43
+sub-04: join ok; kept Gabor 331, with contrast 331, looks 6
+sub-05: join ok; kept Gabor 269, with contrast 268, looks 32
+sub-06: join ok; kept Gabor 348, with contrast 348, looks 71
+sub-07: join ok; kept Gabor 355, with contrast 355, looks 48
+sub-08: join ok; kept Gabor 131, with contrast 131, looks 87
+sub-09: join ok; kept Gabor 22, with contrast 22
+sub-10: join ok; kept Gabor 307, with contrast 307, looks 178
+sub-11: join ok; kept Gabor 244, with contrast 244, looks 24
+sub-12: join ok; kept Gabor 347, with contrast 347, looks 31
+sub-13: join ok; kept Gabor 136, with contrast 136, looks 49
+sub-14: join ok; kept Gabor 157, with contrast 157, looks 102
+sub-15: join ok; kept Gabor 337, with contrast 337, looks 17
+sub-16: join ok; kept Gabor 349, with contrast 349, looks 147
+sub-17: join ok; kept Gabor 344, with contrast 344, looks 95
+sub-18: join ok; kept Gabor 349, with contrast 349, looks 63
+sub-19: join ok; kept Gabor 0, with contrast 0
+sub-20: join ok; kept Gabor 302, with contrast 302, looks 40
+sub-21: join ok; kept Gabor 190, with contrast 190, looks 94
+sub-22: join ok; kept Gabor 271, with contrast 271, looks 72
+sub-23: join ok; kept Gabor 345, with contrast 345, looks 70
+sub-24: join ok; kept Gabor 23, with contrast 23
+sub-25: join ok; kept Gabor 357, with contrast 357, looks 128
+sub-26: join ok; kept Gabor 228, with contrast 228, looks 28
+sub-27: join ok; kept Gabor 263, with contrast 263, looks 60
+sub-28: join ok; kept Gabor 203, with contrast 203, looks 26
+sub-29: join ok; kept Gabor 2, with contrast 2
+sub-30: join ok; kept Gabor 291, with contrast 291, looks 179
+sub-31: join ok; kept Gabor 333, with contrast 333, looks 85
+sub-32: join ok; kept Gabor 332, with contrast 331, looks 44
+sub-33: join ok; kept Gabor 271, with contrast 271, looks 109
+sub-34: join ok; kept Gabor 317, with contrast 317, looks 140
+sub-36: join ok; kept Gabor 348, with contrast 348, looks 27
+all-trial side AUC after EOG regression (label-free): {'early': 0.594, 'late': 0.575}
+{'n_subjects': 30, 'look_step_uV': 20.0, 'look_win': (0.3, 0.79), 'heog_polarity': 1.0, 'look_rate': {'mean': 0.28024806536031405, 'min': 0.01812688821752266, 'max': 0.6641221374045801}, 'frac_looks_toward_gabor_minus_half': {'mean': 0.03532482855302899, 'p': 0.015998400159984, 'ci95': [0.005155003407340786, 0.06726036849145016], 'n': 30}, 'catch_frac_toward_nominal_minus_half': {'mean': -0.002580752580752582, 'p': 0.5216478352164784, 'ci95': [-0.08023358585858585, 0.07319624819624819], 'n': 22}, 'signed_heog_uV_look_free': {'mean': -0.023873506869064552, 'p': 0.5473452654734526, 'ci95': [-0.46309111712849194, 0.38818932076468154], 'n': 30}, 'signed_heog_uV_look': {'mean': 4.79761184119012, 'p': 0.015398460153984602, 'ci95': [0.8121797388770161, 9.119048593794599], 'n': 30}, 'n_subjects_ge_free': 30, 'median_look_free': 211.5, 'criteria': {'C1_looks_follow_gabor_side': True, 'C2_catch_looks_do_not_follow_nominal_side': True, 'C3_no_signed_heog_on_look_free': True, 'C4_subjects_with_enough_look_free': True}, 'PASS': True}
+LOOKCHECK PASS {'C1_looks_follow_gabor_side': True, 'C2_catch_looks_do_not_follow_nominal_side': True, 'C3_no_signed_heog_on_look_free': True, 'C4_subjects_with_enough_look_free': True}
+sub-02 {'early': {'all': 0.857, 'free': 0.897, 'look': 0.83, 'unseen': 0.899}, 'late': {'all': 0.539, 'free': 0.548, 'look': 0.529, 'unseen': 0.603}} free 71
+sub-03 {'early': {'all': 0.613, 'free': 0.609, 'look': 0.757, 'unseen': 0.515}, 'late': {'all': 0.538, 'free': 0.557, 'look': 0.471, 'unseen': 0.435}} free 69
+sub-04 {'early': {'all': 0.451, 'free': 0.452, 'look': nan, 'unseen': 0.473}, 'late': {'all': 0.606, 'free': 0.612, 'look': nan, 'unseen': 0.596}} free 181
+sub-05 {'early': {'all': 0.594, 'free': 0.607, 'look': 0.433, 'unseen': 0.644}, 'late': {'all': 0.618, 'free': 0.613, 'look': 0.683, 'unseen': 0.544}} free 116
+sub-06 {'early': {'all': 0.598, 'free': 0.616, 'look': 0.527, 'unseen': 0.601}, 'late': {'all': 0.592, 'free': 0.6, 'look': 0.571, 'unseen': 0.682}} free 137
+sub-07 {'early': {'all': 0.486, 'free': 0.488, 'look': 0.487, 'unseen': 0.591}, 'late': {'all': 0.521, 'free': 0.505, 'look': 0.613, 'unseen': 0.628}} free 161
+sub-10 {'early': {'all': 0.716, 'free': 0.712, 'look': 0.731, 'unseen': 0.678}, 'late': {'all': 0.545, 'free': 0.455, 'look': 0.606, 'unseen': 0.495}} free 69
+sub-11 {'early': {'all': 0.461, 'free': 0.435, 'look': 0.625, 'unseen': 0.497}, 'late': {'all': 0.575, 'free': 0.547, 'look': 0.706, 'unseen': 0.492}} free 102
+sub-12 {'early': {'all': 0.822, 'free': 0.838, 'look': 0.667, 'unseen': 0.746}, 'late': {'all': 0.667, 'free': 0.665, 'look': 0.688, 'unseen': 0.604}} free 167
+sub-13 {'early': {'all': 0.573, 'free': 0.504, 'look': 0.698, 'unseen': 0.654}, 'late': {'all': 0.358, 'free': 0.291, 'look': 0.512, 'unseen': 0.604}} free 43
+sub-14 {'early': {'all': 0.477, 'free': 0.437, 'look': 0.524, 'unseen': 0.648}, 'late': {'all': 0.524, 'free': 0.569, 'look': 0.52, 'unseen': 0.52}} free 31
+sub-15 {'early': {'all': 0.605, 'free': 0.59, 'look': nan, 'unseen': 0.686}, 'late': {'all': 0.578, 'free': 0.592, 'look': nan, 'unseen': 0.626}} free 157
+sub-16 {'early': {'all': 0.555, 'free': 0.542, 'look': 0.57, 'unseen': 0.499}, 'late': {'all': 0.529, 'free': 0.549, 'look': 0.502, 'unseen': 0.448}} free 90
+sub-17 {'early': {'all': 0.633, 'free': 0.655, 'look': 0.569, 'unseen': 0.594}, 'late': {'all': 0.586, 'free': 0.589, 'look': 0.568, 'unseen': 0.675}} free 125
+sub-18 {'early': {'all': 0.687, 'free': 0.662, 'look': 0.822, 'unseen': 0.662}, 'late': {'all': 0.614, 'free': 0.595, 'look': 0.707, 'unseen': 0.648}} free 135
+sub-20 {'early': {'all': 0.575, 'free': 0.576, 'look': 0.588, 'unseen': 0.774}, 'late': {'all': 0.477, 'free': 0.441, 'look': 0.704, 'unseen': 0.673}} free 130
+sub-21 {'early': {'all': 0.441, 'free': 0.392, 'look': 0.496, 'unseen': 0.323}, 'late': {'all': 0.508, 'free': 0.5, 'look': 0.516, 'unseen': 0.487}} free 51
+sub-22 {'early': {'all': 0.654, 'free': 0.612, 'look': 0.776, 'unseen': 0.693}, 'late': {'all': 0.583, 'free': 0.604, 'look': 0.525, 'unseen': 0.619}} free 93
+sub-23 {'early': {'all': 0.577, 'free': 0.582, 'look': 0.518, 'unseen': 0.611}, 'late': {'all': 0.575, 'free': 0.58, 'look': 0.634, 'unseen': 0.476}} free 143
+sub-25 {'early': {'all': 0.686, 'free': 0.631, 'look': 0.788, 'unseen': 0.611}, 'late': {'all': 0.726, 'free': 0.681, 'look': 0.807, 'unseen': 0.659}} free 119
+sub-26 {'early': {'all': 0.575, 'free': 0.548, 'look': 0.814, 'unseen': 0.461}, 'late': {'all': 0.526, 'free': 0.514, 'look': 0.629, 'unseen': 0.491}} free 107
+sub-27 {'early': {'all': 0.621, 'free': 0.601, 'look': 0.71, 'unseen': 0.498}, 'late': {'all': 0.555, 'free': 0.536, 'look': 0.664, 'unseen': 0.555}} free 105
+sub-28 {'early': {'all': 0.455, 'free': 0.429, 'look': 0.655, 'unseen': 0.487}, 'late': {'all': 0.452, 'free': 0.437, 'look': 0.607, 'unseen': 0.583}} free 89
+sub-30 {'early': {'all': 0.606, 'free': 0.654, 'look': 0.586, 'unseen': 0.47}, 'late': {'all': 0.618, 'free': 0.686, 'look': 0.578, 'unseen': 0.646}} free 48
+sub-31 {'early': {'all': 0.606, 'free': 0.643, 'look': 0.472, 'unseen': 0.63}, 'late': {'all': 0.512, 'free': 0.567, 'look': 0.321, 'unseen': 0.552}} free 129
+sub-32 {'early': {'all': 0.462, 'free': 0.438, 'look': 0.626, 'unseen': 0.561}, 'late': {'all': 0.538, 'free': 0.513, 'look': 0.717, 'unseen': 0.565}} free 140
+sub-33 {'early': {'all': 0.626, 'free': 0.693, 'look': 0.519, 'unseen': 0.583}, 'late': {'all': 0.636, 'free': 0.59, 'look': 0.7, 'unseen': 0.613}} free 84
+sub-34 {'early': {'all': 0.561, 'free': 0.523, 'look': 0.58, 'unseen': 0.612}, 'late': {'all': 0.677, 'free': 0.67, 'look': 0.659, 'unseen': 0.68}} free 87
+sub-36 {'early': {'all': 0.59, 'free': 0.605, 'look': nan, 'unseen': 0.59}, 'late': {'all': 0.675, 'free': 0.677, 'look': nan, 'unseen': 0.585}} free 173
+COIN-FLIP LABELS (pipeline check only): NEURAL n 29 excluded {'sub-01': 'kept Gabor trials 10 < 100', 'sub-08': 'look-free seen trials on a side 9 < 10', 'sub-09': 'kept Gabor trials 22 < 100', 'sub-19': 'kept Gabor trials 0 < 100', 'sub-24': 'kept Gabor trials 23 < 100', 'sub-29': 'kept Gabor trials 2 < 100'}
+{'R_late': (0.915, [0.671, 1.092]), 'R_early': (0.927, [0.746, 1.051]), 'interaction': (-0.012, [-0.229, 0.205])} median look-free pseudo-seen 107.0 HEOG-only late, look-free: 0.516 VEOG-only late, look-free: 0.529
+look detector check: PASS
+inputs manifest: matches
+check OK: no answer was read

@@ -40,3 +40,12 @@ One decoder (37 posterior channels, EOG regressed out within folds) was tested o
 - `out/killtest*.json`
 - `out/ocular_gate.json`
 - `DESIGN.md`
+
+## Correction (2026-12-07, label-free finding from round 22 #1)
+- **The mislabel:** the "HEOG-only" figures above (seen 0.612, unseen 0.493) were decoded from the HEOG **and** VEOG waveforms together; the code is `ocular_gate.py` and `run.py`, which stack both.
+- **What round 22 #1's label-free check found:** on trials with no detected look, HEOG alone does not decode the Gabor's side (0.501), but HEOG + VEOG does (0.546). So part of this "ocular" signal is not a horizontal eye movement. Its source is unknown; it could be lateralised frontal EEG picked up at the VEOG pair (an unverified guess).
+- **Restated:** the line "Participants' eyes move toward the Gabor's side on seen trials only" should read: "**The EOG channels carry the Gabor's side on seen trials only; how much of this is eye movement is not known.**"
+- **Unchanged:**
+  - The sealed verdict (INCONCLUSIVE).
+  - The primary analysis, which regresses both EOG pairs out.
+  - The point that the unseen late code is not carried by the EOG channels.

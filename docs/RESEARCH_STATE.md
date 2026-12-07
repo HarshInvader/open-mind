@@ -1120,3 +1120,8 @@ Four studies, all on ds006171 (CC0) files already on disk; zero download. Mix: 3
 - **Round 21 #3, description only (2026-12-07 21:58Z, `experiments/late_r_describe/`):**
   - R at Pz 320–600 ms is −0.12 [−0.57, 0.17], N 27; hit − CR is +3.06 µV.
   - There is no call. The interval covers 0 and 0.12 and lies below 0.30 and 0.42 (context only).
+- **Round 22 #1 (eye_location) DROPPED (2026-12-07 ~22:10Z).**
+  - The look detector passed its check: 0.535 of looks point to the Gabor's side.
+  - The kill test failed one gate: WEAK world false GAZE-BORNE 0.051, against a limit of ≤ 0.05. Dropped with no re-cut.
+  - Label-free side finding: round 21 #1's "HEOG-only" figures were HEOG + VEOG, and VEOG carries side on look-free trials. A correction is appended to `late_location/RESULTS.md`.
+  - Next: round 22 #2 (which stage does an unreported Gabor reach?).
