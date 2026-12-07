@@ -1125,3 +1125,8 @@ Four studies, all on ds006171 (CC0) files already on disk; zero download. Mix: 3
   - The kill test failed one gate: WEAK world false GAZE-BORNE 0.051, against a limit of ≤ 0.05. Dropped with no re-cut.
   - Label-free side finding: round 21 #1's "HEOG-only" figures were HEOG + VEOG, and VEOG carries side on look-free trials. A correction is appended to `late_location/RESULTS.md`.
   - Next: round 22 #2 (which stage does an unreported Gabor reach?).
+- **Round 22 #2 (unseen_stage) DROPPED (2026-12-07 22:40Z).**
+  - Spec gates passed: one-stage detection 0.91 / 0.89, false one-stage calls ≤ 0.046.
+  - The builder's own pre-run gate failed: REVERSED in the null world 0.073, against ≤ 0.05.
+  - Drop on fail, no re-cut. Round 22 #3 was dropped with #1.
+  - Next: round 22 #4 (next-trial same-place priming, behaviour only; kill test only, drop if detection at 3 points < 0.80), with Fable round 23 planned in parallel.
