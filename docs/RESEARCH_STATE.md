@@ -1117,3 +1117,6 @@ Four studies, all on ds006171 (CC0) files already on disk; zero download. Mix: 3
     1. 00:01Z: publish item 4 and round 20 #1;
     2. the single round 21 #4 run;
     3. round 22 #1, look-detector check first.
+- **Round 21 #3, description only (2026-12-07 21:58Z, `experiments/late_r_describe/`):**
+  - R at Pz 320–600 ms is −0.12 [−0.57, 0.17], N 27; hit − CR is +3.06 µV.
+  - There is no call. The interval covers 0 and 0.12 and lies below 0.30 and 0.42 (context only).
