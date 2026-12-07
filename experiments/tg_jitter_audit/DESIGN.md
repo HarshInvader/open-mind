@@ -103,3 +103,8 @@ SQ, D, r_split are defined in section 3.
 3. Citation search (section 6).
 4. Write `prep_tg.py`, `killtest.py`, `run.py`; run prep and the kill test; Fable pre-seal review.
 5. Seal DESIGN.md and the three scripts with `evidence.seal` into `docs/prereg/HASHES.txt`; `run.py` calls `evidence.require_sealed` on each before reading 124/125.
+
+## Pre-seal additions (2026-12-07)
+- **Report-screen onset (blocker 3).** The paper's text gives "after a variable period of 250–350 ms" but not whether it runs from Gabor onset or offset; the timing is shown only in a figure. Label-free check: `prep_tg.py screen` averages kept catch trials (31/32: no Gabor shown) at occipital sites. A visual evoked response at 250–450 ms marks the screen onset. That latency is recorded before sealing and fixes the start of the report-stage window.
+- **Response time.** `prep_tg.py` stores the response-event time with 124 and 125 merged, so no identity is read.
+- **ROI rejection window.** The window is −100..400 ms as written in §3. `ds006171_van/prep.py` applied it over the whole epoch; the window here is stated rather than inherited. VEOG over 400–1000 ms is stored and reported; the rejection rule is unchanged.
