@@ -1,0 +1,56 @@
+{
+ "runs": 1000,
+ "subjects": 35,
+ "plants": {
+  "0.0": {
+   "helps": 0.036,
+   "hurts": 0.032,
+   "calls": {
+    "INCONCLUSIVE": 0.932,
+    "SAME-SIDE HURTS": 0.032,
+    "SAME-SIDE HELPS": 0.036
+   },
+   "mean_D": -0.0007312504648806572,
+   "sd_D": 0.014856756418861559,
+   "ci90_inside_bound": 0.386,
+   "median_pairs": 67.0,
+   "switched_per_subject": 0.0
+  },
+  "0.015": {
+   "helps": 0.167,
+   "hurts": 0.003,
+   "calls": {
+    "SAME-SIDE HELPS": 0.167,
+    "INCONCLUSIVE": 0.83,
+    "SAME-SIDE HURTS": 0.003
+   },
+   "mean_D": 0.013881396696330938,
+   "sd_D": 0.014848409760360417,
+   "ci90_inside_bound": 0.253,
+   "median_pairs": 66.5,
+   "switched_per_subject": 1.4213428571428572
+  },
+  "0.03": {
+   "helps": 0.482,
+   "hurts": 0.0,
+   "calls": {
+    "SAME-SIDE HELPS": 0.482,
+    "INCONCLUSIVE": 0.518
+   },
+   "mean_D": 0.028599334116299575,
+   "sd_D": 0.014854643820875044,
+   "ci90_inside_bound": 0.066,
+   "median_pairs": 65.9,
+   "switched_per_subject": 2.8264571428571426
+  }
+ },
+ "caliper": 0.02,
+ "nbin": 4,
+ "bound": 0.03,
+ "gates": {
+  "detect_3": 0.482,
+  "false_0": 0.068
+ },
+ "PASS": false,
+ "seconds": 1271.8739459514618
+}

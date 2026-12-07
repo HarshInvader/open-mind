@@ -1142,3 +1142,4 @@ Full list: `experiments/rules/round23_draft.md`. Gates are checked by arithmetic
   - Late D on no-sound trials, rated ≥ 1 vs 0, is +0.046 [−0.055, 0.148] (N 17).
   - Dose check (≥ 3 vs 0) is +0.158 [−0.018, 0.334]. Its upper bound is ≥ 0.27, so the pre-stated rule says this is not read against report-bound.
   - A seal slip was caught by the guard: zsh did not split the file list, f026300 had a malformed HASHES line, and no run happened. It was fixed in 3f4a7f0.
+- **Round 22 #4 (next_trial_priming) DROPPED.** Detection at 3 points was 0.48 (gate ≥ 0.80) and false calls at 0 were 0.068 (gate ≤ 0.05). Every subject's contrast follows a per-side staircase. Round 22 is now spent.

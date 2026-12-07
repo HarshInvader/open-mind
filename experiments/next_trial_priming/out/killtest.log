@@ -1,0 +1,24 @@
+run 50/1000, 61 s
+run 100/1000, 124 s
+run 150/1000, 189 s
+run 200/1000, 255 s
+run 250/1000, 320 s
+run 300/1000, 387 s
+run 350/1000, 453 s
+run 400/1000, 519 s
+run 450/1000, 584 s
+run 500/1000, 651 s
+run 550/1000, 717 s
+run 600/1000, 782 s
+run 650/1000, 844 s
+run 700/1000, 907 s
+run 750/1000, 968 s
+run 800/1000, 1029 s
+run 850/1000, 1090 s
+run 900/1000, 1151 s
+run 950/1000, 1211 s
+run 1000/1000, 1272 s
+planted +0.0 points: HELPS 0.036 HURTS 0.032 | mean D -0.07 sd 1.49 points | 90% CI inside +-3: 0.386 | median pairs 67.0
+planted +1.5 points: HELPS 0.167 HURTS 0.003 | mean D +1.39 sd 1.48 points | 90% CI inside +-3: 0.253 | median pairs 66.5
+planted +3.0 points: HELPS 0.482 HURTS 0.000 | mean D +2.86 sd 1.49 points | 90% CI inside +-3: 0.066 | median pairs 65.9
+gates: {'detect_3': 0.482, 'false_0': 0.068} detect_3 FAIL | false_0 FAIL | KILLTEST FAIL 1272 s
