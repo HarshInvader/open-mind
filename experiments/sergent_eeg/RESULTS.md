@@ -46,3 +46,22 @@ Prereg: `docs/prereg/2026-11-25_sergent_eeg_five_models.md` (sealed 2026-11-25T1
   - The spec is met, but bifurcation recall is 0.00 < 0.80, so the tier is 2. readout can therefore only return a Model 3 call or UNRESOLVED (tier 2, low power).
   - Next: `capped.py analyse fit` (3 workers), then `readout`, once.
 - **2026-11-27T03:37:36Z: paused on owner request.** `analyse fit` was stopped after about 1.5 min, before any `lme_*.npz` was written. Nothing is partial: fit skips only complete files, so it restarts cleanly. Resume with `capped.py analyse fit`, then `readout`.
+
+## Final readout (2026-12-07T19:06:21Z; `capped.py analyse fit` then `readout`, run once; `out_real/result.json`)
+
+**Result: UNRESOLVED (tier 2, low power): not evidence against two states.** 18 subjects, none excluded.
+
+- **R1, replication of the published 3-model comparison: PASS.** Model 3 has pxp > 0.95 in all 6 primary windows (23–28); the L-BFGS solver agrees (6/6, descriptive).
+- **R2, sealed 5-model comparison: Model 3 called in 0 windows.** The gate tier at the measured size is 2, so this is a low-power non-call, not evidence against bifurcation.
+- **Puzzle (why the 3-model comparison is so confident):**
+  - **(a) Stronger window signal: EXPLAINS IN PART.**
+    - The window-mean decoding AUC is 0.80, against a per-sample AUC of 0.72 (their Fig 3F window AUC is 0.76).
+    - At the measured DMAX (1.219), simulated true two-state data gets a 3-model call in 61% of studies (74% with between-subject spread). At the published per-sample AUC the rate is 11–28%.
+  - **(b) A few strong subjects:** H2 is not assessable (sealed floor rule).
+    - Leave-one-out never flips windows 23 and 25–28. Window 24 flips in 7 of 18 drops (minimum pxp 0.86).
+    - Greedy removal of 1–5 subjects removes the call.
+  - **(c) Heavy tails or separated high states: neither.** Median kurtosis is −0.33 (null 95th percentile −0.28; the bar is 0.5). The bimodality coefficient is 0.38, below the two-state generator's 95th percentile of 0.40.
+- **Reading:**
+  - The published 3-model result replicates on the decoded data. It is better explained by a stronger window-averaged signal than by special distribution features.
+  - The 5-model comparison, which also includes graded and jitter models, cannot reach a call at this decoding strength. The bifurcation question stays open.
+- Item 2 is complete. No further runs (prereg F-rules).
