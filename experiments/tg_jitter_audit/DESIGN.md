@@ -108,3 +108,9 @@ SQ, D, r_split are defined in section 3.
 - **Report-screen onset (blocker 3).** The paper's text gives "after a variable period of 250–350 ms" but not whether it runs from Gabor onset or offset; the timing is shown only in a figure. Label-free check: `prep_tg.py screen` averages kept catch trials (31/32: no Gabor shown) at occipital sites. A visual evoked response at 250–450 ms marks the screen onset. That latency is recorded before sealing and fixes the start of the report-stage window.
 - **Response time.** `prep_tg.py` stores the response-event time with 124 and 125 merged, so no identity is read.
 - **ROI rejection window.** The window is −100..400 ms as written in §3. `ds006171_van/prep.py` applied it over the whole epoch; the window here is stated rather than inherited. VEOG over 400–1000 ms is stored and reported; the rejection rule is unchanged.
+- **Screen check result (2026-12-07T19:10Z, label-free; `out/screen.txt`, 31 subjects with ≥ 5 kept catch trials, occipital mean):**
+  - From 0 to 330 ms the catch-trial average is flat or slowly negative (−0.3 to −1.0 µV).
+  - It turns positive at about 360 ms and peaks at **409 ms (+1.56 µV, SE 0.53)**. A second positivity follows at 565–600 ms (+1.2 µV).
+  - With a P1 latency of about 80–100 ms, the screen comes on roughly 300–330 ms after the photodiode. That fits "250–350 ms after Gabor offset" (300–400 ms after onset), smeared by trial-to-trial variation.
+  - **Consequence:** visual input from the report screen enters the signal from about 350 ms on. Anything after that is screen-evoked or report-stage, whichever rival wins. The pre-screen part of the late window is about 250–340 ms. Fable to decide before sealing whether the primary SQ block moves earlier, or the audit is stated as report-stage throughout.
+- **Re-epoching done:** 34 of 35 subjects (`out/prep_all.log`).

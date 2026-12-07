@@ -113,9 +113,12 @@ def screen():
     for f in sorted(OUT.glob("sub-*.npz")):
         z = np.load(f)
         k = z["keep"] & np.isin(z["code"], (31, 32))
+        if k.sum() < 5:                                       # too few kept catch trials (e.g. sub-01)
+            continue
         ch = list(z["ch"]); sel = [ch.index(c) for c in occ if c in ch]
         W.append(z["X"][k][:, sel, :].mean(axis=(0, 1)))
     W = np.array(W); t = z["times"]
+    print(f"{len(W)} subjects with >= 5 kept catch trials; sites {occ}")
     m = W.mean(axis=0); se = W.std(axis=0, ddof=1) / np.sqrt(len(W))
     for ti, mi, si in zip(t, m, se):
         if 0.0 <= ti <= 0.7:
