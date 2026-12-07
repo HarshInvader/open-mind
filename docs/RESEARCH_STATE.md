@@ -1147,3 +1147,6 @@ Full list: `experiments/rules/round23_draft.md`. Gates are checked by arithmetic
   - Within 39 s same-side strata, D_w is +0.119 [0.084, 0.155] (N 29). The slow-state gap (matched − D_w) is +0.011 [−0.012, 0.035].
   - Round 21 #1's early seen advantage is not a staircase artefact.
   - Next: round 23 #3 (that condition is met).
+- **Round 23 #3 (first_response): sealed (faf9498) and run once. Result: FIRST-PASS, with no tags.**
+  - D1 (W1, true about 119–166 ms) is +0.090 [0.054, 0.126]; D2 is +0.094; W0 control +0.006 (N 29).
+  - **General caveat found by the review:** all 64 Hz `prep_tg` epochs lag their time labels by about 6.8 ms. This applies to round 21 #1, round 23 #2 and round 23 #3; window labels there are nominal.
