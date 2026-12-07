@@ -250,3 +250,15 @@ a52ba0785438de4650cccf0e539f9691ae0ce988ab461baaf291b04882aeebfc  experiments/la
 387218032eaa5f73ad481d5970751cf1400c656dfd950bdf34a7db25b3fb787e  experiments/ds006171_r/killtest.py  2026-12-07T23:24:36Z
 f2434d4539dc31396874186a4a6d89ea2068b47efb1586dc5b10cb3a210fe346  experiments/tg_jitter_audit/prep_tg.py  2026-12-07T23:24:36Z
 cc8bea01d676afe404cb8ca493920d63e09bde3a79a6374f17176a5933f6b22b  experiments/ds006171_van/prep.py  2026-12-07T23:24:36Z
+a76aeea4b803f0298b6f09eb55933e1d2ce2dffd0aa1464f39c6be3c77a209d7  experiments/first_response/DESIGN.md  2026-12-07T23:41:26Z
+edf1f6ae4674d8166389ec93d6fc356e51018d9a29affc9b0a29d2d0d9042556  experiments/first_response/run.py  2026-12-07T23:41:26Z
+158728a8ab1b9e11c79e8dc2ed745734fd91cf9351032198c6723f4f03f51f07  experiments/first_response/killtest.py  2026-12-07T23:41:26Z
+95d9051676c2645940a899a2166d339352540abf69c8e335b25db1efaced13fc  experiments/first_response/out/killtest.json  2026-12-07T23:41:26Z
+3dde81befbd4a4c03dd3f654610696ce4315174e3de38f335bdb1259fd6da55d  experiments/first_response/inputs_manifest.txt  2026-12-07T23:41:26Z
+b975dcff4f859e4e9dd6bc71f23a2235b8fdc9221c10499546ad5e436a75e010  experiments/first_response/out/prelaunch_sha.txt  2026-12-07T23:41:26Z
+e12e9fc81d893dfe34a653ec40f8f1cf66ddd6529cf6815833f142789d241c09  experiments/slow_state_audit/run.py  2026-12-07T23:41:26Z
+a52ba0785438de4650cccf0e539f9691ae0ce988ab461baaf291b04882aeebfc  experiments/late_location/run.py  2026-12-07T23:41:26Z
+7cec37e469197762eca9581169d48f559f94dea211cb48e615e8039812a3147e  experiments/ds006171_van/killtest.py  2026-12-07T23:41:26Z
+387218032eaa5f73ad481d5970751cf1400c656dfd950bdf34a7db25b3fb787e  experiments/ds006171_r/killtest.py  2026-12-07T23:41:26Z
+f2434d4539dc31396874186a4a6d89ea2068b47efb1586dc5b10cb3a210fe346  experiments/tg_jitter_audit/prep_tg.py  2026-12-07T23:41:26Z
+cc8bea01d676afe404cb8ca493920d63e09bde3a79a6374f17176a5933f6b22b  experiments/ds006171_van/prep.py  2026-12-07T23:41:26Z
