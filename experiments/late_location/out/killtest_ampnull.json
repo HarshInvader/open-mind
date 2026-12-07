@@ -1,0 +1,29 @@
+{
+ "nrun": 200,
+ "w_con": 0.2,
+ "w_amp": 0.3,
+ "n_subjects_min": 29,
+ "SEEN-ONLY": 0.055,
+ "PERSISTS": 0.795,
+ "INCONCLUSIVE": 0.15,
+ "within_class_SEEN_ONLY": 0.04,
+ "mean": {
+  "interaction": 0.011536167430223277,
+  "d_late": 0.012399002329380045,
+  "d_early": 0.0008628348991567683,
+  "seen_late": 0.07988854673689942,
+  "unseen_late": 0.06748954440751938
+ },
+ "sd_over_runs": {
+  "interaction": 0.018375997966252874,
+  "d_late": 0.01461048677214488,
+  "d_early": 0.015278005020345058,
+  "seen_late": 0.008706251879037107,
+  "unseen_late": 0.008888964427770407
+ },
+ "label_gap": {
+  "dlnc": 0.05558891559209798,
+  "amp_uV": 2.873295783996582
+ },
+ "gating": false
+}

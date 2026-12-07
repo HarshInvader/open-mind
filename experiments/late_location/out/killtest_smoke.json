@@ -1,0 +1,110 @@
+{
+ "nrun": 6,
+ "n_subjects_median": 30.0,
+ "n_subjects_min": 30,
+ "median_pairs": 100.25,
+ "delta": 0.05,
+ "C": 0.951171875,
+ "alltrial_late_target": 0.568580363143748,
+ "alltrial_late": {
+  "EQUAL": 0.5713087662816931,
+  "SWAP": 0.5121205230769783,
+  "SEEN-ONLY": 0.5612466697389027,
+  "HALF": 0.5571900853031151
+ },
+ "seconds": 9.75123405456543,
+ "worlds": {
+  "EQUAL": {
+   "SEEN-ONLY": 0.0,
+   "PERSISTS": 1.0,
+   "INCONCLUSIVE": 0.0,
+   "within_class_SEEN_ONLY": 0.0,
+   "mean": {
+    "interaction": 0.0030644295830989806,
+    "d_late": 0.007653869452850087,
+    "d_early": 0.004589439869751106,
+    "seen_late": 0.07942100852391007,
+    "unseen_late": 0.07176713907105998
+   },
+   "sd_over_runs": {
+    "interaction": 0.011782114804985536,
+    "d_late": 0.014099790803042593,
+    "d_early": 0.01228662158555565,
+    "seen_late": 0.01043401078029616,
+    "unseen_late": 0.005698608966067227
+   }
+  },
+  "SWAP": {
+   "SEEN-ONLY": 0.5,
+   "PERSISTS": 0.0,
+   "INCONCLUSIVE": 0.5,
+   "within_class_SEEN_ONLY": 0.5,
+   "mean": {
+    "interaction": 0.04669628855682578,
+    "d_late": 0.051285728426576895,
+    "d_early": 0.004589439869751106,
+    "seen_late": 0.036279635281216464,
+    "unseen_late": -0.015006093145360418
+   },
+   "sd_over_runs": {
+    "interaction": 0.018168951876936814,
+    "d_late": 0.017690367353156305,
+    "d_early": 0.01228662158555565,
+    "seen_late": 0.010293257105744302,
+    "unseen_late": 0.013522552358721384
+   }
+  },
+  "SEEN-ONLY": {
+   "SEEN-ONLY": 1.0,
+   "PERSISTS": 0.0,
+   "INCONCLUSIVE": 0.0,
+   "within_class_SEEN_ONLY": 1.0,
+   "mean": {
+    "interaction": 0.15721289598297464,
+    "d_late": 0.16180233585272574,
+    "d_early": 0.004589439869751106,
+    "seen_late": 0.16413523097501007,
+    "unseen_late": 0.0023328951222842845
+   },
+   "sd_over_runs": {
+    "interaction": 0.01855169786624471,
+    "d_late": 0.021454413396467597,
+    "d_early": 0.01228662158555565,
+    "seen_late": 0.0094177150457084,
+    "unseen_late": 0.014108997872751834
+   }
+  },
+  "HALF": {
+   "SEEN-ONLY": 1.0,
+   "PERSISTS": 0.0,
+   "INCONCLUSIVE": 0.0,
+   "within_class_SEEN_ONLY": 0.8333333333333334,
+   "mean": {
+    "interaction": 0.07430810006229192,
+    "d_late": 0.07889753993204303,
+    "d_early": 0.004589439869751106,
+    "seen_late": 0.103675791440481,
+    "unseen_late": 0.024778251508437973
+   },
+   "sd_over_runs": {
+    "interaction": 0.01218013347225076,
+    "d_late": 0.018437274616781463,
+    "d_early": 0.01228662158555565,
+    "seen_late": 0.012678961004423653,
+    "unseen_late": 0.01103932236723949
+   }
+  }
+ },
+ "gates": {
+  "equal_no_difference": 1.0,
+  "seen_only_detection": 1.0,
+  "seen_only_called_persists": 0.0
+ },
+ "reported": {
+  "half_detection": 1.0,
+  "half_called_persists": 0.0,
+  "swap_floor_detection": 0.5,
+  "equal_called_persists": 1.0
+ },
+ "PASS": true
+}
