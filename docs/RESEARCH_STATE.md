@@ -1110,3 +1110,10 @@ Four studies, all on ds006171 (CC0) files already on disk; zero download. Mix: 3
 - ds001810 and Sergent decoded outputs: no measure there is both strong (ds001810 decoder 0.53) and unused.
 
 **Do first (top pick, #1):** write the HEOG look detector and run its label-free check on all Gabor trials in `prep_eog` (about 30 min, 1 process): looks in 300–790 ms must point to the Gabor's side above chance, and on catch trials must not follow the nominal side. Then run the two planted worlds. If the right-call rate is below 0.80 in either world, drop #1 and #3 and go to #2, which needs no look detector for its unseen-only tests. If it passes, read Salti 2015's eye-movement methods in full, write the prereg and seal.
+- **Coordinator ruling (2026-12-07): round 21 #3 REFUSED as a confirmatory test.**
+  - It uses the same data and the same miss − CR contrast as round 19 #3 (dropped, no re-cut). Moving the bar from 0.12 to 0.25 after seeing that 0.12 fails on power is a re-cut.
+  - Allowed: R over 320–600 ms as a description only (point estimate and 95% CI, no call, no cut), under the estimate-only rule hashed in van_allornone §9. It goes to the bottom of the list.
+  - Approved order:
+    1. 00:01Z: publish item 4 and round 20 #1;
+    2. the single round 21 #4 run;
+    3. round 22 #1, look-detector check first.
