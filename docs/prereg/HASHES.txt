@@ -235,4 +235,8 @@ cc8bea01d676afe404cb8ca493920d63e09bde3a79a6374f17176a5933f6b22b  experiments/ds
 4d2864cac0075a729ace2231165b73cb381193830f7c26bf19c504362e3093fd  experiments/miss_slowing/inputs_manifest.txt  2026-12-07T21:09:33Z
 7274e03408c037bd0fa1cf127a9b584dc8455a5578f81288965311c1b446f41f  experiments/late_r_describe/DESIGN.md  2026-12-07T21:57:55Z
 3ccf19ecf5ec8b065edeb19bdc77ed394c5a7a1565bb699073bf3c8c7570ba08  experiments/late_r_describe/describe.py  2026-12-07T21:57:55Z
-  experiments/false_alarm_late/DESIGN.md experiments/false_alarm_late/run.py experiments/false_alarm_late/killtest.py experiments/false_alarm_late/out/killtest.json experiments/false_alarm_late/inputs_manifest.txt  2026-12-07T23:03:59Z
+5db8be1ade15dc0b298499fb50594b0d511951ca2eb02c59f8a72f60c9faf7b6  experiments/false_alarm_late/DESIGN.md  2026-12-07T23:04:16Z
+182a755f73a4e6f5099a75f1d28a6dc8e14d423c6ad58f5f9c3a78a4a74615cf  experiments/false_alarm_late/run.py  2026-12-07T23:04:16Z
+7459dc406ce048189b9867eafbc3b1b3e41275eb19a3c24d3e24542037e781e3  experiments/false_alarm_late/killtest.py  2026-12-07T23:04:16Z
+fdbc51a1bc4b1f57e27a9a78dfab9c682175af60dadfed257b252f2c4bc4a3b6  experiments/false_alarm_late/out/killtest.json  2026-12-07T23:04:16Z
+3d8cad6af9a0e243bbd2b9ffb0ee704014048df524a2f103840f1111a949ae14  experiments/false_alarm_late/inputs_manifest.txt  2026-12-07T23:04:16Z

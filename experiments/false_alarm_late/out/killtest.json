@@ -1,0 +1,214 @@
+{
+ "n_studies": 1000,
+ "seed": 20261223,
+ "eligible": [
+  "S1",
+  "S2",
+  "S3",
+  "S5",
+  "S6",
+  "S7",
+  "S8",
+  "S9",
+  "S10",
+  "S12",
+  "S13",
+  "S14",
+  "S15",
+  "S17",
+  "S18",
+  "S19",
+  "S20"
+ ],
+ "behaviour_counts": {
+  "S1": {
+   "n": 138,
+   "n_rep": 51,
+   "n_zero": 87,
+   "n_dose": 28
+  },
+  "S2": {
+   "n": 142,
+   "n_rep": 41,
+   "n_zero": 101,
+   "n_dose": 19
+  },
+  "S3": {
+   "n": 156,
+   "n_rep": 42,
+   "n_zero": 114,
+   "n_dose": 10
+  },
+  "S5": {
+   "n": 149,
+   "n_rep": 70,
+   "n_zero": 79,
+   "n_dose": 17
+  },
+  "S6": {
+   "n": 148,
+   "n_rep": 28,
+   "n_zero": 120,
+   "n_dose": 8
+  },
+  "S7": {
+   "n": 151,
+   "n_rep": 48,
+   "n_zero": 103,
+   "n_dose": 2
+  },
+  "S8": {
+   "n": 140,
+   "n_rep": 77,
+   "n_zero": 63,
+   "n_dose": 26
+  },
+  "S9": {
+   "n": 156,
+   "n_rep": 79,
+   "n_zero": 77,
+   "n_dose": 39
+  },
+  "S10": {
+   "n": 152,
+   "n_rep": 49,
+   "n_zero": 103,
+   "n_dose": 11
+  },
+  "S12": {
+   "n": 151,
+   "n_rep": 58,
+   "n_zero": 93,
+   "n_dose": 16
+  },
+  "S13": {
+   "n": 145,
+   "n_rep": 39,
+   "n_zero": 106,
+   "n_dose": 6
+  },
+  "S14": {
+   "n": 154,
+   "n_rep": 12,
+   "n_zero": 142,
+   "n_dose": 5
+  },
+  "S15": {
+   "n": 153,
+   "n_rep": 12,
+   "n_zero": 141,
+   "n_dose": 8
+  },
+  "S16": {
+   "n": 158,
+   "n_rep": 4,
+   "n_zero": 154,
+   "n_dose": 0
+  },
+  "S17": {
+   "n": 155,
+   "n_rep": 32,
+   "n_zero": 123,
+   "n_dose": 16
+  },
+  "S18": {
+   "n": 160,
+   "n_rep": 58,
+   "n_zero": 102,
+   "n_dose": 15
+  },
+  "S19": {
+   "n": 156,
+   "n_rep": 21,
+   "n_zero": 135,
+   "n_dose": 4
+  },
+  "S20": {
+   "n": 158,
+   "n_rep": 59,
+   "n_zero": 99,
+   "n_dose": 11
+  }
+ },
+ "worlds": {
+  "0.00": {
+   "D": 0.0,
+   "mean_estimate": -0.00018293617882393347,
+   "sd_estimate": 0.04837861230669204,
+   "mean_se": 0.046891550355040834,
+   "rates": {
+    "REPORT-BOUND": 0.0,
+    "STIMULUS-BOUND": 0.974,
+    "INCONCLUSIVE": 0.026,
+    "INVALID": 0.0
+   }
+  },
+  "0.08": {
+   "D": 0.08,
+   "mean_estimate": 0.07975535034793932,
+   "sd_estimate": 0.04888650790093488,
+   "mean_se": 0.04734781686666781,
+   "rates": {
+    "REPORT-BOUND": 0.021,
+    "STIMULUS-BOUND": 0.64,
+    "INCONCLUSIVE": 0.339,
+    "INVALID": 0.0
+   }
+  },
+  "0.20": {
+   "D": 0.2,
+   "mean_estimate": 0.19854749475605432,
+   "sd_estimate": 0.047956701003064844,
+   "mean_se": 0.04630146908249397,
+   "rates": {
+    "REPORT-BOUND": 0.646,
+    "STIMULUS-BOUND": 0.028,
+    "INCONCLUSIVE": 0.326,
+    "INVALID": 0.0
+   }
+  },
+  "0.30": {
+   "D": 0.3,
+   "mean_estimate": 0.2977918080081571,
+   "sd_estimate": 0.04693059020351038,
+   "mean_se": 0.04583803724034577,
+   "rates": {
+    "REPORT-BOUND": 0.993,
+    "STIMULUS-BOUND": 0.0,
+    "INCONCLUSIVE": 0.007,
+    "INVALID": 0.0
+   }
+  }
+ },
+ "gates": {
+  "G1": {
+   "world": 0.0,
+   "call": "STIMULUS-BOUND",
+   "rule": ">= 0.8",
+   "rate": 0.974,
+   "PASS": true
+  },
+  "G2": {
+   "world": 0.3,
+   "call": "REPORT-BOUND",
+   "rule": ">= 0.8",
+   "rate": 0.993,
+   "PASS": true
+  },
+  "G3": {
+   "world": 0.08,
+   "call": "REPORT-BOUND",
+   "rule": "<= 0.07",
+   "rate": 0.021,
+   "PASS": true
+  },
+  "G4": {
+   "world": 0.2,
+   "call": "STIMULUS-BOUND",
+   "rule": "<= 0.07",
+   "rate": 0.028,
+   "PASS": true
+  }
+ },
+ "PASS": true
+}
