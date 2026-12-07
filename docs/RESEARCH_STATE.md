@@ -1018,3 +1018,95 @@ Five studies, all on data already on disk; zero download. Mix: 4 original (#1 is
   - #4 sealed; its single run is at 00:01Z.
   - #3 waits on a coordinator ruling.
   - Next: Fable round 22.
+
+### Fable round 22 (2026-12-07)
+Four studies, all on ds006171 (CC0) files already on disk; zero download. Mix: 3 original, 1 audit. **Ranked strictly by estimated power at real effect sizes**, not by value. Prior art is from 3 web-search summaries plus memory: **unverified** until full texts are read. No seen/unseen answer was read for this plan; the only labelled numbers used are the published round 21 #1 results.
+
+**Why this round looks different.** The last eight candidates mostly died because the measure was a small ERP difference or a latency. Every study below rests on left-vs-right Gabor decoding, which is already above chance at z > 3 in each class and each window, or on behaviour with about 340 trials per subject.
+
+**Planner's label-free anchors** (throwaway scripts, 30 subjects with ≥ 100 kept Gabor trials, `tg_jitter_audit/out/prep_eog`, Gabor side and orientation codes only; 37 posterior channels, EOG regressed out within folds, shrinkage LDA, 5-fold):
+- **Three stages of the side code** (62 ms bins, train on one stage, test on another; AUC, group SE):
+
+  | Train ↓ / test → | E 100–225 ms | M 225–475 ms | L 475–790 ms |
+  |---|---|---|---|
+  | E | 0.571 (0.015) | 0.503 (0.008) | 0.516 (0.008) |
+  | M | 0.508 (0.010) | 0.522 (0.008) | 0.499 (0.008) |
+  | L | 0.533 (0.014) | 0.496 (0.009) | 0.516 (0.010) |
+
+  - The middle stage uses a code of its own: it does not transfer to or from E or L.
+  - The late stage re-uses the early pattern (L → E 0.533, z 2.5; E → L 0.516, z 1.9).
+- **Stage decoders with all bins of a window as features:** E 0.595 (SE 0.019), M 0.548 (0.013), L 0.552 (0.009). Before onset: 0.499.
+- **Gaze (HEOG, right minus left Gabor, all trials):** flat to 380 ms, 0.7 µV at 444 ms, peak 4.0 µV at 631 ms, back to zero by 756 ms. The report screen comes on at 300–330 ms, so the look toward the Gabor's side **follows the screen**; it is not a reflex to the Gabor.
+- **Late side code on gaze-quiet vs gaze-moving halves** (median split on unsigned HEOG shift): quiet 0.562 (0.011), moving 0.539 (0.010); quiet − moving +0.023 (0.012). Stage M: 0.562 vs 0.534. So across all trials the late code is not carried by trials with large eye movement. The crude split also sorts trials by noise, so this is a hint, not a result.
+- **Orientation (vertical vs horizontal, within side):** 100–475 ms 0.536 (0.014), L 0.525 (0.009). Weak.
+- **Contrast spread within subject:** SD of ln contrast 0.145; 90th/10th percentile ratio 1.46.
+- **Unseen-to-all scaling used below** (from round 21 #1, public): unseen keeps 0.59 of the all-trial late effect (0.040 of 0.068) and 0.42 of the early one. Group SE for an unseen-only AUC: 0.012 at 102 trials, so about 0.011 at the roughly 150 kept unseen trials.
+
+**Ranked list**
+
+1. **AUDIT, TOP PICK: is the late location code of a seen stimulus carried by the eyes? Power about 0.90.**
+   - **Claim audited:** a stronger late location code (or a lateralised late negativity) on seen trials reflects cortical broadcast or maintenance (Salti 2015; Dembski 2021; our own round 21 #1, where the late seen advantage was left uninterpreted). The generic flaw: with a delayed report, people look back to where the seen stimulus was, and EOG regression removes only the corneo-retinal part of that.
+   - **Question:** on seen trials in ds006171, how much of the late side code (0.623) is kept on trials with no look toward either side?
+   - **Data:** ds006171 prep with EOG channels, 30 subjects, about 140 kept seen trials each. Seen trials only; no seen − unseen contrast is computed.
+   - **Rivals (stated first):** (a) neural: the look-free trials keep the code (share ≥ 0.75); (b) gaze-borne: the code sits on the look trials (share ≤ 0.33, i.e. look-free seen trials fall to about the unseen level); (c) noise sorting: quiet trials are simply cleaner, which inflates the share. So the same split is run in stage E, where no look exists, as the reference; (d) HEOG too noisy to find the looks (median unsigned shift 19.6 µV against a 4–8 µV mean look), in which case the audit is blind and must say so.
+   - **Both outcomes:** NEURAL removes the ocular rival from round 21 #1 and licenses stage L in study 2. GAZE-BORNE is a warning for every delayed-report decoding result, including ours.
+   - **Kill test (label-free):** a look detector on HEOG steps in 300–790 ms, checked on all Gabor trials (look direction must agree with Gabor side; nominal catch side must not). Then pseudo-seen sets at each subject's real seen count in two planted worlds. NEURAL world: untouched. GAZE-BORNE world: late segments swapped across sides on look-free trials. Pass: right call ≥ 0.80 in both, wrong call ≤ 5%, repeated with 30% of looks hidden from the detector.
+   - **Power arithmetic:** share R = (AUC on look-free seen trials − 0.5) / 0.123. A look-free half is about 70 trials; the anchor shows halving trials raises the group SE by about 1.2, so SE(AUC) ≈ 0.019 and SE(R) ≈ 0.019 / 0.123 = 0.155.
+     - NEURAL call needs the 95% lower bound above 0.5, i.e. R̂ > 0.755. If the truth is R = 1.0: z = 1.58, power 0.94. If R = 1.1, as the all-trial anchor suggests: 0.99.
+     - GAZE-BORNE call needs the upper bound below 0.75, i.e. R̂ < 0.495. If the truth is R = 0.33: z = 1.06, power 0.86.
+     - Chance the detector passes its kill test: about 0.65. If it fails, 0.7 h is spent.
+   - **Prior art (unverified):** work on eye movements and awareness is about microsaccade **rate** (White & Rolfs 2016; White, Moreland & Rolfs 2022, "oculomotor freezing"). One search found no study testing whether a look toward a seen near-threshold stimulus carries late location decoding. Whether Salti 2015 controlled gaze is not known from the snippets; read it.
+   - **Value 5, about 2.5 h. Score 5 × 0.90 × 0.65 ÷ 2.5 = 1.2.**
+
+2. **ORIGINAL: which stage does an unreported Gabor reach? Power about 0.75.**
+   - **Question:** the unseen late side code (0.540 over 300–600 ms) straddles two stages with unrelated codes. On unseen trials, is it the middle-stage code (225–475 ms), the late recurrence of the early pattern (475–790 ms), or both?
+   - **Data:** ds006171, same prep. Stage decoders are trained on all Gabor trials in the training folds and scored on held-out unseen trials only. No seen − unseen contrast, and the 300–600 ms total is not re-tested.
+   - **Rivals (stated first):** (a) second stage without report: unseen M above chance. The M code does not transfer from E, so this is processing beyond the first sensory response, of the kind the N2pc literature calls attention without awareness; (b) passive trace: unseen trials carry only the early pattern, seen again at L, with M at chance; (c) both stages, scaled down in proportion; (d) contamination by seen-but-unreported trials: see study 3; (e) decoders trained mostly on seen trials may not fit unseen ones, so unseen-only decoders are the stated secondary.
+   - **Both outcomes:** M-ONLY says an unreported stimulus is transformed into a second code yet never reported. L-ONLY says only the sensory pattern lingers or returns. BOTH says the full sequence runs at reduced strength, which points to graded processing over a late all-or-none gate.
+   - **Kill test (label-free):** pseudo-unseen sets at each subject's real unseen count. Each stage's code is thinned to 0.59 strength by swapping that stage's segment across sides in 41% of trials. Three planted worlds: M-only, L-only, both. Pass: right call ≥ 0.80 in the two one-stage worlds, a false one-stage call ≤ 5% in the both world.
+   - **Power arithmetic:** all-trial stage AUCs are M 0.548 and L 0.552; SE for unseen-only scoring is about 0.011 per stage and 0.016 for M − L.
+     - One-stage worlds: the known 0.040 must sit in one stage, so that stage is about 0.555 and the other 0.50. Stage test z = 5.0. M − L z = 0.055 / 0.016 = 3.4, power 0.93.
+     - Both world (0.59 scaling): M 0.528 (z 2.5), L 0.531 (z 2.8). Each passes alone in about 0.71 and 0.80, both together in about 0.55; at least one in 0.9.
+     - Weighted over the three worlds: about 0.75. Chance the kill test passes: about 0.6.
+   - **Not powered, so descriptive only:** temporal generalisation of the unseen code (E ↔ L on unseen is predicted at 0.517 against an SE of 0.016, z 1.0) and its topography (frontal late AUC is 0.519 on all trials, so about 0.51 on unseen, z < 1). **These are the two follow-ups the coordinator suggested; on the arithmetic they are blind, and the stage contrast is the powered form of the same question.**
+   - **Prior art (unverified):** King, Pescetelli & Dehaene 2016 (MEG, masked gratings) compared sustained and dynamic models with temporal generalisation and report that early estimators generalise only weakly on unseen trials. Salti 2015 decoded location for seen and unseen-correct trials. Woodman & Luck 2003 (from memory) found an N2pc for masked, unreported targets. No hit separates a second-stage code from a recurring early pattern on unseen, unmasked stimuli.
+   - **Value 7.5, about 3 h. Score 7.5 × 0.75 × 0.6 ÷ 3 = 1.1.**
+
+3. **ORIGINAL: could seen-but-unreported trials explain the unseen code? Gaze as a contamination meter. Power about 0.6.**
+   - **Question:** if the unseen late code came from a minority of trials that were really seen, the unseen class would also show part of the seen-trial look toward the Gabor. Does it?
+   - **Data:** ds006171, HEOG and posterior decoder outputs, seen and unseen classes, one joint bootstrap over subjects.
+   - **Rivals (stated first):** (a) contamination: a share p ≥ 0.33 of unseen trials behave like seen ones (0.040 / 0.123 = 0.33 is the share needed to produce the whole unseen code); (b) a real code on unreported trials: p near 0; (c) the look follows the "yes" decision and not the seeing, so misreported trials would not look either. Rival (c) cannot be excluded here, so the claim is limited to trials that are seen-like in eye behaviour.
+   - **Both outcomes:** p clearly below 0.33 removes the cheapest deflation of the unseen code. A p compatible with 0.33 means the round 21 finding must be reported as possibly a labelling effect.
+   - **Kill test (label-free):** pseudo-unseen sets built from pseudo-seen and look-free trials at planted p = 0, 0.33 and 0.5, with the all-trial look template added to the planted share. Pass: rejection of p ≥ 0.33 in ≥ 0.80 at p = 0, in ≤ 5% at p = 0.33.
+   - **Power arithmetic:** D = (HEOG AUC unseen − 0.5) − 0.33 × (HEOG AUC seen − 0.5). With the public numbers (0.493, SE 0.016; 0.612, SE 0.022; share 0.33, SE 0.106): SE(D) = √(0.016² + (0.33 × 0.022)² + (0.112 × 0.106)²) = 0.021.
+     - If the truth is p = 0, D = −0.037, z 1.74, one-sided power 0.54.
+     - A step-based look measure (study 1's detector) should lift the seen HEOG AUC toward 0.65; then D = −0.050, z 2.2, power 0.72. Taken as about 0.6.
+     - The public summary numbers already give z ≈ −2.05, so the sealed run mainly adds the joint bootstrap and the better detector. It is not a blind test of a new quantity, and is labelled so.
+   - **Prior art (unverified):** criterion contamination of "unseen" classes is a standard objection (from memory: Eriksen 1960; Peters & Lau 2015). The searches found no use of gaze behaviour as the meter.
+   - **Value 5, about 1 h on top of study 1. Score 5 × 0.6 ÷ 1 = 3.0 as an add-on; it cannot run before study 1's detector exists.**
+
+4. **ORIGINAL: does an unreported Gabor change detection at the same place on the next trial? Power about 0.4.**
+   - **Question:** after an unseen Gabor on one side, is the next Gabor detected more (or less) often on the same side than on the other?
+   - **Data:** ds006171 events files only (35 subjects, about 344 Gabor trials each). Behaviour only.
+   - **Rivals (stated first):** (a) location trace helps: same side > other side; (b) adaptation or inhibition of return: same side < other side; (c) no consequence: the late unseen code is inert for later behaviour; (d) staircase: if contrast is adjusted per side, a miss raises the next same-side contrast. Contrast is therefore matched within side, and (d) is checked first from the contrast column alone. The same contrast after a **seen** Gabor is the positive control.
+   - **Both outcomes:** a same-side effect after unseen trials gives the unseen code a behavioural consequence. A tight null with a clear effect after seen trials says the code is kept but not used.
+   - **Kill test (label-free):** responses shuffled within subject, side and contrast bin; planted same-side changes of 1.5 and 3 points. Pass: detection ≥ 0.80 at 3 points, false calls ≤ 5%.
+   - **Power arithmetic:** about 150 Gabor trials follow an unseen Gabor, 75 per cell. Per-subject SE of the difference = √(2 × 0.25 / 75) = 0.082; group SE = 0.082 / √35 = 0.014.
+     - At 3 points: z 2.2, power 0.59. At 1.5 points: z 1.1, power 0.19. The real size is not on record; taken as about 0.4.
+     - **Rule: run the kill test only. If detection at 3 points is below 0.80, drop without a re-cut.**
+   - **Prior art (unverified, from memory, not searched):** inter-trial location priming and serial dependence in detection are dense for seen stimuli (Maljkovic & Nakayama 1996; Fründ 2014). The unseen-trial version in near-threshold detection was not found.
+   - **Value 5, about 1.5 h. Score 5 × 0.4 ÷ 1.5 = 1.3.**
+
+**Considered and dropped by the planner (power arithmetic; label-free anchors only):**
+- Temporal generalisation or topography of the unseen code as a study of its own: z about 1 (see study 2).
+- Orientation code on unseen trials (location only, or content too?): all-trial AUC 0.536, so about 0.515–0.52 on unseen against an SE of 0.014; z about 1.2.
+- Which stage scales with contrast: top vs bottom contrast tertile predicts an E gap of 0.030 against an SE of 0.015 (z 2.0), stage interaction z 1.5. Without labels a late all-or-none stage also rises with contrast, so the rivals do not separate.
+- Mixture test on unseen decoder evidence (a seen-like minority vs a uniform shift): single-trial d′ is 0.44; the bifurcation rounds showed this is blind.
+- Unseen code split by the speed of the "no" answer: response time is a noisy proxy (log SD 0.21), power about 0.3, and it sits close to round 21 #4's sealed question.
+- Cohen: projecting seen and unseen onto the face-vs-mask-only axis. It is round 19 #1's R in decoding form and is entangled with item 4's known outcome.
+- When the look toward a seen Gabor starts: already answered by the label-free anchor (after the screen).
+- Early seen advantage explained by prestimulus lateralised alpha: prior art dense (Melcón 2024 on this dataset), and the known effect is too small to explain +0.127, so only one outcome is likely.
+- Confirming the late re-use of the early pattern: z 2.5 in the anchor, but all 30 subjects have now been looked at and no fresh lateralised dataset is on disk. It is reported inside study 2 as a label-free description.
+- ds001810 and Sergent decoded outputs: no measure there is both strong (ds001810 decoder 0.53) and unused.
+
+**Do first (top pick, #1):** write the HEOG look detector and run its label-free check on all Gabor trials in `prep_eog` (about 30 min, 1 process): looks in 300–790 ms must point to the Gabor's side above chance, and on catch trials must not follow the nominal side. Then run the two planted worlds. If the right-call rate is below 0.80 in either world, drop #1 and #3 and go to #2, which needs no look detector for its unseen-only tests. If it passes, read Salti 2015's eye-movement methods in full, write the prereg and seal.
