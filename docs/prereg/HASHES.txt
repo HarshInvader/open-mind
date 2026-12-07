@@ -240,3 +240,13 @@ cc8bea01d676afe404cb8ca493920d63e09bde3a79a6374f17176a5933f6b22b  experiments/ds
 7459dc406ce048189b9867eafbc3b1b3e41275eb19a3c24d3e24542037e781e3  experiments/false_alarm_late/killtest.py  2026-12-07T23:04:16Z
 fdbc51a1bc4b1f57e27a9a78dfab9c682175af60dadfed257b252f2c4bc4a3b6  experiments/false_alarm_late/out/killtest.json  2026-12-07T23:04:16Z
 3d8cad6af9a0e243bbd2b9ffb0ee704014048df524a2f103840f1111a949ae14  experiments/false_alarm_late/inputs_manifest.txt  2026-12-07T23:04:16Z
+6d9a039e76266ad61e867825b9f046ee869ebbead024b87a3676701f5d1728d5  experiments/slow_state_audit/DESIGN.md  2026-12-07T23:24:36Z
+e12e9fc81d893dfe34a653ec40f8f1cf66ddd6529cf6815833f142789d241c09  experiments/slow_state_audit/run.py  2026-12-07T23:24:36Z
+6afb346a704e9249222a37f61a095d1b9f8e8ba43f8a14fd1bc0f3463fc2e9a0  experiments/slow_state_audit/killtest.py  2026-12-07T23:24:36Z
+5c434c1b8a875c54984fa92f1f25c92597290cb3d0f6fcc09e3c4542a110dc9d  experiments/slow_state_audit/out/killtest.json  2026-12-07T23:24:36Z
+3dde81befbd4a4c03dd3f654610696ce4315174e3de38f335bdb1259fd6da55d  experiments/slow_state_audit/inputs_manifest.txt  2026-12-07T23:24:36Z
+a52ba0785438de4650cccf0e539f9691ae0ce988ab461baaf291b04882aeebfc  experiments/late_location/run.py  2026-12-07T23:24:36Z
+7cec37e469197762eca9581169d48f559f94dea211cb48e615e8039812a3147e  experiments/ds006171_van/killtest.py  2026-12-07T23:24:36Z
+387218032eaa5f73ad481d5970751cf1400c656dfd950bdf34a7db25b3fb787e  experiments/ds006171_r/killtest.py  2026-12-07T23:24:36Z
+f2434d4539dc31396874186a4a6d89ea2068b47efb1586dc5b10cb3a210fe346  experiments/tg_jitter_audit/prep_tg.py  2026-12-07T23:24:36Z
+cc8bea01d676afe404cb8ca493920d63e09bde3a79a6374f17176a5933f6b22b  experiments/ds006171_van/prep.py  2026-12-07T23:24:36Z
