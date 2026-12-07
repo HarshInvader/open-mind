@@ -1006,3 +1006,6 @@ Five studies, all on data already on disk; zero download. Mix: 4 original (#1 is
   - Kill-test detection for a 25% modulation was 0.78 at 3.2 µV (an upper bound) and about 0.56 at 2.4 µV, against a gate of 0.80. False calls were 0.053–0.056, against 0.05. No re-cut.
   - Label-free side note (descriptive only): late Pz amplitude carries over between consecutive trials (−0.085 µV per µV, t −4.5). Any future history analysis on this dataset must subtract an unseen-trial or catch baseline.
   - Next: round 21 #4 (do unreported stimuli slow the "no" answer?; behaviour only). Round 21 #3 waits on a coordinator ruling about round 19 #3's "no re-cut".
+- **Round 21 #4 (is a miss slower than a correct rejection?): SEALED (bc4c7da, hashes 2026-12-07T21:09:33Z).**
+  - Primary: Cohen, levels with a not-seen rate ≥ 0.9. The kill test passed, including the short-lapse worlds the independent review added: false calls ≤ 0.035, detection at 3% 1.00.
+  - The sealed run.py refuses to run before the Cohen hold ends, so the single run happens at 2026-12-08T00:01Z.
