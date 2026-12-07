@@ -100,3 +100,12 @@ Source: arXiv:2609.33366 (doi:10.48550/arXiv.2609.33366, full text read). Their 
 - **What is untested.** Whether conscious-content decoding sits in lattice vertices more than in size-matched paralattice vertices. This split comes from connectivity alone, so it is not chosen with the consciousness data in view, unlike the usual hand-drawn posterior and prefrontal ROIs.
 - **Open data.** COGITATE fMRI (its data account is still an owner step; see docs/ACCOUNTS.md) and the HCP. It needs the lattice map, which the abstract does not say is released.
 - **Bears on a current study.** Not yet. It would need a sealed prereg once the map is available.
+
+## Added 2026-12-07 (paper watch)
+
+### Bursting as a known way to raise complexity without consciousness (bears on #8 and lz_slope)
+
+- **Source.** Rossi Sebastiano, ... Massimini, Pigorini, Garbarini 2026, Brain Stimulation, doi:10.1016/j.brs.2026.103274 (abstract only). In newborns, touch-evoked complexity (sPCI) was higher during bursting sleep than awake; infants showed the adult pattern.
+- **What is untested.** Whether our surrogate gate (#8) flags bursty signals as "spectral/shape" rather than "integrative", and whether LZ-type measures on neonatal sleep EEG pass it.
+- **Open data.** An open neonatal sleep EEG set would be needed; none is checked yet.
+- **Bears on a current study.** #8 as a planted-case check: add a synthetic bursting signal to the gate's test set.

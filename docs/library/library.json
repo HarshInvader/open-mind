@@ -1,6 +1,6 @@
 {
  "_about": "Open Mind paper library. One record per paper or dataset. read_depth says whether the full text or only the abstract was read. verified=true means the DOI was opened and its title and authors matched (Crossref or DataCite, 2026-11-19); numbers come from the text that was read. Generated LIBRARY.md and site/library.html read this file.",
- "updated": "2026-11-28",
+ "updated": "2026-12-07",
  "topics": [
   "Theories tested",
   "Measuring consciousness",
@@ -6257,6 +6257,56 @@
    "relevance": "useful",
    "in_news": false,
    "added": "2026-11-28",
+   "verified": true
+  },
+  {
+   "id": "rossi-sebastiano-2026-spci-development",
+   "title": "Brain complexity reverses across sleep and wakefulness in early human development",
+   "authors": "Rossi Sebastiano A, Russo S, Poles K, Mannini F, Favaro J, Mikulan EP, Peila C, Bertino E, Coscia A, Ronga I, Massimini M, Avanzini P, Pigorini A, Garbarini F",
+   "year": 2026,
+   "venue": "Brain Stimulation",
+   "doi": "10.1016/j.brs.2026.103274",
+   "url": "https://doi.org/10.1016/j.brs.2026.103274",
+   "kind": "Paper",
+   "topic": "Measuring consciousness",
+   "read_depth": "abstract",
+   "question": "Does perturbational complexity separate sleep from wake in newborns and infants as it does in adults?",
+   "tried": "A sensory PCI (sPCI) computed from EEG responses to touch, in place of TMS, so it can be used in infants.",
+   "method_data": "sPCI validated in adults, then applied to newborns and infants across sleep and wake; neonatal bursting sleep activity analysed separately. Sample sizes are cut off in the abstract record we opened.",
+   "key_results": "Infants show the adult pattern, with higher sPCI awake. Newborns show the opposite trend, with higher complexity in sleep, and significantly higher sPCI during bursting sleep activity than in wake or in low-voltage background sleep.",
+   "limits": "(abstract only; paywalled) Sample sizes and effect sizes not readable. sPCI from touch-evoked responses is not validated against TMS-PCI in infants. 'Trend' for the newborn sleep-wake difference.",
+   "ideas_for_us": "A case where a complexity measure tracks a developmental function, not the level of consciousness. Add to our list of known failure modes for complexity-as-consciousness measures (lz_slope; the surrogate gate in #8): complexity rises with bursting, which is a signal-shape property that a surrogate test should catch.",
+   "touches": [
+    "lz_slope",
+    "#8",
+    "constraint_ledger"
+   ],
+   "relevance": "useful",
+   "in_news": false,
+   "added": "2026-12-07",
+   "verified": true
+  },
+  {
+   "id": "annen-2026-composite-framework-doc",
+   "title": "Toward a composite framework of consciousness: Integrating brain-body interactions, sentience, and neuroimaging in disorders of consciousness",
+   "authors": "Annen J, van Erp WS, Naccache L, Marinazzo D",
+   "year": 2026,
+   "venue": "Imaging Neuroscience",
+   "doi": "10.1162/imag.a.1477",
+   "url": "https://doi.org/10.1162/imag.a.1477",
+   "kind": "Review",
+   "topic": "Measuring consciousness",
+   "read_depth": "abstract",
+   "question": "How should consciousness be assessed in patients who cannot communicate?",
+   "tried": "Combine behaviour, neuroimaging and brain-body (heart, breath, gut) measures into one profile, adding sentience to the usual focus on cognitive awareness.",
+   "method_data": "Perspective; no new data.",
+   "key_results": "States that neuroimaging and EEG have revealed covert consciousness in up to 40% of patients judged unresponsive (a figure from earlier work, not new here).",
+   "limits": "(abstract only) Perspective with no new test.",
+   "ideas_for_us": "Context only. Interoceptive measures are a candidate extra channel if we ever build a DoC benchmark, but they need their own validation.",
+   "touches": [],
+   "relevance": "context",
+   "in_news": false,
+   "added": "2026-12-07",
    "verified": true
   }
  ]

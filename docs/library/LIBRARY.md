@@ -1,8 +1,8 @@
 # Open Mind library
 
-Generated from `library.json` on 2026-11-28. Do not edit by hand.
+Generated from `library.json` on 2026-12-07. Do not edit by hand.
 
-246 entries: 52 read in full, 194 from the abstract only. Every DOI was opened and its title and authors checked.
+248 entries: 52 read in full, 196 from the abstract only. Every DOI was opened and its title and authors checked.
 
 Relevance: **core** bears on a current study; **useful** may shape one; **context** is background.
 
@@ -853,7 +853,7 @@ Botvinick et al. (1998). *Nature 391:756-756*. [doi:10.1038/35784](https://doi.o
 - **For us:** Evidence grade B in the constraint ledger; every theory on the scorecard is checked against it.
 - **Touches:** constraint_ledger, C53
 
-## Measuring consciousness (114)
+## Measuring consciousness (116)
 
 ### Bifurcation dynamics in a shared network beyond sensory areas characterize conscious auditory perception independently of report
 
@@ -1173,6 +1173,18 @@ Jeantin L et al. (2026). *PNAS Nexus*. [doi:10.1093/pnasnexus/pgag048](https://d
 - **Limits:** Propofol n=5, not classified.
 - **For us:** Complexity measures in sleep and propofol, intracranial only.
 - **Touches:** Task #5 transfer
+
+### Brain complexity reverses across sleep and wakefulness in early human development
+
+Rossi Sebastiano A, Russo S, Poles K, Mannini F, Favaro J, Mikulan EP, Peila C, Bertino E, Coscia A, Ronga I, Massimini M, Avanzini P, Pigorini A, Garbarini F (2026). *Brain Stimulation*. [doi:10.1016/j.brs.2026.103274](https://doi.org/10.1016/j.brs.2026.103274). Paper, abstract only, **useful**.
+
+- **Question:** Does perturbational complexity separate sleep from wake in newborns and infants as it does in adults?
+- **Idea tested:** A sensory PCI (sPCI) computed from EEG responses to touch, in place of TMS, so it can be used in infants.
+- **Data and method:** sPCI validated in adults, then applied to newborns and infants across sleep and wake; neonatal bursting sleep activity analysed separately. Sample sizes are cut off in the abstract record we opened.
+- **Results:** Infants show the adult pattern, with higher sPCI awake. Newborns show the opposite trend, with higher complexity in sleep, and significantly higher sPCI during bursting sleep activity than in wake or in low-voltage background sleep.
+- **Limits:** (abstract only; paywalled) Sample sizes and effect sizes not readable. sPCI from touch-evoked responses is not validated against TMS-PCI in infants. 'Trend' for the newborn sleep-wake difference.
+- **For us:** A case where a complexity measure tracks a developmental function, not the level of consciousness. Add to our list of known failure modes for complexity-as-consciousness measures (lz_slope; the surrogate gate in #8): complexity rises with bursting, which is a signal-shape property that a surrogate test should catch.
+- **Touches:** lz_slope, #8, constraint_ledger
 
 ### Electrophysiological markers of surprise-induced failures of visual and auditory awareness
 
@@ -1945,6 +1957,17 @@ Yu M, Xiao X, Ding J, Zhao M, Cruz S, Hu N, Zhang M, Laureys S, Di H, Chen Y (20
 - **Limits:** Small; task-based.
 - **For us:** Context.
 - **Touches:** Study 2
+
+### Toward a composite framework of consciousness: Integrating brain-body interactions, sentience, and neuroimaging in disorders of consciousness
+
+Annen J, van Erp WS, Naccache L, Marinazzo D (2026). *Imaging Neuroscience*. [doi:10.1162/imag.a.1477](https://doi.org/10.1162/imag.a.1477). Review, abstract only, **context**.
+
+- **Question:** How should consciousness be assessed in patients who cannot communicate?
+- **Idea tested:** Combine behaviour, neuroimaging and brain-body (heart, breath, gut) measures into one profile, adding sentience to the usual focus on cognitive awareness.
+- **Data and method:** Perspective; no new data.
+- **Results:** States that neuroimaging and EEG have revealed covert consciousness in up to 40% of patients judged unresponsive (a figure from earlier work, not new here).
+- **Limits:** (abstract only) Perspective with no new test.
+- **For us:** Context only. Interoceptive measures are a candidate extra channel if we ever build a DoC benchmark, but they need their own validation.
 
 ### Decoding EEG Bifurcation Dynamics Around Visual Detection Threshold in No-Report
 
