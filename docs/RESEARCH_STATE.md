@@ -1002,3 +1002,7 @@ Five studies, all on data already on disk; zero download. Mix: 4 original (#1 is
   - On seen trials gaze moves toward the Gabor (HEOG late 0.612), so the late seen − unseen difference is not interpreted.
   - Write-up: `experiments/late_location/RESULTS.md`.
   - Next: round 21 #2 (does the previous trial change the late positivity?).
+- **Round 21 #2 (does the previous trial change the late positivity?): DROPPED before sealing.**
+  - Kill-test detection for a 25% modulation was 0.78 at 3.2 µV (an upper bound) and about 0.56 at 2.4 µV, against a gate of 0.80. False calls were 0.053–0.056, against 0.05. No re-cut.
+  - Label-free side note (descriptive only): late Pz amplitude carries over between consecutive trials (−0.085 µV per µV, t −4.5). Any future history analysis on this dataset must subtract an unseen-trial or catch baseline.
+  - Next: round 21 #4 (do unreported stimuli slow the "no" answer?; behaviour only). Round 21 #3 waits on a coordinator ruling about round 19 #3's "no re-cut".

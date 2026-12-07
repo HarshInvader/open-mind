@@ -1,0 +1,42 @@
+sub-01: join ok; kept Gabor 10 (< 100, excluded)
+sub-02: join ok; kept Gabor 298; breaks (IOI > 10 s) 7; median IOI 2.86 s; min response-to-stimulus 1.23 s; winsorised 31
+sub-03: join ok; kept Gabor 177; breaks (IOI > 10 s) 1; median IOI 2.76 s; min response-to-stimulus 1.22 s; winsorised 14
+sub-04: join ok; kept Gabor 331; breaks (IOI > 10 s) 3; median IOI 2.47 s; min response-to-stimulus 1.23 s; winsorised 3
+sub-05: join ok; kept Gabor 269; breaks (IOI > 10 s) 3; median IOI 2.33 s; min response-to-stimulus 1.22 s; winsorised 11
+sub-06: join ok; kept Gabor 348; breaks (IOI > 10 s) 3; median IOI 2.44 s; min response-to-stimulus 1.23 s; winsorised 8
+sub-07: join ok; kept Gabor 355; breaks (IOI > 10 s) 3; median IOI 2.63 s; min response-to-stimulus 1.23 s; winsorised 12
+sub-08: join ok; kept Gabor 131; breaks (IOI > 10 s) 3; median IOI 2.51 s; min response-to-stimulus 1.23 s; winsorised 4
+sub-09: join ok; kept Gabor 22 (< 100, excluded)
+sub-10: join ok; kept Gabor 307; breaks (IOI > 10 s) 3; median IOI 2.32 s; min response-to-stimulus 1.23 s; winsorised 13
+sub-11: join ok; kept Gabor 244; breaks (IOI > 10 s) 3; median IOI 2.36 s; min response-to-stimulus 1.21 s; winsorised 11
+sub-12: join ok; kept Gabor 347; breaks (IOI > 10 s) 3; median IOI 2.34 s; min response-to-stimulus 1.23 s; winsorised 8
+sub-13: join ok; kept Gabor 136; breaks (IOI > 10 s) 3; median IOI 2.48 s; min response-to-stimulus 1.22 s; winsorised 3
+sub-14: join ok; kept Gabor 157; breaks (IOI > 10 s) 3; median IOI 2.33 s; min response-to-stimulus 1.22 s; winsorised 1
+sub-15: join ok; kept Gabor 337; breaks (IOI > 10 s) 3; median IOI 2.44 s; min response-to-stimulus 1.23 s; winsorised 1
+sub-16: join ok; kept Gabor 349; breaks (IOI > 10 s) 3; median IOI 2.38 s; min response-to-stimulus 1.23 s; winsorised 46
+sub-17: join ok; kept Gabor 344; breaks (IOI > 10 s) 3; median IOI 2.53 s; min response-to-stimulus 1.23 s; winsorised 12
+sub-18: join ok; kept Gabor 349; breaks (IOI > 10 s) 2; median IOI 2.41 s; min response-to-stimulus 1.23 s; winsorised 22
+sub-19: join ok; kept Gabor 0 (< 100, excluded)
+sub-20: join ok; kept Gabor 302; breaks (IOI > 10 s) 2; median IOI 2.34 s; min response-to-stimulus 1.21 s; winsorised 5
+sub-21: join ok; kept Gabor 190; breaks (IOI > 10 s) 4; median IOI 2.30 s; min response-to-stimulus 1.21 s; winsorised 2
+sub-22: join ok; kept Gabor 271; breaks (IOI > 10 s) 2; median IOI 2.43 s; min response-to-stimulus 1.23 s; winsorised 7
+sub-23: join ok; kept Gabor 345; breaks (IOI > 10 s) 3; median IOI 2.34 s; min response-to-stimulus 1.23 s; winsorised 17
+sub-24: join ok; kept Gabor 23 (< 100, excluded)
+sub-25: join ok; kept Gabor 357; breaks (IOI > 10 s) 2; median IOI 2.44 s; min response-to-stimulus 1.23 s; winsorised 2
+sub-26: join ok; kept Gabor 228; breaks (IOI > 10 s) 3; median IOI 2.43 s; min response-to-stimulus 1.22 s; winsorised 2
+sub-27: join ok; kept Gabor 263; breaks (IOI > 10 s) 3; median IOI 2.43 s; min response-to-stimulus 1.24 s; winsorised 22
+sub-28: join ok; kept Gabor 203; breaks (IOI > 10 s) 3; median IOI 2.38 s; min response-to-stimulus 1.23 s; winsorised 1
+sub-29: join ok; kept Gabor 2 (< 100, excluded)
+sub-30: join ok; kept Gabor 291; breaks (IOI > 10 s) 1; median IOI 2.34 s; min response-to-stimulus 1.22 s; winsorised 1
+sub-31: join ok; kept Gabor 333; breaks (IOI > 10 s) 3; median IOI 2.47 s; min response-to-stimulus 1.22 s; winsorised 3
+sub-32: join ok; kept Gabor 332; breaks (IOI > 10 s) 11; median IOI 2.63 s; min response-to-stimulus 1.23 s; winsorised 1
+sub-33: join ok; kept Gabor 271; breaks (IOI > 10 s) 3; median IOI 2.59 s; min response-to-stimulus 1.23 s; winsorised 2
+sub-34: join ok; kept Gabor 317; breaks (IOI > 10 s) 2; median IOI 2.54 s; min response-to-stimulus 1.22 s; winsorised 45
+sub-36: join ok; kept Gabor 348; breaks (IOI > 10 s) 3; median IOI 2.36 s; min response-to-stimulus 1.23 s; winsorised 5
+COIN-FLIP REPORTS (pipeline check only): INCONCLUSIVE n 30 excluded {'sub-01': 'kept Gabor trials 10 < 100', 'sub-09': 'kept Gabor trials 22 < 100', 'sub-19': 'kept Gabor trials 0 < 100', 'sub-24': 'kept Gabor trials 23 < 100', 'sub-29': 'kept Gabor trials 2 < 100'}
+  di -0.148 [-0.571, 0.273] p 0.4871 group SE 0.213
+  pos 0.058 [-0.172, 0.276] p 0.6207 group SE 0.115
+  modulation ratio 90% CI [-11.629, 9.361] (meaningless here: no positivity in coin-flip labels)
+  median cells [81.0, 68.0, 78.5, 62.0] | future control n 30 | three-cell ok | run slope ok | shift placebo {'n_shifts': 50, 'p': 0.588, 'null_sd': 0.268, 'null_mean': -0.014, 'signflip_se': 0.213} | tags []
+inputs manifest: MISSING OR STALE (python -I run.py manifest)
+check OK: no answer was read
