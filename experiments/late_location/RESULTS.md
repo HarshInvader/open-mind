@@ -49,3 +49,6 @@ One decoder (37 posterior channels, EOG regressed out within folds) was tested o
   - The sealed verdict (INCONCLUSIVE).
   - The primary analysis, which regresses both EOG pairs out.
   - The point that the unseen late code is not carried by the EOG channels.
+
+## Timing note (2026-12-08, from the round 23 #3 pre-seal review)
+The 64 Hz resampling in `tg_jitter_audit/prep_tg.py` leaves data about 6.8 ms later than their time labels. Window names here are nominal: true sample centres are about 7 ms later. No call changes.

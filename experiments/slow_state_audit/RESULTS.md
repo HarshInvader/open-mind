@@ -36,3 +36,6 @@ Round 23 #3 (is a stimulus that will be seen coded better already at 100–162 m
 - `out/run_real.log`
 - `out/killtest.json`
 - `DESIGN.md`
+
+## Timing note (2026-12-08, from the round 23 #3 pre-seal review)
+The 64 Hz resampling in `tg_jitter_audit/prep_tg.py` leaves data about 6.8 ms later than their time labels. Window names here are nominal: true sample centres are about 7 ms later. No call changes.
