@@ -22,7 +22,8 @@ ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT / "experiments" / "ds006171_van"))
 import prep as V          # constants and helpers reused unchanged
 
-OUT = HERE / "out" / "prep"
+OUT = HERE / "out" / ("prep_eog" if "--eog" in sys.argv else "prep")
+EOG = "--eog" in sys.argv          # round 21 #1: also store the VEOG and HEOG waveforms
 TMIN, TMAX, SF_OUT = -0.2, 1.0, 64
 RESP = (124, 125)
 
@@ -101,7 +102,8 @@ def prep(sub):
                         contrast=np.array(con)[kept_rows], resp_t=np.array([trials[i][3] for i in kept_rows]),
                         keep=keep, rej_roi=rej_roi, rej_veog=rej_veog, rej_heog=rej_heog,
                         veog_pp_late=np.ptp(veog[:, t >= 0.4], axis=1), bad=np.array(bad, dtype=str),
-                        n_no_pd=int((~ok_pd).sum()))
+                        n_no_pd=int((~ok_pd).sum()),
+                        **({"veog": veog.astype(np.float32), "heog": heog.astype(np.float32)} if EOG else {}))
     print(f"{sub}: trials {len(trials)}, kept {int(keep.sum())}/{len(keep)}, bad {len(bad)}", flush=True)
 
 
@@ -126,7 +128,7 @@ def screen():
 
 
 if __name__ == "__main__":
-    a = sys.argv[1:]
+    a = [x for x in sys.argv[1:] if x != "--eog"]
     if a == ["screen"]:
         screen()
     else:
