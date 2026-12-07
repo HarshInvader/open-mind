@@ -1,0 +1,24 @@
+cohen: 40 subjects, 2000 runs, 105 s
+  NULL   SLOWING 0.029 bound 0.967 | M -0.00% (sd 0.33) B -0.01% (sd 0.89) planted M 0.00% raw M -0.00%
+  S1.5   SLOWING 0.982 bound 0.015 | M +1.50% (sd 0.35) B -0.01% (sd 0.89) planted M 1.49% raw M +1.49%
+  S3     SLOWING 1.000 bound 0.000 | M +2.97% (sd 0.41) B -0.01% (sd 0.89) planted M 2.96% raw M +2.96%
+  D1.5   SLOWING 0.840 bound 0.158 | M +1.01% (sd 0.34) B +1.97% (sd 0.90) planted M 1.01% raw M +1.01%
+  D3     SLOWING 1.000 bound 0.000 | M +2.01% (sd 0.37) B +3.91% (sd 0.94) planted M 2.01% raw M +2.01%
+  LAPSE  SLOWING 0.036 bound 0.959 | M +0.03% (sd 0.33) B +0.25% (sd 0.89) planted M 0.00% raw M +0.82%
+  LAPSE without the local baseline: {'SLOWING': 0.64, 'BOUND': 0.351, 'INCONCLUSIVE': 0.009}
+ds006171: 35 subjects, 2000 runs, 134 s
+  NULL   SLOWING 0.036 bound 0.500 | M -0.00% (sd 0.66) B +nan% (sd nan) planted M 0.00% raw M +0.00%
+  S1.5   SLOWING 0.631 bound 0.059 | M +1.49% (sd 0.67) B +nan% (sd nan) planted M 1.49% raw M +1.49%
+  S3     SLOWING 0.984 bound 0.000 | M +2.96% (sd 0.70) B +nan% (sd nan) planted M 2.95% raw M +2.95%
+  LAPSE  SLOWING 0.013 bound 0.475 | M -0.24% (sd 0.65) B +nan% (sd nan) planted M 0.00% raw M +0.51%
+  LAPSE without the local baseline: {'SLOWING': 0.149, 'INCONCLUSIVE': 0.4505, 'BOUND': 0.4005}
+sergent: 18 subjects, 2000 runs, 184 s
+  NULL   SLOWING 0.034 bound 0.053 | M +0.02% (sd 1.01) B +0.00% (sd 2.43) planted M 0.00% raw M +0.01%
+  S1.5   SLOWING 0.355 bound 0.019 | M +1.50% (sd 1.03) B +0.00% (sd 2.43) planted M 1.48% raw M +1.49%
+  S3     SLOWING 0.794 bound 0.001 | M +2.97% (sd 1.07) B +0.00% (sd 2.43) planted M 2.95% raw M +2.96%
+  D1.5   SLOWING 0.226 bound 0.027 | M +1.08% (sd 1.02) B +1.98% (sd 2.44) planted M 1.06% raw M +1.07%
+  D3     SLOWING 0.558 bound 0.003 | M +2.13% (sd 1.05) B +3.91% (sd 2.47) planted M 2.11% raw M +2.12%
+  LAPSE  SLOWING 0.018 bound 0.058 | M -0.31% (sd 1.02) B -1.31% (sd 2.43) planted M 0.00% raw M +1.09%
+  LAPSE without the local baseline: {'SLOWING': 0.2175, 'INCONCLUSIVE': 0.752, 'BOUND': 0.0305}
+gates (cohen): {'null_false': 0.029, 's3_detect': 1.0, 's3_bound': 0} PASS 184 s
+OMP_NUM_THREADS=1 nice -n 20 ../../.venv/bin/python -I killtest.py  183.76s user 0.33s system 99% cpu 3:04.19 total

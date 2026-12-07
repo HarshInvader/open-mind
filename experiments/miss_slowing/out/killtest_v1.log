@@ -1,0 +1,24 @@
+cohen: 40 subjects, 2000 runs, 125 s
+  NULL   detect 0.029 graded 0.001 bound 0.967 | M -0.00% (sd 0.33) B -0.01% (sd 0.89) planted M 0.00% raw M -0.00%
+  S1.5   detect 0.982 graded 0.029 bound 0.015 | M +1.50% (sd 0.35) B -0.01% (sd 0.89) planted M 1.49% raw M +1.49%
+  S3     detect 1.000 graded 0.033 bound 0.000 | M +2.97% (sd 0.41) B -0.01% (sd 0.89) planted M 2.96% raw M +2.96%
+  D1.5   detect 0.840 graded 0.526 bound 0.158 | M +1.01% (sd 0.34) B +1.97% (sd 0.90) planted M 1.01% raw M +1.01%
+  D3     detect 1.000 graded 0.983 bound 0.000 | M +2.01% (sd 0.37) B +3.91% (sd 0.94) planted M 2.01% raw M +2.01%
+  LAPSE  detect 0.037 graded 0.004 bound 0.959 | M +0.03% (sd 0.33) B +0.25% (sd 0.89) planted M 0.00% raw M +0.82%
+  LAPSE without the local baseline: {'GRADED': 0.6395, 'BOUND': 0.351, 'SLOWING': 0.0005, 'INCONCLUSIVE': 0.009}
+ds006171: 35 subjects, 2000 runs, 156 s
+  NULL   detect 0.036 graded 0.000 bound 0.500 | M -0.00% (sd 0.66) B +nan% (sd nan) planted M 0.00% raw M +0.00%
+  S1.5   detect 0.631 graded 0.000 bound 0.059 | M +1.49% (sd 0.67) B +nan% (sd nan) planted M 1.49% raw M +1.49%
+  S3     detect 0.984 graded 0.000 bound 0.000 | M +2.96% (sd 0.70) B +nan% (sd nan) planted M 2.95% raw M +2.95%
+  LAPSE  detect 0.013 graded 0.000 bound 0.475 | M -0.24% (sd 0.65) B +nan% (sd nan) planted M 0.00% raw M +0.51%
+  LAPSE without the local baseline: {'SLOWING': 0.149, 'INCONCLUSIVE': 0.4505, 'BOUND': 0.4005}
+sergent: 18 subjects, 2000 runs, 213 s
+  NULL   detect 0.034 graded 0.001 bound 0.053 | M +0.02% (sd 1.01) B +0.00% (sd 2.43) planted M 0.00% raw M +0.01%
+  S1.5   detect 0.355 graded 0.013 bound 0.019 | M +1.50% (sd 1.03) B +0.00% (sd 2.43) planted M 1.48% raw M +1.49%
+  S3     detect 0.794 graded 0.032 bound 0.001 | M +2.97% (sd 1.07) B +0.00% (sd 2.43) planted M 2.95% raw M +2.96%
+  D1.5   detect 0.225 graded 0.043 bound 0.027 | M +1.08% (sd 1.02) B +1.98% (sd 2.44) planted M 1.06% raw M +1.07%
+  D3     detect 0.558 graded 0.236 bound 0.003 | M +2.13% (sd 1.05) B +3.91% (sd 2.47) planted M 2.11% raw M +2.12%
+  LAPSE  detect 0.018 graded 0.001 bound 0.058 | M -0.31% (sd 1.02) B -1.31% (sd 2.43) planted M 0.00% raw M +1.09%
+  LAPSE without the local baseline: {'SLOWING': 0.116, 'INCONCLUSIVE': 0.752, 'GRADED': 0.1015, 'BOUND': 0.0305}
+gates (cohen): {'null_false': 0.029, 's3_detect': 1.0, 's3_bound': 0, 'd3_graded': 0.983, 's3_false_graded': 0.033} PASS 213 s
+OMP_NUM_THREADS=1 nice -n 20 ../../.venv/bin/python -I killtest.py  212.73s user 0.20s system 99% cpu 3:33.17 total

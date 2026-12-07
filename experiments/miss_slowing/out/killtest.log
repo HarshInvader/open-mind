@@ -1,0 +1,33 @@
+cohen: 40 subjects (39 with a primary M), 2000 runs, 148 s
+  NULL          primary M: SLOWING 0.023 FASTER 0.030 BOUND 0.947 mean +0.00% sd +0.34% | pooled M: SLOWING 0.029 FASTER 0.029 mean +0.01%
+  LAPSE 10/0.3  primary M: SLOWING 0.021 FASTER 0.030 BOUND 0.949 mean +0.00% sd +0.33% | pooled M: SLOWING 0.040 FASTER 0.021 mean +0.04%
+  LAPSE 1/0.3   primary M: SLOWING 0.028 FASTER 0.026 BOUND 0.946 mean +0.03% sd +0.33% | pooled M: SLOWING 0.341 FASTER 0.000 mean +0.50%
+  LAPSE 1/0.6   primary M: SLOWING 0.035 FASTER 0.021 BOUND 0.943 mean +0.06% sd +0.33% | pooled M: SLOWING 0.847 FASTER 0.000 mean +0.99%
+  LAPSE 2/0.3   primary M: SLOWING 0.025 FASTER 0.025 BOUND 0.949 mean +0.02% sd +0.33% | pooled M: SLOWING 0.238 FASTER 0.001 mean +0.39%
+  LAPSE 2/0.6   primary M: SLOWING 0.032 FASTER 0.021 BOUND 0.947 mean +0.05% sd +0.33% | pooled M: SLOWING 0.649 FASTER 0.000 mean +0.77%
+  S1.5          primary M: SLOWING 0.983 FASTER 0.000 BOUND 0.015 mean +1.49% sd +0.36% | pooled M: SLOWING 0.987 FASTER 0.000 mean +1.50%
+  S3            primary M: SLOWING 1.000 FASTER 0.000 BOUND 0.000 mean +2.96% sd +0.41% | pooled M: SLOWING 1.000 FASTER 0.000 mean +2.96%
+  D1.5          primary M: SLOWING 0.592 FASTER 0.000 BOUND 0.406 mean +0.74% sd +0.34% | pooled M: SLOWING 0.846 FASTER 0.000 mean +1.02%
+  D3            primary M: SLOWING 0.979 FASTER 0.000 BOUND 0.018 mean +1.46% sd +0.36% | pooled M: SLOWING 1.000 FASTER 0.000 mean +2.01%
+ds006171: 35 subjects (0 with a primary M), 2000 runs, 199 s
+  NULL          primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean    n/a sd    n/a | pooled M: SLOWING 0.033 FASTER 0.025 mean -0.00%
+  LAPSE 10/0.3  primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean    n/a sd    n/a | pooled M: SLOWING 0.013 FASTER 0.065 mean -0.22%
+  LAPSE 1/0.3   primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean    n/a sd    n/a | pooled M: SLOWING 0.043 FASTER 0.017 mean +0.12%
+  LAPSE 1/0.6   primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean    n/a sd    n/a | pooled M: SLOWING 0.071 FASTER 0.010 mean +0.25%
+  LAPSE 2/0.3   primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean    n/a sd    n/a | pooled M: SLOWING 0.037 FASTER 0.020 mean +0.08%
+  LAPSE 2/0.6   primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean    n/a sd    n/a | pooled M: SLOWING 0.052 FASTER 0.015 mean +0.18%
+  S1.5          primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean    n/a sd    n/a | pooled M: SLOWING 0.635 FASTER 0.000 mean +1.49%
+  S3            primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean    n/a sd    n/a | pooled M: SLOWING 0.989 FASTER 0.000 mean +2.97%
+sergent: 18 subjects (7 with a primary M), 2000 runs, 262 s
+  NULL          primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean -0.04% sd +1.70% | pooled M: SLOWING 0.040 FASTER 0.041 mean -0.01%
+  LAPSE 10/0.3  primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean -0.12% sd +1.70% | pooled M: SLOWING 0.017 FASTER 0.067 mean -0.35%
+  LAPSE 1/0.3   primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean -0.04% sd +1.70% | pooled M: SLOWING 0.038 FASTER 0.043 mean -0.04%
+  LAPSE 1/0.6   primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean -0.05% sd +1.69% | pooled M: SLOWING 0.031 FASTER 0.041 mean -0.07%
+  LAPSE 2/0.3   primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean -0.09% sd +1.71% | pooled M: SLOWING 0.028 FASTER 0.053 mean -0.18%
+  LAPSE 2/0.6   primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean -0.13% sd +1.69% | pooled M: SLOWING 0.016 FASTER 0.068 mean -0.36%
+  S1.5          primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean +1.46% sd +1.72% | pooled M: SLOWING 0.346 FASTER 0.001 mean +1.49%
+  S3            primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean +2.94% sd +1.79% | pooled M: SLOWING 0.794 FASTER 0.000 mean +2.97%
+  D1.5          primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean +0.64% sd +1.70% | pooled M: SLOWING 0.217 FASTER 0.004 mean +1.07%
+  D3            primary M: SLOWING 0.000 FASTER 0.000 BOUND 0.000 mean +1.31% sd +1.72% | pooled M: SLOWING 0.557 FASTER 0.000 mean +2.12%
+gates (cohen, primary M): {'null_false': {'NULL': 0.023, 'LAPSE 10/0.3': 0.0215, 'LAPSE 1/0.3': 0.0275, 'LAPSE 1/0.6': 0.035, 'LAPSE 2/0.3': 0.0255, 'LAPSE 2/0.6': 0.0315}, 's3_detect': 1.0, 's3_bound': 0} PASS 262 s
+OMP_NUM_THREADS=1 nice -n 20 ../../.venv/bin/python -I killtest.py  261.42s user 0.73s system 99% cpu 4:22.31 total

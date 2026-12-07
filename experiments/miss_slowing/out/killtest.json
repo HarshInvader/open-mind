@@ -1,0 +1,746 @@
+{
+ "runs": 2000,
+ "het": 0.5,
+ "bound": 0.015,
+ "primary_rate": 0.9,
+ "datasets": {
+  "cohen": {
+   "subjects": 40,
+   "median_with_primary_M": 39.0,
+   "worlds": {
+    "NULL": {
+     "M": {
+      "calls": {
+       "BOUND": 0.9465,
+       "SLOWING": 0.023,
+       "FASTER": 0.03,
+       "INCONCLUSIVE": 0.0005
+      },
+      "slowing": 0.023,
+      "faster": 0.03,
+      "bound": 0.9465,
+      "mean": 4.1969130705539854e-05,
+      "sd": 0.003358944887950739
+     },
+     "Mp": {
+      "calls": {
+       "BOUND": 0.9425,
+       "SLOWING": 0.0285,
+       "FASTER": 0.0285,
+       "INCONCLUSIVE": 0.0005
+      },
+      "slowing": 0.0285,
+      "faster": 0.0285,
+      "bound": 0.9425,
+      "mean": 6.847683207864345e-05,
+      "sd": 0.0033019928039161464
+     }
+    },
+    "LAPSE 10/0.3": {
+     "M": {
+      "calls": {
+       "BOUND": 0.9485,
+       "SLOWING": 0.0215,
+       "FASTER": 0.03
+      },
+      "slowing": 0.0215,
+      "faster": 0.03,
+      "bound": 0.9485,
+      "mean": 3.0868213476358325e-05,
+      "sd": 0.0033308521801121154
+     },
+     "Mp": {
+      "calls": {
+       "BOUND": 0.9385,
+       "SLOWING": 0.0395,
+       "FASTER": 0.0215,
+       "INCONCLUSIVE": 0.0005
+      },
+      "slowing": 0.0395,
+      "faster": 0.0215,
+      "bound": 0.9385,
+      "mean": 0.00042006801543143337,
+      "sd": 0.0032819100936898045
+     }
+    },
+    "LAPSE 1/0.3": {
+     "M": {
+      "calls": {
+       "BOUND": 0.946,
+       "SLOWING": 0.0275,
+       "FASTER": 0.0265
+      },
+      "slowing": 0.0275,
+      "faster": 0.0265,
+      "bound": 0.946,
+      "mean": 0.0002772572918853291,
+      "sd": 0.0033420162270852588
+     },
+     "Mp": {
+      "calls": {
+       "SLOWING": 0.341,
+       "BOUND": 0.6565,
+       "INCONCLUSIVE": 0.0025
+      },
+      "slowing": 0.341,
+      "faster": 0,
+      "bound": 0.6565,
+      "mean": 0.005001652514422078,
+      "sd": 0.003244043663104867
+     }
+    },
+    "LAPSE 1/0.6": {
+     "M": {
+      "calls": {
+       "BOUND": 0.943,
+       "SLOWING": 0.035,
+       "FASTER": 0.0215,
+       "INCONCLUSIVE": 0.0005
+      },
+      "slowing": 0.035,
+      "faster": 0.0215,
+      "bound": 0.943,
+      "mean": 0.000568984648773958,
+      "sd": 0.0033451804553094014
+     },
+     "Mp": {
+      "calls": {
+       "SLOWING": 0.847,
+       "BOUND": 0.151,
+       "INCONCLUSIVE": 0.002
+      },
+      "slowing": 0.847,
+      "faster": 0,
+      "bound": 0.151,
+      "mean": 0.009869448209915952,
+      "sd": 0.00326053422194239
+     }
+    },
+    "LAPSE 2/0.3": {
+     "M": {
+      "calls": {
+       "BOUND": 0.949,
+       "SLOWING": 0.0255,
+       "FASTER": 0.0255
+      },
+      "slowing": 0.0255,
+      "faster": 0.0255,
+      "bound": 0.949,
+      "mean": 0.0002478421659035031,
+      "sd": 0.0033284101209927956
+     },
+     "Mp": {
+      "calls": {
+       "BOUND": 0.7585,
+       "SLOWING": 0.2385,
+       "FASTER": 0.001,
+       "INCONCLUSIVE": 0.002
+      },
+      "slowing": 0.2385,
+      "faster": 0.001,
+      "bound": 0.7585,
+      "mean": 0.003921473172595676,
+      "sd": 0.0032389367634020113
+     }
+    },
+    "LAPSE 2/0.6": {
+     "M": {
+      "calls": {
+       "BOUND": 0.9465,
+       "SLOWING": 0.0315,
+       "FASTER": 0.0215,
+       "INCONCLUSIVE": 0.0005
+      },
+      "slowing": 0.0315,
+      "faster": 0.0215,
+      "bound": 0.9465,
+      "mean": 0.0004801897784296523,
+      "sd": 0.0033369137106770913
+     },
+     "Mp": {
+      "calls": {
+       "SLOWING": 0.6495,
+       "BOUND": 0.345,
+       "INCONCLUSIVE": 0.0055
+      },
+      "slowing": 0.6495,
+      "faster": 0,
+      "bound": 0.345,
+      "mean": 0.007650472406564791,
+      "sd": 0.003254040557858365
+     }
+    },
+    "S1.5": {
+     "M": {
+      "calls": {
+       "SLOWING": 0.983,
+       "BOUND": 0.0155,
+       "INCONCLUSIVE": 0.0015
+      },
+      "slowing": 0.983,
+      "faster": 0,
+      "bound": 0.0155,
+      "mean": 0.014930813621502089,
+      "sd": 0.0035872101457555833
+     },
+     "Mp": {
+      "calls": {
+       "SLOWING": 0.987,
+       "BOUND": 0.0125,
+       "INCONCLUSIVE": 0.0005
+      },
+      "slowing": 0.987,
+      "faster": 0,
+      "bound": 0.0125,
+      "mean": 0.014955956834911197,
+      "sd": 0.003529341617340228
+     }
+    },
+    "S3": {
+     "M": {
+      "calls": {
+       "SLOWING": 1.0
+      },
+      "slowing": 1.0,
+      "faster": 0,
+      "bound": 0,
+      "mean": 0.02960123196283935,
+      "sd": 0.004147945726551363
+     },
+     "Mp": {
+      "calls": {
+       "SLOWING": 1.0
+      },
+      "slowing": 1.0,
+      "faster": 0,
+      "bound": 0,
+      "mean": 0.02962503070594614,
+      "sd": 0.004088902082090929
+     }
+    },
+    "D1.5": {
+     "M": {
+      "calls": {
+       "SLOWING": 0.5915,
+       "BOUND": 0.4055,
+       "INCONCLUSIVE": 0.003
+      },
+      "slowing": 0.5915,
+      "faster": 0,
+      "bound": 0.4055,
+      "mean": 0.007362862175743324,
+      "sd": 0.003423072446559081
+     },
+     "Mp": {
+      "calls": {
+       "SLOWING": 0.846,
+       "BOUND": 0.151,
+       "INCONCLUSIVE": 0.003
+      },
+      "slowing": 0.846,
+      "faster": 0,
+      "bound": 0.151,
+      "mean": 0.01015058056274193,
+      "sd": 0.003414405452747032
+     }
+    },
+    "D3": {
+     "M": {
+      "calls": {
+       "SLOWING": 0.979,
+       "BOUND": 0.0185,
+       "INCONCLUSIVE": 0.0025
+      },
+      "slowing": 0.979,
+      "faster": 0,
+      "bound": 0.0185,
+      "mean": 0.014624550346826515,
+      "sd": 0.0035819783706680527
+     },
+     "Mp": {
+      "calls": {
+       "SLOWING": 0.9995,
+       "BOUND": 0.0005
+      },
+      "slowing": 0.9995,
+      "faster": 0,
+      "bound": 0.0005,
+      "mean": 0.020108949576838845,
+      "sd": 0.0036986347802165347
+     }
+    }
+   }
+  },
+  "ds006171": {
+   "subjects": 35,
+   "median_with_primary_M": 0.0,
+   "worlds": {
+    "NULL": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": null,
+      "sd": null
+     },
+     "Mp": {
+      "calls": {
+       "SLOWING": 0.0325,
+       "BOUND": 0.528,
+       "INCONCLUSIVE": 0.4145,
+       "FASTER": 0.025
+      },
+      "slowing": 0.0325,
+      "faster": 0.025,
+      "bound": 0.528,
+      "mean": -2.2728896856832852e-05,
+      "sd": 0.006403526969262942
+     }
+    },
+    "LAPSE 10/0.3": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": null,
+      "sd": null
+     },
+     "Mp": {
+      "calls": {
+       "INCONCLUSIVE": 0.445,
+       "BOUND": 0.4775,
+       "FASTER": 0.0645,
+       "SLOWING": 0.013
+      },
+      "slowing": 0.013,
+      "faster": 0.0645,
+      "bound": 0.4775,
+      "mean": -0.0022341727010018924,
+      "sd": 0.00644220723843303
+     }
+    },
+    "LAPSE 1/0.3": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": null,
+      "sd": null
+     },
+     "Mp": {
+      "calls": {
+       "SLOWING": 0.043,
+       "BOUND": 0.4925,
+       "INCONCLUSIVE": 0.448,
+       "FASTER": 0.0165
+      },
+      "slowing": 0.043,
+      "faster": 0.0165,
+      "bound": 0.4925,
+      "mean": 0.0012450286436813856,
+      "sd": 0.006461430964263943
+     }
+    },
+    "LAPSE 1/0.6": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": null,
+      "sd": null
+     },
+     "Mp": {
+      "calls": {
+       "INCONCLUSIVE": 0.439,
+       "BOUND": 0.4795,
+       "SLOWING": 0.0715,
+       "FASTER": 0.01
+      },
+      "slowing": 0.0715,
+      "faster": 0.01,
+      "bound": 0.4795,
+      "mean": 0.0024673293205337093,
+      "sd": 0.006455753274855534
+     }
+    },
+    "LAPSE 2/0.3": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": null,
+      "sd": null
+     },
+     "Mp": {
+      "calls": {
+       "SLOWING": 0.0375,
+       "BOUND": 0.493,
+       "INCONCLUSIVE": 0.4495,
+       "FASTER": 0.02
+      },
+      "slowing": 0.0375,
+      "faster": 0.02,
+      "bound": 0.493,
+      "mean": 0.0008298255497298377,
+      "sd": 0.006411553322498187
+     }
+    },
+    "LAPSE 2/0.6": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": null,
+      "sd": null
+     },
+     "Mp": {
+      "calls": {
+       "SLOWING": 0.052,
+       "INCONCLUSIVE": 0.4655,
+       "BOUND": 0.468,
+       "FASTER": 0.0145
+      },
+      "slowing": 0.052,
+      "faster": 0.0145,
+      "bound": 0.468,
+      "mean": 0.0018339077739116076,
+      "sd": 0.006473251900364965
+     }
+    },
+    "S1.5": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": null,
+      "sd": null
+     },
+     "Mp": {
+      "calls": {
+       "SLOWING": 0.635,
+       "BOUND": 0.0515,
+       "INCONCLUSIVE": 0.3135
+      },
+      "slowing": 0.635,
+      "faster": 0,
+      "bound": 0.0515,
+      "mean": 0.014934567484489467,
+      "sd": 0.006546266985561957
+     }
+    },
+    "S3": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": null,
+      "sd": null
+     },
+     "Mp": {
+      "calls": {
+       "SLOWING": 0.9885,
+       "INCONCLUSIVE": 0.011,
+       "BOUND": 0.0005
+      },
+      "slowing": 0.9885,
+      "faster": 0,
+      "bound": 0.0005,
+      "mean": 0.0296724334958753,
+      "sd": 0.006906771754091371
+     }
+    }
+   }
+  },
+  "sergent": {
+   "subjects": 18,
+   "median_with_primary_M": 7.0,
+   "worlds": {
+    "NULL": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": -0.00037207179299386564,
+      "sd": 0.016980165101965476
+     },
+     "Mp": {
+      "calls": {
+       "INCONCLUSIVE": 0.858,
+       "BOUND": 0.0615,
+       "FASTER": 0.041,
+       "SLOWING": 0.0395
+      },
+      "slowing": 0.0395,
+      "faster": 0.041,
+      "bound": 0.0615,
+      "mean": -5.9709617342934924e-05,
+      "sd": 0.010378102901213668
+     }
+    },
+    "LAPSE 10/0.3": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": -0.0011840369469072259,
+      "sd": 0.01697172857925964
+     },
+     "Mp": {
+      "calls": {
+       "INCONCLUSIVE": 0.8615,
+       "BOUND": 0.0555,
+       "FASTER": 0.0665,
+       "SLOWING": 0.0165
+      },
+      "slowing": 0.0165,
+      "faster": 0.0665,
+      "bound": 0.0555,
+      "mean": -0.0034737006145721984,
+      "sd": 0.010262299847045913
+     }
+    },
+    "LAPSE 1/0.3": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": -0.0003692717716171896,
+      "sd": 0.017017418193825583
+     },
+     "Mp": {
+      "calls": {
+       "INCONCLUSIVE": 0.8655,
+       "BOUND": 0.0535,
+       "FASTER": 0.043,
+       "SLOWING": 0.038
+      },
+      "slowing": 0.038,
+      "faster": 0.043,
+      "bound": 0.0535,
+      "mean": -0.0004169622210722456,
+      "sd": 0.010395908073407012
+     }
+    },
+    "LAPSE 1/0.6": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": -0.00048754184769090827,
+      "sd": 0.016889624471863436
+     },
+     "Mp": {
+      "calls": {
+       "INCONCLUSIVE": 0.875,
+       "BOUND": 0.053,
+       "FASTER": 0.041,
+       "SLOWING": 0.031
+      },
+      "slowing": 0.031,
+      "faster": 0.041,
+      "bound": 0.053,
+      "mean": -0.000717326517535692,
+      "sd": 0.010381373407605506
+     }
+    },
+    "LAPSE 2/0.3": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": -0.0008630001967399426,
+      "sd": 0.017052438070415475
+     },
+     "Mp": {
+      "calls": {
+       "INCONCLUSIVE": 0.856,
+       "BOUND": 0.0635,
+       "FASTER": 0.053,
+       "SLOWING": 0.0275
+      },
+      "slowing": 0.0275,
+      "faster": 0.053,
+      "bound": 0.0635,
+      "mean": -0.00176610077574201,
+      "sd": 0.010343809885190612
+     }
+    },
+    "LAPSE 2/0.6": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": -0.001257511264679252,
+      "sd": 0.01692380938386796
+     },
+     "Mp": {
+      "calls": {
+       "INCONCLUSIVE": 0.8645,
+       "BOUND": 0.052,
+       "FASTER": 0.0675,
+       "SLOWING": 0.016
+      },
+      "slowing": 0.016,
+      "faster": 0.0675,
+      "bound": 0.052,
+      "mean": -0.0035659946703842536,
+      "sd": 0.010325796340820582
+     }
+    },
+    "S1.5": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": 0.014600374142785994,
+      "sd": 0.017242160523822384
+     },
+     "Mp": {
+      "calls": {
+       "INCONCLUSIVE": 0.635,
+       "SLOWING": 0.346,
+       "BOUND": 0.0185,
+       "FASTER": 0.0005
+      },
+      "slowing": 0.346,
+      "faster": 0.0005,
+      "bound": 0.0185,
+      "mean": 0.014919137120044045,
+      "sd": 0.010505153088025654
+     }
+    },
+    "S3": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": 0.029353167457721922,
+      "sd": 0.017927148434679654
+     },
+     "Mp": {
+      "calls": {
+       "SLOWING": 0.7945,
+       "INCONCLUSIVE": 0.2055
+      },
+      "slowing": 0.7945,
+      "faster": 0,
+      "bound": 0,
+      "mean": 0.029678237333903793,
+      "sd": 0.010892451056945826
+     }
+    },
+    "D1.5": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": 0.006405943411970574,
+      "sd": 0.017043629372777334
+     },
+     "Mp": {
+      "calls": {
+       "INCONCLUSIVE": 0.743,
+       "SLOWING": 0.2175,
+       "BOUND": 0.036,
+       "FASTER": 0.0035
+      },
+      "slowing": 0.2175,
+      "faster": 0.0035,
+      "bound": 0.036,
+      "mean": 0.010661372405255446,
+      "sd": 0.010441980364823676
+     }
+    },
+    "D3": {
+     "M": {
+      "calls": {
+       "INCONCLUSIVE": 1.0
+      },
+      "slowing": 0,
+      "faster": 0,
+      "bound": 0,
+      "mean": 0.01313081245378864,
+      "sd": 0.017204414564200892
+     },
+     "Mp": {
+      "calls": {
+       "INCONCLUSIVE": 0.4375,
+       "SLOWING": 0.5575,
+       "BOUND": 0.005
+      },
+      "slowing": 0.5575,
+      "faster": 0,
+      "bound": 0.005,
+      "mean": 0.02124408476028322,
+      "sd": 0.010643659059009929
+     }
+    }
+   }
+  }
+ },
+ "gates": {
+  "null_false": {
+   "NULL": 0.023,
+   "LAPSE 10/0.3": 0.0215,
+   "LAPSE 1/0.3": 0.0275,
+   "LAPSE 1/0.6": 0.035,
+   "LAPSE 2/0.3": 0.0255,
+   "LAPSE 2/0.6": 0.0315
+  },
+  "s3_detect": 1.0,
+  "s3_bound": 0
+ },
+ "PASS": true,
+ "seconds": 262.25348687171936
+}

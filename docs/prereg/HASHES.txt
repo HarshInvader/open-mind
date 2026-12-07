@@ -226,3 +226,10 @@ db14f07fd93f36838d84bb432007cc58cebf8a8f03998b6ba0f4b61ab37ff95a  experiments/la
 f2434d4539dc31396874186a4a6d89ea2068b47efb1586dc5b10cb3a210fe346  experiments/tg_jitter_audit/prep_tg.py  2026-12-07T20:19:06Z
 cc8bea01d676afe404cb8ca493920d63e09bde3a79a6374f17176a5933f6b22b  experiments/ds006171_van/prep.py  2026-12-07T20:19:06Z
 3dde81befbd4a4c03dd3f654610696ce4315174e3de38f335bdb1259fd6da55d  experiments/late_location/inputs_manifest.txt  2026-12-07T20:19:06Z
+5c9f15167e5abe2de6301064345bb2ef31de7e877b12c092f4ae0e380045fa05  experiments/miss_slowing/DESIGN.md  2026-12-07T21:09:33Z
+36e60fdfd1adf2c7fc38c4c8da0e90a049bc8834029d75b9db49bccd90fa6c54  experiments/miss_slowing/run.py  2026-12-07T21:09:33Z
+5ad89e61f7fb08c3c041e8864150b09ce9921287ce64d75f02881866958ac43e  experiments/miss_slowing/killtest.py  2026-12-07T21:09:33Z
+387218032eaa5f73ad481d5970751cf1400c656dfd950bdf34a7db25b3fb787e  experiments/ds006171_r/killtest.py  2026-12-07T21:09:33Z
+8eec657ad4487c3a7374b5dcaebef56a1a259e2d6655677ffaf5283e70e0010c  experiments/cohen_fixed_soa/count_trials.py  2026-12-07T21:09:33Z
+40370c6ab656f97e5682fa21f865b19d84b413bf333b7c98edd65b02ce67e268  experiments/miss_slowing/out/killtest.json  2026-12-07T21:09:33Z
+4d2864cac0075a729ace2231165b73cb381193830f7c26bf19c504362e3093fd  experiments/miss_slowing/inputs_manifest.txt  2026-12-07T21:09:33Z
