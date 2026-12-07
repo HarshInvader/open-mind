@@ -39,7 +39,7 @@ def bins(x, t, win):
 def posterior(sub, ch):
     """The 37 channels furthest back (most negative x; electrodes.tsv x points to the nose), matching the size of
     Fable's posterior anchor set."""
-    xs = {r["name"]: float(r["x"]) for r in csv.DictReader(open(RAW / sub / "eeg" / f"{sub}_electrodes.tsv"), delimiter="\t")}
+    xs = {r["name"]: float(r["x"]) for r in (r for r in csv.DictReader(open(RAW / sub / "eeg" / f"{sub}_electrodes.tsv"), delimiter="\t")) if r["x"] not in ("n/a", "")}
     return np.sort(np.argsort(np.array([xs.get(c, np.inf) for c in ch]))[:37])
 
 
