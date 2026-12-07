@@ -996,3 +996,9 @@ Five studies, all on data already on disk; zero download. Mix: 4 original (#1 is
 - Late code vs decision build-up (27 Nov list): prior art dense (Twomey 2015, Pereira 2021).
 
 **Do first (top pick, #1):** re-run the label-blind ds006171 prep keeping the HEOG and VEOG channels (raw BDFs on disk, about 15 min), then the label-free ocular gate on all Gabor trials: HEOG-only side decoding, and posterior decoding after HEOG regression, at 300–600 ms. If the posterior late AUC no longer exceeds 0.5, drop #1 and go to #2. If it holds, read Salti 2015 and King 2016 in full, then write the prereg.
+- **Round 21 #1 (late location code only when seen?): sealed (e5cdc5c) and run once. INCONCLUSIVE.**
+  - At matched contrast, seen trials decode the Gabor's side better in both windows: early +0.127, late +0.083, interaction −0.044.
+  - Unseen trials keep a late side code: AUC 0.540 [0.517, 0.564], p .002. HEOG is at chance on unseen trials.
+  - On seen trials gaze moves toward the Gabor (HEOG late 0.612), so the late seen − unseen difference is not interpreted.
+  - Write-up: `experiments/late_location/RESULTS.md`.
+  - Next: round 21 #2 (does the previous trial change the late positivity?).
