@@ -897,3 +897,13 @@ Ranked list. All four use data already on disk. Novelty is unverified until a ci
   - The yes/no screen appears 250–350 ms after the 50 ms Gabor. The answer positions are randomised per trial (no motor preparation), and response time is unlimited.
   - There is no screen trigger in the events.
   - Any ds006171 analysis past 250 ms overlaps the report screen. Future designs on this dataset must treat post-250 ms effects as report-stage.
+
+### 2026-12-07/08 restart
+- **Item 2:** `analyse fit` relaunched (3 workers, nice 20); `readout` follows, once.
+- **ds006171 unseen vs target-absent kill test:** already done. It is round 19 #3 (`experiments/ds006171_r/`), which FAILED its kill test and was dropped before sealing (DESIGN.md §5). It is not re-run (no re-cut).
+- **Round 20 #3 audit (TG square vs latency jitter):** Fable's draft is `experiments/tg_jitter_audit/DESIGN.md` (ds006171, CC0). Window 250–700 ms, which is report-stage, so the audit is about the method. Blockers before sealing:
+  1. label-blind raw re-epoching;
+  2. a sourced P3b amplitude for the plant;
+  3. checking whether the screen delay runs from Gabor onset or offset;
+  4. a citation check (Vidaurre 2019, Hutchinson 2026).
+- **Cohen hold:** item 4 and round 20 #1 are publishable from 2026-12-08 (no reuse reply seen). They will be published at 00:00Z UTC.
