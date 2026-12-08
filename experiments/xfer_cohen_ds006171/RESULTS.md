@@ -70,5 +70,24 @@ False alarms vs correct rejections could not be tested (median 1 false alarm per
 - Detail: early p 0.0143, late p 0.0001; thresholds 0.0025/0.0050.
 - The sealed verdict stands as sealed. Read it as tentative: it does not survive correction for the number of tests run in these rounds.
 
-## Red team (pending)
-An independent red-team review (Fable, briefed only with the prereg, code and data) was started 2026-12-08. Nothing builds on this result, and it gets no further site use, until its verdict is recorded here and in `RED_TEAM.md`.
+## Red team (2026-12-08): SURVIVES WITH CAVEATS
+An independent Fable agent was briefed only with the prereg, code, data and outputs, not this write-up. Full report: `RED_TEAM.md`.
+- **No leak found:**
+  - Test z-scoring uses no labels; the same AUCs come out with unseen-only, seen-only, catch-only and class-balanced references.
+  - No subject or file overlap, and no tuning on ds006171.
+  - Photodiode lag is the same for seen and unseen (AUC 0.501).
+  - The montage was checked site by site.
+  - A 300-shuffle null gives false-call rates of 0.027 / 0.020.
+- **Late (300–600 ms): solid.** 29 of 31 subjects are above 0.5. It survives trial-order, eye and response-time regressors, the eye-step exclusion and same-orientation pairs (0.613). It is an access or report signal, because the question screen falls inside the window.
+- **Early (150–300 ms): real but weak, and not shown to be its own signal:**
+  - Nothing is left once the late decoder's score is regressed out (0.489).
+  - The early decoder scores higher on later ds006171 windows (0.556 at 450–600 ms) than in its own.
+  - It fails if the two blink-excluded subjects with enough pairs are put back (n 33: 0.518, p .086, which would make the call LATE ONLY).
+  - It also fails the family-wise check above.
+- **Read the sealed label as:** a seen/unseen axis transfers, strongly late and weakly from 150 ms. "EARLY TRANSFER" is the rule's name for "both windows pass". It is not evidence for an early awareness signature.
+- **Corrections to the record:**
+  - The planted kill test failed its first run (early 0.79) and passed its second (0.815), within Monte Carlo error (SE 0.028) of the 0.80 bar. The change (Bonferroni to Holm, plus a late-spread fix) was made before sealing and is disclosed in DESIGN §8. It concerns power only: under the first version, the real data still pass both windows.
+  - The as-run kill-test script was overwritten, so that first run cannot be reproduced.
+  - DESIGN §9.1's "nothing is re-prepped" is wrong: the features were re-prepared after the kill tests. All arrays from the first prep are identical; only timing and eye fields were added.
+  - There are 59 positioned Cohen channels, not 60. The 55 kept is right.
+  - **Orientation imbalance:** vertical Gabors are seen more often (52% vs 43%) and matching ignores orientation. Same-orientation pairs give 0.539 / 0.613, so it does not drive the result.
