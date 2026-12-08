@@ -1184,3 +1184,5 @@ Full list: `experiments/rules/round24_draft.md`. All four studies use the Sergen
 - **Round 24 #2 (session_drift_audit): sealed (ff19811) and run once. Result: NO-CONTRAST, by rule.**
   - The label is set because D_all is 0.87 [0.70, 1.04] and its lower bound did not clear 0.73.
   - D_w is 0.869 and the gap is +0.002 [−0.028, 0.031]: the late difference is not made by session drift.
+- **Round 24 #4 (after_loud_fa): sealed (35572a7) and run once. Result: FLAT-WITHIN-8.** D is +0.022 [−0.013, 0.056] (N 18).
+- **Round 24 is now spent:** #1 BELOW-FULL-SIZE, #2 NO-CONTRAST by rule (gap +0.002), #3 FLAT-WITHIN-25%, #4 FLAT-WITHIN-8. Round 25 planning is running.

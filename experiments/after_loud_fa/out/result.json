@@ -1,0 +1,229 @@
+{
+ "verdict": "FLAT-WITHIN-8",
+ "D": {
+  "mean": 0.021504656968630402,
+  "se": 0.01651189400340171,
+  "lo": -0.01333239421927903,
+  "hi": 0.056341708156539834,
+  "n": 18
+ },
+ "bound": 0.08,
+ "D_plain_difference_no_terms": {
+  "mean": 0.00676479251152089,
+  "se": 0.018494733832308402,
+  "lo": -0.03225568503576423,
+  "hi": 0.04578527005880602,
+  "n": 18
+ },
+ "per_subject": {
+  "S1": {
+   "D": 0.0052107265438706835,
+   "D_plain": -0.022743425728500327,
+   "loud": 67,
+   "other": 63,
+   "reports_after_loud": 24,
+   "reports_after_other": 24,
+   "order": "other"
+  },
+  "S2": {
+   "D": -0.03448805252999196,
+   "D_plain": -0.06060606060606058,
+   "loud": 77,
+   "other": 51,
+   "reports_after_loud": 21,
+   "reports_after_other": 17,
+   "order": "shared"
+  },
+  "S3": {
+   "D": -0.03143529482479669,
+   "D_plain": -0.034547152194211006,
+   "loud": 85,
+   "other": 63,
+   "reports_after_loud": 20,
+   "reports_after_other": 17,
+   "order": "shared"
+  },
+  "S5": {
+   "D": -0.017028458203074553,
+   "D_plain": -0.0672413793103448,
+   "loud": 80,
+   "other": 58,
+   "reports_after_loud": 36,
+   "reports_after_other": 30,
+   "order": "shared"
+  },
+  "S6": {
+   "D": -0.05523578855385053,
+   "D_plain": -0.08728813559322035,
+   "loud": 80,
+   "other": 59,
+   "reports_after_loud": 12,
+   "reports_after_other": 14,
+   "order": "shared"
+  },
+  "S7": {
+   "D": 0.019511016127866064,
+   "D_plain": -0.03374028856825749,
+   "loud": 85,
+   "other": 53,
+   "reports_after_loud": 26,
+   "reports_after_other": 18,
+   "order": "shared"
+  },
+  "S8": {
+   "D": 0.08679648265127651,
+   "D_plain": 0.10760667903525059,
+   "loud": 77,
+   "other": 49,
+   "reports_after_loud": 46,
+   "reports_after_other": 24,
+   "order": "shared"
+  },
+  "S9": {
+   "D": 0.11357474335363615,
+   "D_plain": 0.08167141500474828,
+   "loud": 81,
+   "other": 65,
+   "reports_after_loud": 44,
+   "reports_after_other": 30,
+   "order": "shared"
+  },
+  "S10": {
+   "D": 0.11828207842465313,
+   "D_plain": 0.11952572193536054,
+   "loud": 83,
+   "other": 63,
+   "reports_after_loud": 31,
+   "reports_after_other": 16,
+   "order": "shared"
+  },
+  "S12": {
+   "D": 0.0033820265791681056,
+   "D_plain": -0.004868549172346685,
+   "loud": 79,
+   "other": 65,
+   "reports_after_loud": 30,
+   "reports_after_other": 25,
+   "order": "shared"
+  },
+  "S13": {
+   "D": 0.14341574025461537,
+   "D_plain": 0.11654135338345864,
+   "loud": 84,
+   "other": 57,
+   "reports_after_loud": 26,
+   "reports_after_other": 11,
+   "order": "shared"
+  },
+  "S14": {
+   "D": 0.038437786663074354,
+   "D_plain": 0.05273649873142443,
+   "loud": 89,
+   "other": 62,
+   "reports_after_loud": 9,
+   "reports_after_other": 3,
+   "order": "shared"
+  },
+  "S15": {
+   "D": 0.006723809702976431,
+   "D_plain": -0.029601518026565465,
+   "loud": 62,
+   "other": 85,
+   "reports_after_loud": 4,
+   "reports_after_other": 8,
+   "order": "other"
+  },
+  "S16": {
+   "D": 0.020121102961837486,
+   "D_plain": 0.022886735716672237,
+   "loud": 82,
+   "other": 73,
+   "reports_after_loud": 3,
+   "reports_after_other": 1,
+   "order": "other"
+  },
+  "S17": {
+   "D": -0.008313770268854132,
+   "D_plain": -0.0029531192321889943,
+   "loud": 63,
+   "other": 86,
+   "reports_after_loud": 13,
+   "reports_after_other": 18,
+   "order": "other"
+  },
+  "S18": {
+   "D": -0.12142168246017054,
+   "D_plain": -0.1366500829187396,
+   "loud": 90,
+   "other": 67,
+   "reports_after_loud": 28,
+   "reports_after_other": 30,
+   "order": "shared"
+  },
+  "S19": {
+   "D": 0.11733391937934194,
+   "D_plain": 0.1302710843373494,
+   "loud": 83,
+   "other": 64,
+   "reports_after_loud": 16,
+   "reports_after_other": 4,
+   "order": "shared"
+  },
+  "S20": {
+   "D": -0.01778256036623058,
+   "D_plain": -0.02923351158645278,
+   "loud": 85,
+   "other": 66,
+   "reports_after_loud": 31,
+   "reports_after_other": 26,
+   "order": "shared"
+  }
+ },
+ "D_shared_order_subjects": {
+  "mean": 0.02595299689253691,
+  "se": 0.021197216578508083,
+  "lo": -0.019840805407925405,
+  "hi": 0.07174679919299923,
+  "n": 14
+ },
+ "D_other_order_subjects": {
+  "mean": 0.005935467234957617,
+  "se": 0.00581248486257502,
+  "lo": -0.012562453740461733,
+  "hi": 0.024433388210376966,
+  "n": 4
+ },
+ "n_eligible": 18,
+ "order_groups": {
+  "shared": [
+   "S2",
+   "S3",
+   "S5",
+   "S6",
+   "S7",
+   "S8",
+   "S9",
+   "S10",
+   "S12",
+   "S13",
+   "S14",
+   "S18",
+   "S19",
+   "S20"
+  ],
+  "other": [
+   "S1",
+   "S15",
+   "S16",
+   "S17"
+  ]
+ },
+ "sha": {
+  "experiments/after_loud_fa/DESIGN.md": "6b21d8a36e8880c5d8af9e7e287d7e80b18c6175b1f994049504d46361dc8059",
+  "experiments/after_loud_fa/run.py": "83c7a1eca49d094d8b2c0ac00e0f73a8bccfcd445ee5c6299cb7327b3736c63c",
+  "experiments/after_loud_fa/killtest.py": "68fee0237b0087555063ec69304734e273b8c395a8c61fcf2d966e193e452561",
+  "experiments/after_loud_fa/out/killtest.json": "5ff65b52e24cca3bf0f5ce677662fb426de88851c2946062fcea6b081f8ee8ee",
+  "experiments/after_loud_fa/inputs_manifest.txt": "9e483576b7b7a7196b750c711c34724c9b041e0f80c0772b1edadc82effd4e81"
+ },
+ "reading": "Verdict = the call on D alone (DESIGN.md 4, 8). A directional label says the share of no-sound trials rated >= 1 differs by the level of the trial before, under the one trial order most subjects got; it does not say why (lingering percept, a repeated response and a shifted criterion are not separated). FLAT-WITHIN-8 says |D| < 0.08, not that D is 0. The interval is over subjects, not over trial orders."
+}
