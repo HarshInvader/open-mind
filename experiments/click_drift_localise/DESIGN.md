@@ -15,6 +15,7 @@ At one fixed physical level, does a stretch in which the sound is rated "heard" 
 | e. Criterion hysteresis: a rating carries into the next rating | removed by the direction of the pairs (the answer comes after the rating); a kill-test world |
 | f. Lapses (random answers in a stretch that is also rated "not heard") | > 0. For this question it **is** a sensitivity drift; the label says only "accuracy follows" |
 | g. Stimulus-specific state (one ear or one pitch drifts) | pairs are pooled over stimuli; the same-stimulus vs other-stimulus split is a secondary |
+| h. Static difference between the two stimuli (each set is fixed at 9 + 9) | slightly negative: a stimulus-stratified null has exact pooled mean −0.0011 (LRclick −0.0005, AAN3 −0.0016); in 1,000 such nulls BELOW 0.991, joint 0.009, upper bound below 0 in 0.067 (pre-seal review). Harmless to the gates, slightly conservative for FOLLOWS |
 
 - **Not handled:** c (a mix earns FOLLOWS, BELOW or the joint label; each is literally true there). The bound is a model's size (section 5), not a fact about the listeners.
 - **Both outcomes.** ACCURACY-FOLLOWS: the drift in awareness reports at a fixed stimulus is at least partly a drift in what the listener can do with the sound. BELOW-SENSITIVITY-SIZE: reports drift while later accuracy does not keep up at the size a pure sensitivity drift gives.
@@ -23,7 +24,7 @@ At one fixed physical level, does a stretch in which the sound is rated "heard" 
 - **LRclick** (Eklund, Gerdfeldter & Wiens 2021; figshare 10.17045/sthlmuni.13067018; CC BY 4.0): click from the left or right at a fixed threshold level per side; side answer first (arrow keys), then rating 1–3. 28 logs; subjects 5 and 10 are left out as by the authors: **26**.
 - **AAN3** (the same lab 2020; figshare 10.17045/sthlmuni.9724280; CC BY 4.0; the log zip, task script and README were downloaded for this round, 166 kB): 900 Hz or 1400 Hz tone at a fixed threshold level per pitch; pitch answer first (arrow keys), then rating 1–3. 28 logs.
 - Both tasks: 800 trials = 40 consecutive sets of 20 = 9 + 9 stimuli + 2 with no sound, order random inside a set; 8 blocks of 100. "Heard" = rating 2 or 3 (the logs' own `aware` column). Provenance and hashes: `DATA.md`.
-- **Pooling check (label-free; criteria written in this file before `run.py pool` was run; `out/pool_check.log`).**
+- **Pooling check (label-free; `out/pool_check.log`).** The criteria are the spec's (`round26_draft.md`, saved 07:49, before the 07:52 AAN3 download); P4's extra clause here excluded nobody.
   - P1 (script): the identification answer is collected before the rating. Holds (`AAN3.py`, `experiment()`: `obj_def()` then `sub_def()`).
   - P2 (logs): one fixed level per stimulus over all 800 trials. Holds in 28 of 28.
   - P3 (script + logs): 40 consecutive sets of 20 = 9 + 9 + 2. Holds in the script and in 28 of 28 logs.
@@ -49,7 +50,7 @@ At one fixed physical level, does a stretch in which the sound is rated "heard" 
 
 ## 5. Calls and the bound
 - **ACCURACY-FOLLOWS:** lower bound > 0.
-- **BELOW-SENSITIVITY-SIZE:** upper bound < **0.0449**. Says only that ρ⁺ is smaller than a pure sensitivity drift gives under the proportional-d′ model below. An upper bound below 0 is reported under this label with the sign noted; no rival predicts it.
+- **BELOW-SENSITIVITY-SIZE:** upper bound < **0.0449**. Says only that ρ⁺ is smaller than a pure sensitivity drift gives under the proportional-d′ model below. An upper bound below 0 is reported under this label with the sign noted; only a static stimulus difference (rival h) predicts a small negative value.
 - **ACCURACY-FOLLOWS-BELOW-SENSITIVITY-SIZE:** both hold. **INCONCLUSIVE:** neither.
 - **No-effect world** (pure criterion drift): it earns BELOW-SENSITIVITY-SIZE, which is true there.
 
@@ -58,10 +59,10 @@ At one fixed physical level, does a stretch in which the sound is rated "heard" 
   - a set state u ~ N(0,1) shifts the heard probability: P_u = Φ(z_p √(1+σ²) + σu), which has mean p exactly;
   - σ is sized to the real set-scale drift: Var(P) = (18/17) × κ × max(v − p(1−p)/18, 0), with one κ per dataset (0.981, 0.994) so that the clipped excess keeps the real mean. σ median 0.25 (LRclick), 0.52 (AAN3); 0 in 5 subjects;
   - detection d′: d₀ = z_p − z_F (F floored at one report in 80, d₀ floored at 0.3: 3 AAN3 subjects). In the sensitivity world the state is a shift of d′, and the identification d′ moves in proportion: A_u = Φ(m × max(1 + σu/d₀, 0)), with m solved so that the mean accuracy is a (m < 0 for the below-chance subject).
-- Per subject, E ρ⁺ = [G × (1 − 18/720) − p(a_H − a)/720] ÷ √(p(1−p)a(1−a)), with G = Cov over states of (P_u, A_u). The two small terms come from centring on the subject's own totals, which hold the same-trial tie (rival d): −0.0005.
+- Per subject, E ρ⁺ = [G × (1 − 18/720) − p(a_H − a)/720] ÷ √(p(1−p)a(1−a)), with G = Cov over states of (P_u, A_u). The two small terms come from centring on the subject's own totals, which hold the same-trial tie (rival d): −0.0005. (Pre-seal review: the exact centring factor is (1 − 17/720), not (1 − 18/720); the exact bound is about 0.04497 against the sealed 0.0449, 0.14% low and conservative for BELOW. The code is left as is so the kill-test record stands.)
 - Numbers: mean G 0.0097 (slope G ÷ Var(P) = 0.44, Var(P) 0.0218); mean of G ÷ √(…) = 0.0466; × 0.975 − 0.0005 = **0.04491 → bound 0.0449**.
 - **Against the spec's 0.021.** LRclick alone re-derives to **0.0223** (the spec's 0.021 was for LRclick alone; +6%: the 18/17 factor and a Gaussian state in place of shrunken set rates). AAN3 alone gives 0.0659, because its drift is 2.4 × larger. The pooled bound is the mean over the 54 subjects. **The bound changed from 0.021 to 0.0449 because AAN3 was pooled, not because the model changed.**
-- The bound moves with the d₀ floor: 0.046 → 0.040 for floors 0.3 → 1.0 (checked before the floor was fixed; totals only).
+- The bound moves with the d₀ floor (checked before the floor was fixed; totals only): before centring 0.046 → 0.040 for floors 0.3 → 1.0; on the bound's own scale 0.0449 → 0.0384 (0.0440 at floor 0.5). One subject contributes an expected ρ⁺ of 0.236 under the sensitivity world.
 
 ## 6. Kill test (label-free, `killtest.py`; 1,000 studies per world; one process)
 - **What is read:** the heard matrix of the stimulus trials; per subject the number of correct answers, the number correct among heard, the number of false reports. `correct` is never placed on a trial outside `run`.
@@ -114,7 +115,7 @@ Kill test: **PASS**.
 
 ## 7. Judgement calls (the spec left these open)
 1. **Pooled bound.** One bound for the pooled mean, re-derived over the 54 subjects (0.0449). The spec's 0.021 was LRclick alone (re-derived 0.0223).
-2. **AAN3 usable subjects:** all 28. The paper's own exclusions (for its performance correction, per the abstract) could not be read and are not used. **fp01 (accuracy 0.24) is kept as logged**, not recoded and not dropped: the pooling rule was fixed before its totals were seen. In the SENS world its answers move against the state (E ρ⁺ −0.08 for that subject), which is what the measure does with reversed keys. The coordinator may prefer to drop or recode it before sealing; that changes the bound and needs a new `check`.
+2. **AAN3 usable subjects:** all 28. The paper's own exclusions (for its performance correction, per the abstract) could not be read and are not used. **fp01 (accuracy 0.24) is kept as logged**, not recoded and not dropped: the pooling rule was fixed before its totals were seen. In the SENS world its answers move against the state (E ρ⁺ −0.08 for that subject), which is what the measure does with reversed keys. Coordinator ruling: kept as logged. The bound carries the same subject (−0.079), so measure and bound agree and neither call is biased; keeping is the conservative direction for FOLLOWS (recoding would move the bound to 0.0478).
 3. **Size of the drift:** a Gaussian set state per subject, sized to that subject's set-rate variance above binomial, clipped at 0 and rescaled per dataset (the planner shrank the real set rates instead).
 4. **Floors:** F ≥ 1/80 and d₀ ≥ 0.3 (the planner's). **Hysteresis 0.3 z** (the planner's), across all stimulus trials in time order.
 5. **Subjects are redrawn** in every synthetic study (the round 25 template kept them fixed), so G3 and G7 are tested with between-subject variation.
@@ -124,7 +125,8 @@ Kill test: **PASS**.
 
 ## 8. What we will not claim
 - FOLLOWS is not proof of a sensitivity drift alone: a mix fits it, and lapses (f) fit it.
-- BELOW is not proof that accuracy is flat: it bounds ρ⁺ under 0.0449 and no lower. The bound is a model's size (proportional d′, equal variance, totals only) and is dominated by AAN3's larger drift; LRclick alone would predict 0.022.
+- BELOW is not proof that accuracy is flat: it bounds ρ⁺ under 0.0449 and no lower. The bound is a model's size (proportional d′, equal variance, totals only) and is dominated by AAN3's larger drift; LRclick alone would predict 0.022 (model: LRclick 0.0223, AAN3 0.0659).
+- BELOW on the pool is not a per-dataset statement. Pure sensitivity drift in AAN3 only (pooled truth about 0.034) or in LRclick only (0.011) can earn BELOW or the joint label. Per-dataset intervals are reported beside the per-dataset model sizes as description, never as calls.
 - A half-and-half mix mostly earns the joint label (0.83 by arithmetic).
 - Nothing by side or pitch as a call, nothing about EEG, nothing about no-sound trials (study #2).
 

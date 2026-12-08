@@ -15,7 +15,7 @@ Do false reports on the 2 no-sound trials of a set follow the heard rate of the 
 | e. Rating carry-over: a rating raises the next rating, so a false report and its neighbours move together with no set state | > 0. A kill-test world decides the set rate (section 6) |
 
 - **Not handled:** c (a mix earns FOLLOW, BELOW or the joint label; each is literally true there). Rival e is reduced by the set-rate rule, not removed (section 8).
-- **Both outcomes.** FALSE-REPORTS-FOLLOW overturns the direction of round 25 #2 in other data. BELOW-CRITERION-SIZE repeats it.
+- **Both outcomes.** Only FALSE-REPORTS-FOLLOW alone (an interval above 0 that reaches 0.0132) overturns round 25 #2 in other data. The joint label does not: upper-limit carry-over alone earns it in 0.226 of studies (0.048 at half size), and a half mix in 0.909. BELOW-CRITERION-SIZE repeats round 25 #2.
 
 ## 3. Data
 - LRclick (26 subjects) and AAN3 (28 subjects), pooled: **54**. Data, exclusions and the pooling decision are those of study #1 (`experiments/click_drift_localise/DESIGN.md` section 3, `DATA.md`, `out/pool_check.log`): the label-free structure check passed in 28 of 28 AAN3 logs, before any kill test. Pointer: `DATA.md` here.
@@ -119,8 +119,11 @@ Kill test: **PASS**. (The six gates also hold with PLAIN.)
 9. The reader is a copy of study #1's; `correct` is never indexed here.
 
 ## 8. What we will not claim
-- FOLLOW is not proof of criterion drift alone: a mix fits it, and so does rating carry-over (rival e). The kill test reports how often a carry-over world earns FOLLOW under the sealed set rate (section 6, result).
-- BELOW is not proof that false reports are flat: it bounds C under 0.0132 and no lower. The bound is a model's size (equal-variance detection, totals only) and is dominated by AAN3; LRclick alone would predict 0.0069.
+- FOLLOW is not proof of criterion drift alone: a mix fits it. In the kill test, carry-over (rival e) under the sealed NO-NEIGHBOUR rate never earns FOLLOW alone. It earns the **joint label** in 0.226 at its upper limit, so the joint label carries the carry-over caveat. This DESIGN governs where `run.py`'s reading string attaches the caveat to FOLLOW.
+- BELOW is not proof that false reports are flat: it bounds C under 0.0132 and no lower. The bound is a model's size (equal-variance detection, totals only) and is dominated by AAN3; LRclick alone would predict 0.0069 (AAN3 0.0192).
+- BELOW bounds a set-level criterion drift only. It does not exclude a criterion that moves trial to trial: the CARRY world, all criterion and no set state, earns BELOW in 0.774 (the rest joint). The bound also attributes all above-binomial set variance to a set state, while carry-over alone produces 0.019 of the 0.033.
+- BELOW on the pool is not a per-dataset statement; per-dataset intervals are description only.
+- Round 25 #2 had no joint label (both bounds holding was INCONCLUSIVE there), so the two studies' labels are not one-to-one; they are compared in units of each study's own bound.
 - A half-and-half mix mostly earns the joint label.
 - This is not a replication of round 25 #2's measure: that was at block scale within instruction in AAN4; this is at set scale in two other tasks.
 - Nothing about EEG, identification accuracy (study #1) or the previous trial as such.
