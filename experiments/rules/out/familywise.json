@@ -1,61 +1,66 @@
 {
- "m": 11,
- "alpha_per_study": 0.004545454545454546,
+ "m": 12,
+ "alpha_per_study": 0.004166666666666667,
  "calls": {
   "xfer_cohen_ds006171": {
    "sealed": "EARLY TRANSFER",
    "familywise": "LATE ONLY",
-   "detail": "early p 0.0143, late p 0.0001; thresholds 0.0023/0.0045"
+   "detail": "early p 0.0143, late p 0.0001; thresholds 0.0021/0.0042"
   },
   "late_location": {
    "sealed": "INCONCLUSIVE",
    "familywise": "INCONCLUSIVE",
-   "detail": "unseen late code p 0.0018 (secondary 'robust' claim) survives alpha 0.0045"
+   "detail": "unseen late code p 0.0018 (secondary 'robust' claim) survives alpha 0.0042"
   },
   "miss_slowing": {
    "sealed": "FASTER",
    "familywise": "INCONCLUSIVE",
-   "detail": "one-sided p_neg 0.0057 vs 0.0045"
+   "detail": "one-sided p_neg 0.0057 vs 0.0042"
   },
   "false_alarm_late": {
    "sealed": "STIMULUS-BOUND",
    "familywise": "INCONCLUSIVE",
-   "detail": "D_late fw interval [-0.113, 0.206]"
+   "detail": "D_late fw interval [-0.115, 0.208]"
   },
   "slow_state_audit": {
    "sealed": "TRIAL-SPECIFIC",
    "familywise": "TRIAL-SPECIFIC",
-   "detail": "D_w fw interval [0.066, 0.172]"
+   "detail": "D_w fw interval [0.066, 0.173]"
   },
   "below_cut_identity": {
    "sealed": "BELOW-FULL-SIZE",
    "familywise": "INCONCLUSIVE",
-   "detail": "D_late fw interval [-0.085, 0.172]"
+   "detail": "D_late fw interval [-0.086, 0.174]"
   },
   "after_loud": {
    "sealed": "FLAT-WITHIN-25%",
    "familywise": "FLAT-WITHIN-25%",
-   "detail": "D_late fw interval [-0.106, 0.133]"
+   "detail": "D_late fw interval [-0.108, 0.134]"
   },
   "after_loud_fa": {
    "sealed": "FLAT-WITHIN-8",
    "familywise": "FLAT-WITHIN-8",
-   "detail": "D fw interval [-0.032, 0.075]"
+   "detail": "D fw interval [-0.033, 0.076]"
   },
   "false_report_drift": {
    "sealed": "BELOW-CRITERION-SIZE",
    "familywise": "INCONCLUSIVE",
-   "detail": "C fw interval [-0.0056, 0.0121] vs bound 0.0106"
+   "detail": "C fw interval [-0.0057, 0.0122] vs bound 0.0106"
+  },
+  "aan4_state_audit": {
+   "sealed": "NO-STATE-PART-ABOVE-0.30",
+   "familywise": "NO-STATE-PART-ABOVE-0.30",
+   "detail": "G fw interval [-0.156, 0.277] uV; D_all fw upper -1.04"
   },
   "first_response": {
    "sealed": "FIRST-PASS",
    "familywise": "FIRST-PASS",
-   "detail": "D1 fw interval [0.036, 0.145]"
+   "detail": "D1 fw interval [0.035, 0.145]"
   },
   "session_drift_audit": {
    "sealed": "NO-CONTRAST",
    "familywise": "NO-CONTRAST",
-   "detail": "D_all fw lower bound 0.610 (needs > 0.73)"
+   "detail": "D_all fw lower bound 0.607 (needs > 0.73)"
   }
  }
 }
