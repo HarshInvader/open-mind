@@ -1,0 +1,15 @@
+18 eligible subjects; 14 share one order; arithmetic sampling SE 0.0178
+world +0.00: estimate +0.0004 (SD 0.0180, mean SE 0.0175; no-terms estimate -0.0112) {'more': 0.025, 'fewer': 0.028, 'within': 0.976, 'flat_label': 0.932} {'FEWER-AFTER-LOUD': 0.005, 'FEWER-AFTER-LOUD+WITHIN-8': 0.023, 'FLAT-WITHIN-8': 0.932, 'INCONCLUSIVE': 0.015, 'MORE-AFTER-LOUD': 0.004, 'MORE-AFTER-LOUD+WITHIN-8': 0.021}  [0 s]
+world +0.08: estimate +0.0805 (SD 0.0183, mean SE 0.0183; no-terms estimate +0.0703) {'more': 0.983, 'fewer': 0.0, 'within': 0.02, 'flat_label': 0.007} {'FLAT-WITHIN-8': 0.007, 'INCONCLUSIVE': 0.01, 'MORE-AFTER-LOUD': 0.97, 'MORE-AFTER-LOUD+WITHIN-8': 0.013}  [1 s]
+world -0.08: estimate -0.0804 (SD 0.0191, mean SE 0.0183; no-terms estimate -0.0904) {'more': 0.0, 'fewer': 0.981, 'within': 0.029, 'flat_label': 0.01} {'FEWER-AFTER-LOUD': 0.962, 'FEWER-AFTER-LOUD+WITHIN-8': 0.019, 'FLAT-WITHIN-8': 0.01, 'INCONCLUSIVE': 0.009}  [2 s]
+world +0.10: estimate +0.1000 (SD 0.0187, mean SE 0.0184; no-terms estimate +0.0904) {'more': 0.998, 'fewer': 0.0, 'within': 0.001, 'flat_label': 0.001} {'FLAT-WITHIN-8': 0.001, 'INCONCLUSIVE': 0.001, 'MORE-AFTER-LOUD': 0.998}  [3 s]
+world drift: estimate +0.0030 (SD 0.0182, mean SE 0.0172; no-terms estimate -0.0112) {'more': 0.039, 'fewer': 0.02, 'within': 0.973, 'flat_label': 0.931} {'FEWER-AFTER-LOUD': 0.005, 'FEWER-AFTER-LOUD+WITHIN-8': 0.015, 'FLAT-WITHIN-8': 0.931, 'INCONCLUSIVE': 0.01, 'MORE-AFTER-LOUD': 0.012, 'MORE-AFTER-LOUD+WITHIN-8': 0.027}  [3 s]
+G1: flat_label in world +0.00: 0.932 (>= 0.8) -> PASS
+G2: more in world +0.10: 0.998 (>= 0.8) -> PASS
+G3: more in world +0.00: 0.025 (<= 0.07) -> PASS
+G4: fewer in world +0.00: 0.028 (<= 0.07) -> PASS
+G5: more in world drift: 0.039 (<= 0.07) -> PASS
+G6: fewer in world drift: 0.020 (<= 0.07) -> PASS
+G7: within in world +0.08: 0.020 (<= 0.07) -> PASS
+G8: within in world -0.08: 0.029 (<= 0.07) -> PASS
+KILL TEST PASS
