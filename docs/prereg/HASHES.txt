@@ -262,3 +262,10 @@ a52ba0785438de4650cccf0e539f9691ae0ce988ab461baaf291b04882aeebfc  experiments/la
 387218032eaa5f73ad481d5970751cf1400c656dfd950bdf34a7db25b3fb787e  experiments/ds006171_r/killtest.py  2026-12-07T23:41:26Z
 f2434d4539dc31396874186a4a6d89ea2068b47efb1586dc5b10cb3a210fe346  experiments/tg_jitter_audit/prep_tg.py  2026-12-07T23:41:26Z
 cc8bea01d676afe404cb8ca493920d63e09bde3a79a6374f17176a5933f6b22b  experiments/ds006171_van/prep.py  2026-12-07T23:41:26Z
+912ca42ed5d83ab44977330006a3c7af96f8f0e9c4ccf61f57be154becbe400a  experiments/below_cut_identity/DESIGN.md  2026-12-08T00:15:07Z
+1c64cfe306767aa4b58d1c9caeedb57c3dc39f4ff9fb138613a81eb9857564cd  experiments/below_cut_identity/run.py  2026-12-08T00:15:07Z
+6b92d42bd21c9499c595eaa60150152d5f403a4c1728b48fa14d66188cabc8f3  experiments/below_cut_identity/killtest.py  2026-12-08T00:15:07Z
+808653b021821327984b56fd646ec3756caba38cb47497908b82946b884887c9  experiments/below_cut_identity/out/killtest.json  2026-12-08T00:15:07Z
+cf0aafe544f69a15ab3caf195b6b9c1101cf3313cc501556aa9887744b0edf93  experiments/below_cut_identity/inputs_manifest.txt  2026-12-08T00:15:07Z
+182a755f73a4e6f5099a75f1d28a6dc8e14d423c6ad58f5f9c3a78a4a74615cf  experiments/false_alarm_late/run.py  2026-12-08T00:15:07Z
+84e696f74dd9d11f8c2541e7e6930635ab8e44b6bd5b7ad00d8d71a162ac20fe  experiments/rules/round24_draft.md  2026-12-08T00:15:07Z
