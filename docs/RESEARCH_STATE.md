@@ -1186,3 +1186,12 @@ Full list: `experiments/rules/round24_draft.md`. All four studies use the Sergen
   - D_w is 0.869 and the gap is +0.002 [−0.028, 0.031]: the late difference is not made by session drift.
 - **Round 24 #4 (after_loud_fa): sealed (35572a7) and run once. Result: FLAT-WITHIN-8.** D is +0.022 [−0.013, 0.056] (N 18).
 - **Round 24 is now spent:** #1 BELOW-FULL-SIZE, #2 NO-CONTRAST by rule (gap +0.002), #3 FLAT-WITHIN-25%, #4 FLAT-WITHIN-8. Round 25 planning is running.
+
+### Fable round 25 (2026-12-08)
+Full list: `experiments/rules/round25_draft.md`. The data source is new: Eklund, Gerdfeldter & Wiens 2019 "AAN4" (figshare 10.17045/sthlmuni.8281406, CC BY 4.0).
+1. **ORIGINAL, behaviour, top pick:** does a missed tone change how fast people press "not heard", compared with trials that had no tone? Uses the AAN4 logs (0.5 MB). Power 0.75; score 2.5. It follows round 21 #4 with no mask.
+2. **ORIGINAL, behaviour:** in blocks where a fixed tone is heard more often, do false reports rise too? Same logs. Power 0.6.
+3. **AUDIT:** what share of the heard − unheard negativity sits in slow state? Needs the AAN4 EEG (16.7 GB), and the outcome is foreseeable. **Parked: the download is too large without an exception.**
+4. **ORIGINAL:** does an unheard click still carry its side in the EEG? Needs a 3.8 GB sister set and is conditional, with power 0.35. **Parked.**
+- **Prior-art flag (unverified):** Eklund et al. 2020 may be prior art for round 24 #1. To check before any site write-up.
+- Next: build #1 (logs only).
