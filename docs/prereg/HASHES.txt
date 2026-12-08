@@ -274,3 +274,10 @@ cf0aafe544f69a15ab3caf195b6b9c1101cf3313cc501556aa9887744b0edf93  experiments/be
 a510651f271fd832447e0906cd61b4c4a8cdf6ca18c6028c7acaf31e5b21c1b6  experiments/after_loud/killtest.py  2026-12-08T00:23:43Z
 7494bc6d662774c17c3a35f0a1fb97ae4ddf3c0b713e1d894d72831e13b656fe  experiments/after_loud/out/killtest.json  2026-12-08T00:23:43Z
 cf0aafe544f69a15ab3caf195b6b9c1101cf3313cc501556aa9887744b0edf93  experiments/after_loud/inputs_manifest.txt  2026-12-08T00:23:43Z
+17a0442802b1963f40c5e5e3845de59e6074bb7ff88033ea9a9911a04749fe4e  experiments/session_drift_audit/DESIGN.md  2026-12-08T00:27:37Z
+b8546cd4ebc554270dfec1bfba3a892033f5b50c9f213aad7fa11fa95a9b5a16  experiments/session_drift_audit/run.py  2026-12-08T00:27:37Z
+c2124becf02406d8cef04b6eac87630d000dbbda4b7b8d80e4991d6783f45d11  experiments/session_drift_audit/killtest.py  2026-12-08T00:27:37Z
+bc1ba8ba3bd91c22a992d9265d0ac2e3c91dd9311752312b1b517324f235e9d4  experiments/session_drift_audit/out/killtest.json  2026-12-08T00:27:37Z
+8f72eacf68b19570a3b1cd4bbf664bd4e36e779ab0310a9229607f2a1fb6ea2a  experiments/session_drift_audit/inputs_manifest.txt  2026-12-08T00:27:37Z
+1c64cfe306767aa4b58d1c9caeedb57c3dc39f4ff9fb138613a81eb9857564cd  experiments/below_cut_identity/run.py  2026-12-08T00:27:37Z
+182a755f73a4e6f5099a75f1d28a6dc8e14d423c6ad58f5f9c3a78a4a74615cf  experiments/false_alarm_late/run.py  2026-12-08T00:27:37Z
