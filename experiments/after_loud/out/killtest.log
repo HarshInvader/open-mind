@@ -1,0 +1,12 @@
+D +0.00: estimate +0.000 (SD 0.035, mean SE 0.035) {'larger': 0.03, 'smaller': 0.022, 'within': 0.996, 'flat_label': 0.946} {'AFTER-LOUD-LARGER+WITHIN-25%': 0.03, 'AFTER-LOUD-SMALLER': 0.002, 'AFTER-LOUD-SMALLER+WITHIN-25%': 0.02, 'FLAT-WITHIN-25%': 0.946, 'INCONCLUSIVE': 0.002}  [5 s]
+D +0.19: estimate +0.191 (SD 0.036, mean SE 0.035) {'larger': 0.999, 'smaller': 0.0, 'within': 0.023, 'flat_label': 0.0} {'AFTER-LOUD-LARGER': 0.976, 'AFTER-LOUD-LARGER+WITHIN-25%': 0.023, 'INCONCLUSIVE': 0.001}  [10 s]
+D -0.19: estimate -0.188 (SD 0.035, mean SE 0.035) {'larger': 0.0, 'smaller': 0.998, 'within': 0.026, 'flat_label': 0.002} {'AFTER-LOUD-SMALLER': 0.974, 'AFTER-LOUD-SMALLER+WITHIN-25%': 0.024, 'FLAT-WITHIN-25%': 0.002}  [14 s]
+D +0.25: estimate +0.251 (SD 0.035, mean SE 0.035) {'larger': 1.0, 'smaller': 0.0, 'within': 0.0, 'flat_label': 0.0} {'AFTER-LOUD-LARGER': 1.0}  [19 s]
+estimator weight, real order 1208 vs permuted 1221 (codes and blocks only)
+G1: flat_label at D = +0.00: 0.946 (>= 0.8) -> PASS
+G2: larger at D = +0.25: 1.000 (>= 0.8) -> PASS
+G3: larger at D = +0.00: 0.030 (<= 0.07) -> PASS
+G4: smaller at D = +0.00: 0.022 (<= 0.07) -> PASS
+G5: within at D = +0.19: 0.023 (<= 0.07) -> PASS
+G6: within at D = -0.19: 0.026 (<= 0.07) -> PASS
+KILL TEST PASS
