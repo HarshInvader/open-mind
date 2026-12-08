@@ -1202,3 +1202,4 @@ Full list: `experiments/rules/round25_draft.md`. The data source is new: Eklund,
   - Bonferroni across the 10 sealed calls (alpha 0.005 each). Four sealed calls do not survive: R20 #1 becomes LATE ONLY (early p .014), and R21 #4 FASTER, R23 #1 STIMULUS-BOUND and R24 #1 BELOW-FULL-SIZE become INCONCLUSIVE.
   - Each RESULTS.md has a family-wise section; site entries carry the note. Sealed verdicts stand as sealed and are marked tentative where they do not survive.
   - Rule from now on: rerun familywise.py after every sealed run; m grows.
+- **Round 25 #1 (aan4_miss_rt) DROPPED at its kill test (2026-12-08).** False SLOWER calls of 0.73–1.00 in four of five lapse worlds (gate ≤ 0.07); all five gate, as in round 21 #4 v3. No re-cut. Ledger row added. Next: round 25 #2 (false_report_drift), built by Fable, kill test first.
