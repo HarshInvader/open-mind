@@ -1,0 +1,11 @@
+NULL          SLOWER 0.050 FASTER 0.050 EQUAL 0.750 INCONCL 0.150 | M mean +0.29 sd 1.13 half-width 1.97 n>=52 | Ms mean +0.20 sd 1.18 above 0 0.050 below 0 0.000
+P+4           SLOWER 0.950 FASTER 0.000 EQUAL 0.050 INCONCL 0.000 | M mean +4.36 sd 1.35 half-width 2.16 n>=52 | Ms mean +4.27 sd 1.44 above 0 0.900 below 0 0.000
+P-4           SLOWER 0.000 FASTER 0.900 EQUAL 0.000 INCONCL 0.100 | M mean -3.78 sd 0.96 half-width 2.06 n>=52 | Ms mean -3.88 sd 0.96 above 0 0.000 below 0 0.850
+LAPSE 10/0.3  SLOWER 0.050 FASTER 0.000 EQUAL 0.900 INCONCL 0.050 | M mean +0.03 sd 1.17 half-width 2.24 n>=52 | Ms mean -3.72 sd 1.14 above 0 0.000 below 0 1.000
+LAPSE 1/0.3   SLOWER 0.900 FASTER 0.000 EQUAL 0.100 INCONCL 0.000 | M mean +3.75 sd 1.26 half-width 2.14 n>=52 | Ms mean -1.38 sd 1.29 above 0 0.000 below 0 0.300
+LAPSE 1/0.6   SLOWER 1.000 FASTER 0.000 EQUAL 0.000 INCONCL 0.000 | M mean +7.30 sd 0.83 half-width 2.88 n>=52 | Ms mean -3.05 sd 0.90 above 0 0.000 below 0 0.550
+LAPSE 2/0.3   SLOWER 0.650 FASTER 0.000 EQUAL 0.200 INCONCL 0.150 | M mean +2.62 sd 0.91 half-width 2.22 n>=52 | Ms mean -3.39 sd 0.92 above 0 0.000 below 0 0.950
+LAPSE 2/0.6   SLOWER 1.000 FASTER 0.000 EQUAL 0.000 INCONCL 0.000 | M mean +5.59 sd 0.73 half-width 2.79 n>=52 | Ms mean -6.38 sd 0.71 above 0 0.000 below 0 1.000
+SETS          SLOWER 0.050 FASTER 0.000 EQUAL 0.950 INCONCL 0.000 | M mean +0.54 sd 0.71 half-width 1.86 n>=52 | Ms mean +0.09 sd 0.71 above 0 0.050 below 0 0.000
+gates: {'G1 NULL EQUAL >= 0.80': False, 'G2 P+4 SLOWER >= 0.80': True, 'G3 NULL SLOWER <= 0.07, FASTER <= 0.07': True, 'G4 LAPSE worlds SLOWER <= 0.07, FASTER <= 0.07': False, 'G5 P+4 and P-4 EQUAL <= 0.07': True} | G4 by world: {'LAPSE 10/0.3': True, 'LAPSE 1/0.3': False, 'LAPSE 1/0.6': False, 'LAPSE 2/0.3': False, 'LAPSE 2/0.6': False}
+KILL TEST: smoke (no verdict) 0 s

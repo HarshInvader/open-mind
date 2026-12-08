@@ -107,6 +107,7 @@ ROWS = [
     ("R24-2", "24 #2", "session_drift_audit", "session drift audit of the heard/unheard late difference", "D_all 0.870; gap +0.002", "D_all [0.702, 1.038]", 18, "confirmatory"),
     ("R24-3", "24 #3", "after_loud", "late response after a loud vs quiet preceding sound", "D_late +0.013", "[-0.064, 0.090]", 18, "confirmatory"),
     ("R24-4", "24 #4", "after_loud_fa", "false-alarm rate after a loud preceding sound", "D +0.022", "[-0.013, 0.056]", 18, "confirmatory"),
+    ("R25-1", "25 #1", "aan4_miss_rt", "a missed tone changes the 'not heard' press time vs no-tone trials (AAN4, behaviour)", "", "", "", "dropped_before_sealing"),
 ]
 HEAD = "id,claim,area,file,statistic,p_value,p_source,ci,n,distinct_subjects,split,mode,family,family_size,replicated_independently,readme_claim,ground_truth,q_global,q_area,q_hier,q_all,note".split(",")
 
