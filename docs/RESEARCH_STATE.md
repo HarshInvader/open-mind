@@ -1160,3 +1160,7 @@ Full list: `experiments/rules/round23_draft.md`. Gates are checked by arithmetic
   - Early transfer is weak: 0.527 [0.505, 0.551].
   - The late window overlaps the ds006171 report screen, so it reads as a shared report-stage signature.
   - The post-hoc appendix and harness are under `posthoc/`. `PRIVATE_APPENDIX.md` is the hashed ceiling appendix, published verbatim (sha256 627f7e12…).
+- **Round 21 #4 (miss_slowing): run once at about 00:02Z. Result: FASTER (Cohen, primary).**
+  - At never-seen SOAs (17 and 33 ms), M is −0.90% [−1.55, −0.24] (N 39), measured from mask onset.
+  - This fits the head-start rival. It gives no support for all-or-none, and the physical difference between displays is not excluded.
+  - ds006171 and Sergent are descriptive only and point in opposite directions.

@@ -1,0 +1,3 @@
+cohen FASTER ['pooled M (all levels, not lapse-protected) is called BOUND'] M % (-0.9, [-1.55, -0.24], 39) p 0.9944005599440056 | pooled M % (-0.29, [-1.24, 0.62], 40)
+ds006171 INCONCLUSIVE ['pooled M (all levels, not lapse-protected) is called SLOWING'] M % None p 1.0 | pooled M % (2.05, [0.39, 3.62], 35)
+sergent INCONCLUSIVE ['pooled M (all levels, not lapse-protected) is called FASTER'] M % (-7.25, [-10.29, -4.42], 7) p 1.0 | pooled M % (-7.58, [-11.02, -4.31], 18)
