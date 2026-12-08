@@ -1,0 +1,41 @@
+sub-01: click trials 714; side AUC 100-600 ms 0.4775; early 0.5034; late 0.5021; F7-F8 only 0.5120
+sub-02: click trials 720; side AUC 100-600 ms 0.5353; early 0.5240; late 0.4806; F7-F8 only 0.5171
+sub-03: click trials 720; side AUC 100-600 ms 0.6500; early 0.5970; late 0.5852; F7-F8 only 0.5089
+sub-04: click trials 719; side AUC 100-600 ms 0.5061; early 0.5042; late 0.5212; F7-F8 only 0.5291
+sub-05: click trials 719; side AUC 100-600 ms 0.5796; early 0.5045; late 0.5336; F7-F8 only 0.5292  [not in the authors' 26]
+sub-06: click trials 718; side AUC 100-600 ms 0.5610; early 0.5346; late 0.5458; F7-F8 only 0.5215
+sub-07: click trials 718; side AUC 100-600 ms 0.5205; early 0.4888; late 0.5115; F7-F8 only 0.4339
+sub-08: click trials 708; side AUC 100-600 ms 0.5918; early 0.5465; late 0.5644; F7-F8 only 0.5112
+sub-09: click trials 720; side AUC 100-600 ms 0.5952; early 0.4944; late 0.5749; F7-F8 only 0.5613
+sub-10: click trials 687; side AUC 100-600 ms 0.6328; early 0.5697; late 0.5551; F7-F8 only 0.5027  [not in the authors' 26]
+sub-11: click trials 695; side AUC 100-600 ms 0.5037; early 0.5118; late 0.5185; F7-F8 only 0.4807
+sub-12: click trials 720; side AUC 100-600 ms 0.4980; early 0.5275; late 0.4884; F7-F8 only 0.5164
+sub-13: click trials 701; side AUC 100-600 ms 0.5328; early 0.4827; late 0.5529; F7-F8 only 0.5097
+sub-14: click trials 719; side AUC 100-600 ms 0.5503; early 0.5479; late 0.5118; F7-F8 only 0.5639
+sub-15: click trials 708; side AUC 100-600 ms 0.4945; early 0.5054; late 0.4754; F7-F8 only 0.5017
+sub-16: click trials 715; side AUC 100-600 ms 0.5152; early 0.5215; late 0.4946; F7-F8 only 0.5167
+sub-17: click trials 720; side AUC 100-600 ms 0.5330; early 0.5050; late 0.5603; F7-F8 only 0.5297
+sub-18: click trials 719; side AUC 100-600 ms 0.5120; early 0.5235; late 0.5167; F7-F8 only 0.5198
+sub-19: click trials 720; side AUC 100-600 ms 0.4967; early 0.4525; late 0.4904; F7-F8 only 0.4334
+sub-20: click trials 710; side AUC 100-600 ms 0.5915; early 0.5380; late 0.5744; F7-F8 only 0.5120
+sub-21: click trials 719; side AUC 100-600 ms 0.5329; early 0.5330; late 0.5098; F7-F8 only 0.4787
+sub-22: click trials 719; side AUC 100-600 ms 0.5915; early 0.5499; late 0.5699; F7-F8 only 0.5599
+sub-23: click trials 685; side AUC 100-600 ms 0.5283; early 0.5427; late 0.5606; F7-F8 only 0.5238
+sub-24: click trials 718; side AUC 100-600 ms 0.5242; early 0.5597; late 0.5185; F7-F8 only 0.4493
+sub-25: click trials 720; side AUC 100-600 ms 0.5337; early 0.5307; late 0.4814; F7-F8 only 0.4897
+sub-26: click trials 720; side AUC 100-600 ms 0.5076; early 0.4983; late 0.5286; F7-F8 only 0.5136
+sub-27: click trials 720; side AUC 100-600 ms 0.5916; early 0.5072; late 0.5794; F7-F8 only 0.5493
+sub-28: click trials 719; side AUC 100-600 ms 0.5583; early 0.5051; late 0.5383; F7-F8 only 0.5322
+
+ANCHOR 1  all-trial side AUC, 100-600 ms, 26 subjects (authors' sample): 0.5397 (SE over subjects 0.0081); threshold >= 0.575
+descriptions: early 100-225 ms 0.5206; late 300-550 ms 0.5291; F7-F8 only 0.5106; all 28 prepared subjects 0.5445
+
+unheard click-trial counts (of 720), authors' sample: [419, 520, 199, 445, 248, 447, 131, 335, 361, 222, 317, 278, 338, 316, 355, 379, 331, 351, 391, 234, 471, 256, 393, 458, 357, 414]
+subjects entering the unheard measure (projected kept unheard >= 30): 26 of 26; dropped []
+world 0.50: flip probability 0.5000; mean pseudo-unheard AUC 0.4999; projected SE 0.00641 (SD of the group mean over draws 0.00639)
+world 0.53: flip probability 0.1226; mean pseudo-unheard AUC 0.5291; projected SE 0.00834 (SD of the group mean over draws 0.00557)
+description: Hanley-McNeil SE at 0.5 from the same counts 0.00642
+
+ANCHOR 2  projected SE of the unheard-only AUC (larger world): 0.00834; threshold <= 0.008
+
+all-trial AUC FAIL; SE FAIL; ANCHOR: FAIL

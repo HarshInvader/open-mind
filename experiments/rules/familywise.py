@@ -120,6 +120,7 @@ ROWS = [
     ("R25-1", "25 #1", "aan4_miss_rt", "a missed tone changes the 'not heard' press time vs no-tone trials (AAN4, behaviour)", "", "", "", "dropped_before_sealing"),
     ("R25-2", "25 #2", "false_report_drift", "false reports on no-tone trials move with the block heard rate at a fixed tone (AAN4, behaviour)", "C +0.0032", "[-0.0027, 0.0092]", 52, "confirmatory"),
     ("R25-3", "25 #3", "aan4_state_audit", "part of the auditory awareness negativity (AAN4, 160-260 ms) sits between 1-minute strata (slow state)", "G +0.061 uV; D_all -1.55 uV", "G [-0.084, 0.205]", 52, "confirmatory"),
+    ("R25-4", "25 #4", "lrclick_unheard_side", "an unheard click still carries its side in the EEG (LRclick)", "", "", "", "dropped_before_sealing"),
 ]
 HEAD = "id,claim,area,file,statistic,p_value,p_source,ci,n,distinct_subjects,split,mode,family,family_size,replicated_independently,readme_claim,ground_truth,q_global,q_area,q_hier,q_all,note".split(",")
 

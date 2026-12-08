@@ -1,0 +1,313 @@
+# Data: LRclick EEG (Eklund, Gerdfeldter & Wiens 2021)
+
+- Record: Stockholm University figshare, article 13067018, DOI 10.17045/sthlmuni.13067018.v1, one version,
+  published 2021-06-02. "Open data: The early but not the late neural correlate of auditory awareness reflects
+  lateralized experiences." Licence CC BY 4.0. Read through `https://api.figshare.com/v2/articles/13067018` on
+  2026-12-08.
+- Paper: Eklund R., Gerdfeldter B., Wiens S. (2021). Neuropsychologia 158:107910,
+  doi 10.1016/j.neuropsychologia.2021.107910 (Crossref: same title and authors; abstract: N = 26; the record: 28
+  tested 2020-03-04 to 2020-09-18). The paper is not open access; methods were taken from the record's scripts.
+- Not the 2024 loudspeaker retest (figshare 25610217, doi 10.1111/psyp.14656), which the spec mentions.
+- Fetched by `fetch.py` with a generic User-Agent, no cookies, into `datasets/local/r25_lrclick/` (new, gitignored;
+  7.6 GB with the unpacked copy and `prep/`). Untrusted: read only with MNE / numpy / csv under `python -I`; nothing
+  in it is executed or imported.
+
+## Downloaded files (md5 computed here = md5 on figshare, for all five)
+
+| File | Bytes | md5 | sha256 |
+|---|---|---|---|
+| AAN_LRclick_README_figshare.txt | 5509 | 68ed6607b533b6bfc1b4ea57defd0404 | 1d97a8740dcaafaaf9a23553e42368e2b35516d46658f60c870724ec18a9848c |
+| AAN_LRclick_EEG_scripts.zip | 21420 | 43e6036113cb7aa1cac3c6eb70967798 | 3cd0cc29d910e622b0145e9c3bea51c35b574fb9485fa070b2cffffe96b22a3a |
+| AAN_LRclick_experiment_scripts.zip | 98188 | 0649627c35b60b79247ac12284573435 | ec36f112a76f6a7a819da2a873a5e66472af2f330b64d39b8ca017d7c7927988 |
+| AAN_LRclick_behavior_log.zip | 125592 | 039b65662fe8a1fb6ed68b2a9116462c | d12f496cb8138d55ef36811aa6c31d826734e20d61f1fe41331632d4f233bb56 |
+| AAN_LRclick_bids_EEG.zip | 3803984168 | 33cd4c2a95571aed3f21b0eaaa14f456 | 85dd398b9204105f3ee7163571b1e81c92cddb021c5d4fd2d7db8ed39c5980eb |
+
+Not downloaded to disk: `AAN_LRclick_results.zip` (13,064,391 bytes, md5 482586da49466c037c6c493ea4342336; averages
+by awareness; its member names were listed once in memory to look for the authors' bad-channel, ICA and
+rejected-trial files: there are none) and `AAN_LRclick_supplementary.pdf` (tables by awareness).
+
+## What is on disk and what is read
+
+- `bids/` — the EEG zip unpacked: 28 subjects, BrainVision, 66 channels (64 scalp, `MyNas`, `eog`), 256 Hz, 800
+  events each. **The event names and values encode the answers** (`Crit/L/U/C` = left click, not heard, side answer
+  correct; values 1–12). `prep.py` reads only `value`, `onset`, `sample` and collapses `value` to side at once;
+  `anchor.py` additionally reads one count per subject (click trials with values 3, 4, 7, 8). The `.vmrk`
+  descriptions are not used.
+- `authors_scripts/`, `task_scripts/` — the authors' `.py` files, written as text and read as text only.
+- `AAN_LRclick_behavior_log.zip` — the behaviour logs. Hashed, never unpacked or read.
+- `prep/sub-NN.npz` — derived trial data from `prep.py` (not redistributed).
+- The record holds no bad-channel list, ICA solution or rejected-trial list, so `prep.py` uses the label-blind
+  rules in DESIGN.md 5.1.
+
+## Unpacked members (sha256, bytes, path; each checked against the zip's size and CRC-32)
+
+```
+0acc0efe37450f4b8346109dfbee8602cb43ab8d7c8cf489fa3bea110c68b3bf 30930 analysis.py
+9f715568d08ae6d2346e0353fe6bc2561a8b03680f6a0b3c83f0662f753acc6a 5776 preprocess.py
+f2bf41fc046df747a923b83a8e93b6b45d422505e6c75e2a4d109f4c13dded7b 40460 RE_analysis.py
+ffe496a74d5051e233f6ab8c04e8eea143de70f4103f22342cd579862fbade46 14911 AAN_LRclick.py
+08964edb96cde0590a0513e68dbc21969ac627c28da1cb30c535f4c4ef11d30c 21 AAN_LRclick_mem.txt
+9d1fb42fe99b65463be3bc40c9d50b98cec921aa76a6a3bd520532830d9f36f3 4701 animate.py
+37723ac2f917e7e9840adc487d71f764d42c67bd38f7349565c56d97cff320ad 1030 instr.py
+9250afd39554dfe28ae437cdbfba0a06fe7690a949667f3eefdfbd8560efe787 19158 mn.py
+e4d9e2ab8180328716b039594f50b1c487ed977e0a68cb42e39fb076a2da5e35 1263 plot_awareness_per_block.py
+b545e654bdb6d4cc8fc20ce23ba712f1ed890167472783dabdcab4f49ebe7b26 4094 StairAnalysis.py
+4edefdc670178c899313ec332c32b2b75ff250b37bb709f39ed532233eaad3c3 200 dataset_description.json
+2dc6a28defb00c5813c22949a3fedc524341479cf6a1e28d00fdcfcc67cecebe 577 participants.json
+ab81cbcfdcf1d6ed54d199ca7a91fbf2a3607988f9b2ca38ccb6245415c09b45 450 participants.tsv
+0c7f41454682d581dd05b440794515dafc1140da15604c68af77941e82ef0b5f 700 README
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-01/eeg/sub-01_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-01/eeg/sub-01_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-01/eeg/sub-01_task-LRClick_channels.tsv
+6f54196c3f596837fc4bf7e3809e9af50219a4ef6515ea225167bb59db32fb2b 146589696 sub-01/eeg/sub-01_task-LRClick_eeg.eeg
+8be00c736aa92b19645bffdb9cf22a076ebb81ad34bc1367d5c2a430b2ed010f 491 sub-01/eeg/sub-01_task-LRClick_eeg.json
+8a5bde6a9405f5fefbeb589e8aac351038f521ae547aa57c156e25c963adbb41 1823 sub-01/eeg/sub-01_task-LRClick_eeg.vhdr
+1a14cb9ec2d7aa8615700bfe788412753d39eafa4501165a4d6ffa9bf1747a32 25132 sub-01/eeg/sub-01_task-LRClick_eeg.vmrk
+e32cfed9d2a4a331c5874be3d7feb3438cc20c2dbd7a77d8a7c94e2f5c6032ed 29834 sub-01/eeg/sub-01_task-LRClick_events.tsv
+a00aa8f186647ffcc7a57f34a7a13c7cc1cb3bdd636c0cb8281ffe13774ebc28 82 sub-01/sub-01_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-02/eeg/sub-02_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-02/eeg/sub-02_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-02/eeg/sub-02_task-LRClick_channels.tsv
+793e34ad01f7a650f45e6754a7fc74d536481724c87528bde899dcb2cde166a0 153415680 sub-02/eeg/sub-02_task-LRClick_eeg.eeg
+8b1042b77e9e4f65676d0c59c3f9667469bf66241cd380a82fafca0a9b0ca480 491 sub-02/eeg/sub-02_task-LRClick_eeg.json
+09b2900e3147630129177f1a60ae270bf8da0810ada3c1d82ba31e4e53c3a479 1823 sub-02/eeg/sub-02_task-LRClick_eeg.vhdr
+032b008dbc23fab99df5446c821ef641e4bb714ba5e5ee2a6e7f1ebf84ac6e1d 25142 sub-02/eeg/sub-02_task-LRClick_eeg.vmrk
+20265f740ebb29a807e187b7b1117ac77909f0e901efeee138ebfbc451a9bdbe 29885 sub-02/eeg/sub-02_task-LRClick_events.tsv
+de4f1858ce0631751e281fe1771b3786d5478856b4d02be4bc71c706650e5334 82 sub-02/sub-02_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-03/eeg/sub-03_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-03/eeg/sub-03_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-03/eeg/sub-03_task-LRClick_channels.tsv
+8cc690dc0858909dd5d42f4ccc5f8cbd9e3e4ebbc2b6c904ec33806dde0983c8 112324608 sub-03/eeg/sub-03_task-LRClick_eeg.eeg
+bfe9af83bf14d14031cfa1e69bbf786485bdb18b0cd0d55eb5a019d5b314ae00 491 sub-03/eeg/sub-03_task-LRClick_eeg.json
+fceec5b61f227185f267e5c6dd825b88389308a8ae0b9d67a46cd5bc69d8766c 1823 sub-03/eeg/sub-03_task-LRClick_eeg.vhdr
+65ec2a1b61bec878de5fe5b307a206ebdd820fad0d06ab23f81b7de64e713516 25056 sub-03/eeg/sub-03_task-LRClick_eeg.vmrk
+70475487a087072e4de9b066ddb5761facb684263eb821a0a681f506da6b7d0e 29927 sub-03/eeg/sub-03_task-LRClick_events.tsv
+ed6d2bc887965907698b11985294992c6b1db7379df89bf34411abf90ed0af0d 82 sub-03/sub-03_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-04/eeg/sub-04_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-04/eeg/sub-04_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-04/eeg/sub-04_task-LRClick_channels.tsv
+aeb761e6f913b953509bdd9bc6a5c6c8a4285d663cfbf89791d54830ce37319f 210051072 sub-04/eeg/sub-04_task-LRClick_eeg.eeg
+8e4a370b73363e29a8f52268bbc851e7c2c1acdc29f08410084eeb8fff1d9686 491 sub-04/eeg/sub-04_task-LRClick_eeg.json
+6770c851e983ad8162f3262d6ea42e458a275800c7401c10c5ef478b69954fbc 1823 sub-04/eeg/sub-04_task-LRClick_eeg.vhdr
+fc616e14ead6b5b77120779c0f65828d6dde9a0321eb8d236a0809bffb75c868 25190 sub-04/eeg/sub-04_task-LRClick_eeg.vmrk
+4f265fdac0ed6b6d8c1ec3cd088c63051515377984364b176e6add72f1cb1728 30442 sub-04/eeg/sub-04_task-LRClick_events.tsv
+fd7e92a5515834075db620c104711dcc28c032e8445de4fc4c5cc3dabe073567 82 sub-04/sub-04_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-05/eeg/sub-05_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-05/eeg/sub-05_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-05/eeg/sub-05_task-LRClick_channels.tsv
+afcf42c82d8b435f6f5b56e5789677e923ac589090f5ae6fe3d0811f15285955 210862080 sub-05/eeg/sub-05_task-LRClick_eeg.eeg
+7925928b5606d35c4f9efa9f7db10d754717ece791c3e28bfd7f9a1badaacb36 491 sub-05/eeg/sub-05_task-LRClick_eeg.json
+14c44c5216a8e23845e7195997eb2ae78ddcd72f31a9ed8bd45f1a6f315fc73f 1823 sub-05/eeg/sub-05_task-LRClick_eeg.vhdr
+f7d8f889934c439752ca34ec0cb833725643fbbb4580df932fe91008641f2b65 25174 sub-05/eeg/sub-05_task-LRClick_eeg.vmrk
+a026059437814952afc6ccc31325017cd342eb98fdfcd73cad16256eb797b999 29997 sub-05/eeg/sub-05_task-LRClick_events.tsv
+2a78853d8dcbf33d696fcdba179972155180cffdc45045e8fe1be232618d4567 82 sub-05/sub-05_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-06/eeg/sub-06_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-06/eeg/sub-06_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-06/eeg/sub-06_task-LRClick_channels.tsv
+6b6673b241e242f5d24bfe75b7587bc3ba80473edc3f357601e6f939ad0de42b 160444416 sub-06/eeg/sub-06_task-LRClick_eeg.eeg
+16b53602bc5813771704bda3b582760ad07368aff489f0794d94f71c05325dd1 491 sub-06/eeg/sub-06_task-LRClick_eeg.json
+d3f1783214550fdedc4d9533b0fc0e79a7385efe6a99096e0509824b4163797d 1823 sub-06/eeg/sub-06_task-LRClick_eeg.vhdr
+d710a0545c2e1945638699c0dcfc66807f7304cfd9dd840085e3437f15bd08ca 25120 sub-06/eeg/sub-06_task-LRClick_eeg.vmrk
+6c321a120762fce5fbbbe86513f96adc1513a5917fbe1c38844f09eb35cb87e5 29756 sub-06/eeg/sub-06_task-LRClick_events.tsv
+bb3b828aef088710e805da8b85bacab2652217126c2def42ce7bf7241dd10c00 82 sub-06/sub-06_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-07/eeg/sub-07_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-07/eeg/sub-07_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-07/eeg/sub-07_task-LRClick_channels.tsv
+42498658383f7cdb1625d5d72efdcaae62a05b811bfd8fb156e509f7332da879 132261888 sub-07/eeg/sub-07_task-LRClick_eeg.eeg
+61c5e1517f701fca7e3ea651caf9f97818d59e18eb20c45af301a3927b076305 491 sub-07/eeg/sub-07_task-LRClick_eeg.json
+8e077ba21d89d2d85f90bc1081672d6e07275dc6cb98d1d9d1ffda2fc99a8de6 1823 sub-07/eeg/sub-07_task-LRClick_eeg.vhdr
+b9421b0262b3a580192f358fd59a44aaaf56e4fcb75588f29ba37e3957915366 25086 sub-07/eeg/sub-07_task-LRClick_eeg.vmrk
+ea25c4c2a42daf79d477835875fcfc43ed5d96cc734d4d1cf15b259ef2982a9b 29715 sub-07/eeg/sub-07_task-LRClick_events.tsv
+7fd475b82ca4377fffc0865351c7358d579a1b6b16edddb95981c4a9b6ccc55d 82 sub-07/sub-07_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-08/eeg/sub-08_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-08/eeg/sub-08_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-08/eeg/sub-08_task-LRClick_channels.tsv
+6f4d6fcda1d2b61e145f40aaf37fe3e62a00d5979219bc0a68433154f3c6fed7 124354560 sub-08/eeg/sub-08_task-LRClick_eeg.eeg
+7375584482ccc77645ecf15803da246f1591089c1829992497c7fd3b7200e87f 491 sub-08/eeg/sub-08_task-LRClick_eeg.json
+c64961671b617665c3f06951748747dd1a2a17c00e7d6174c5a16f355f0356d4 1823 sub-08/eeg/sub-08_task-LRClick_eeg.vhdr
+9391150f8d40b52392669e5cf52b777f7dc3662a8fda12e518239779f085f2ff 25082 sub-08/eeg/sub-08_task-LRClick_eeg.vmrk
+abb2b09a1512aaf15031b853d9d7a0c772850f00ace9496eb81824e55d749498 29674 sub-08/eeg/sub-08_task-LRClick_events.tsv
+d9feae6635f2333c87fdc26838499c746ecf9f6c5a861e7eb68228975518af27 82 sub-08/sub-08_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-09/eeg/sub-09_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-09/eeg/sub-09_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-09/eeg/sub-09_task-LRClick_channels.tsv
+c8542ff5ab8569ac413951c667e21e019b366bb5dfd73b134af0ffa3adacfd16 187275264 sub-09/eeg/sub-09_task-LRClick_eeg.eeg
+ef8d56083b2a0f3bfad34d058ac8190327532ed2c92c4f4b82ca7beab476432e 491 sub-09/eeg/sub-09_task-LRClick_eeg.json
+862d39e32283fd56e48b12a3c27ed26f47d5505d6c69a951b0a9cc1e688693e7 1823 sub-09/eeg/sub-09_task-LRClick_eeg.vhdr
+f594cb57676fef3c7e93ec942f6e16889308a8655c178004717141ff2e1a4c0a 25147 sub-09/eeg/sub-09_task-LRClick_eeg.vmrk
+ba8fdc09dcd33df10ddb6a4465b4f3ff6374c1737cdcbb5ae050789104daa6f8 29904 sub-09/eeg/sub-09_task-LRClick_events.tsv
+c6260b6cf9b1c8f4e171bec6cc33e0a9a50a235333c9bca66dfa47ca22d3fe71 82 sub-09/sub-09_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-10/eeg/sub-10_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-10/eeg/sub-10_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-10/eeg/sub-10_task-LRClick_channels.tsv
+87689009136d817dfdacaeaee63e24982dc7cfbb098b9bb942ba4f7965458335 149293056 sub-10/eeg/sub-10_task-LRClick_eeg.eeg
+fb95d8df300bb443cf96b1e2a35161a89e9ec1b8fb5deb33ab8cc5adb3be49d0 491 sub-10/eeg/sub-10_task-LRClick_eeg.json
+92117cdb0962bc7d7fbd83e1747592e74faf4b792eb4fab8e0b2644645d12920 1823 sub-10/eeg/sub-10_task-LRClick_eeg.vhdr
+dddeff7ce5d996e941bdbd328589babb49f5a95f4bae00cf9e5c6861dbb44c77 25124 sub-10/eeg/sub-10_task-LRClick_eeg.vmrk
+a581eef5c8c7781da7bf100cb51c425c974e4101674541a0d5c439354ef11c38 29742 sub-10/eeg/sub-10_task-LRClick_events.tsv
+954c2e09c37c30546eabe27b695c7e07c7343811330f1dfb3e204a564b1a9ae0 82 sub-10/sub-10_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-11/eeg/sub-11_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-11/eeg/sub-11_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-11/eeg/sub-11_task-LRClick_channels.tsv
+b3c3efb3d4f03c83ddad52f7083a3ec7598b773614b0d04837e06c08031d351e 143751168 sub-11/eeg/sub-11_task-LRClick_eeg.eeg
+ced5f733eb00002962447fa4c1a39a0a8eaf7c04f9c1302589be70b5c0f45de9 491 sub-11/eeg/sub-11_task-LRClick_eeg.json
+2003e3c5d6db1772f161238774daf852b5edc6c3b0cea558e9d054b0cc69ca2f 1823 sub-11/eeg/sub-11_task-LRClick_eeg.vhdr
+f0eed2b38e3adffa9d27ddf85bc8fb240a43804afd7273e11d6a3f444d8d8871 25134 sub-11/eeg/sub-11_task-LRClick_eeg.vmrk
+02b0cf526b0899f3f857879c184153693dc85a89fb70bea7d32b65bdf3a700da 29801 sub-11/eeg/sub-11_task-LRClick_events.tsv
+4e4437b44cd5eecca4ab7aa61e0cd6c6832a862480b414df62e120b0f600c6d2 82 sub-11/sub-11_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-12/eeg/sub-12_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-12/eeg/sub-12_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-12/eeg/sub-12_task-LRClick_channels.tsv
+380bca964d76dd87c142762d421522ffb99d1e3a9df019c593cd84fb01acc10d 171866112 sub-12/eeg/sub-12_task-LRClick_eeg.eeg
+85fa5d50cc41e35d181044941e2ff73fc01e78eaacdac056b42208e4cbb49b50 491 sub-12/eeg/sub-12_task-LRClick_eeg.json
+103de30143d8d48dfaf425aafb450130e9970d16e44ef7dbfc18de814155d565 1823 sub-12/eeg/sub-12_task-LRClick_eeg.vhdr
+64be29dfb57d084631f6e166b06c4575636f3a9b897b35c080b6aee272a2fd24 25144 sub-12/eeg/sub-12_task-LRClick_eeg.vmrk
+ede529d72ab61905ba5eecfa42edece9dfbd7ffe71f88096d4344e952b684200 29843 sub-12/eeg/sub-12_task-LRClick_events.tsv
+49ccd4b89b4c82057117a7eeca1e87fa539d70c5b0bc4aa1359ef1468a78d806 82 sub-12/sub-12_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-13/eeg/sub-13_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-13/eeg/sub-13_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-13/eeg/sub-13_task-LRClick_channels.tsv
+189a0fd5f8335d971e6208c89f20b7b0bb4d3b75111b92fd119f0e99015b7ba7 131180544 sub-13/eeg/sub-13_task-LRClick_eeg.eeg
+73c8c0e93e5170cb2edd2953561f021216cc133206ac1b9d623790bfe743f3d2 491 sub-13/eeg/sub-13_task-LRClick_eeg.json
+f44c298c39d4ac920609a50b8ff374219fceec2346d9fdb3bd2fde49ce41d3dc 1823 sub-13/eeg/sub-13_task-LRClick_eeg.vhdr
+c48b21db9c443c2f618f3e6f31ed4d5f3ef60a068e3189132c485707bb61fd02 25104 sub-13/eeg/sub-13_task-LRClick_eeg.vmrk
+e7b264443cf4b3c2457c0ce2cf735520ae3304da5e02e9f5e925444cfdba516f 29660 sub-13/eeg/sub-13_task-LRClick_events.tsv
+6fc810df17b1efbb0091dec23082ab4cebc433919d9ccf5498784c1baf6385ba 82 sub-13/sub-13_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-14/eeg/sub-14_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-14/eeg/sub-14_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-14/eeg/sub-14_task-LRClick_channels.tsv
+95d5dbba1427a5b8369ebfc7efa84f66f0c128e2273dcfba76f426db9f75ba1a 168284160 sub-14/eeg/sub-14_task-LRClick_eeg.eeg
+7618fc31e4b83e8ba369e15cbc6f47397eb29d59e0beda067f3c62b05b26da5a 491 sub-14/eeg/sub-14_task-LRClick_eeg.json
+2b8b88077de538228054c72e2d1bdfe570dd059d65360dc5518041c3f2ab5fdd 1823 sub-14/eeg/sub-14_task-LRClick_eeg.vhdr
+54c57ee580ca61faf4b3be2faf098350255ede2a459230d1e1170720b9eef74c 25147 sub-14/eeg/sub-14_task-LRClick_eeg.vmrk
+ea1d1d7d174e8547a572ec10329762636a84df786c349304c021c466554fa066 29827 sub-14/eeg/sub-14_task-LRClick_events.tsv
+9729d5a953084c14ef596b380ba56e146fb3c4f00e2acead9cb128469b65a9ad 82 sub-14/sub-14_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-15/eeg/sub-15_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-15/eeg/sub-15_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-15/eeg/sub-15_task-LRClick_channels.tsv
+f5921d2dcd62ebd105acdcf1cc8aaf9cafef28a8b1a127f3ee6009eb010d37c6 129693696 sub-15/eeg/sub-15_task-LRClick_eeg.eeg
+488d7b1215c62c7a696800309edc6d5a5c444a512559ed13eb0cc30eb53dcd24 491 sub-15/eeg/sub-15_task-LRClick_eeg.json
+2c28c27c161c2f99d2d5e6a068e77134990908d78ff470716e8dccf104434bee 1823 sub-15/eeg/sub-15_task-LRClick_eeg.vhdr
+ea85235e81f3e14a3f9e0339c1b6846cf9235b9a05e916dfcfb4e09dbaf7ba1c 25117 sub-15/eeg/sub-15_task-LRClick_eeg.vmrk
+3664623ff87993929689a1221188953b2c4842634ad7672c2bcca804d0801b9c 29737 sub-15/eeg/sub-15_task-LRClick_events.tsv
+68a6edb6f0cea833ee59f7490dd26a097777541425998202def0b566a55f186e 82 sub-15/sub-15_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-16/eeg/sub-16_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-16/eeg/sub-16_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-16/eeg/sub-16_task-LRClick_channels.tsv
+78007b06da3797cb918e035ce302e2e36ac561b71403d7e690979e9f842f9992 106242048 sub-16/eeg/sub-16_task-LRClick_eeg.eeg
+59c43dcf661a0642c6c1b27302c5b2424499c088713e384c05b8b606feab96a9 491 sub-16/eeg/sub-16_task-LRClick_eeg.json
+3ab3d4da14b21fec91da083dd65e892226ee4675fcd695d66358f1cffc459b21 1823 sub-16/eeg/sub-16_task-LRClick_eeg.vhdr
+0bba53327dba2c304be2aa1f5d449016625055b41e5ddeba26a9ee18ebdd3bda 25033 sub-16/eeg/sub-16_task-LRClick_eeg.vmrk
+f8c10a3088bcfaca1958bfc1fd0afc2d2f8c7c32db608da2b22e9d77cb5e6a85 29475 sub-16/eeg/sub-16_task-LRClick_events.tsv
+1a07feb22bd8f46b9330f36070c12df9cad93a6c01ccb94a319670cdaf7c9e1e 82 sub-16/sub-16_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-17/eeg/sub-17_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-17/eeg/sub-17_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-17/eeg/sub-17_task-LRClick_channels.tsv
+8d00ab8993facb9093e218c7830884b45231261a38e360ceb85745bd2ef37eb7 134424576 sub-17/eeg/sub-17_task-LRClick_eeg.eeg
+1c5cf2277c1eddf5e87464c9bcbed13c41c0d5d8eac8bcca048387bdd7825d0a 491 sub-17/eeg/sub-17_task-LRClick_eeg.json
+75ae035a795b8fd79b0cf50ba319051582c389022295714e4f47a7fd37e15a76 1823 sub-17/eeg/sub-17_task-LRClick_eeg.vhdr
+8a2b0164c1f8b4adee9859226770f867bbc534ba4c27c02341e8bc753c6e4e4a 25057 sub-17/eeg/sub-17_task-LRClick_eeg.vmrk
+f47cf90f09d01befb8176f943c7081b02e129db5135a4c1eff425e0d75982c99 29613 sub-17/eeg/sub-17_task-LRClick_events.tsv
+4db60c4a28ccae010b83a8642cb4fd6e78dd184cdb64ba3525483b482ed65c4c 82 sub-17/sub-17_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-18/eeg/sub-18_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-18/eeg/sub-18_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-18/eeg/sub-18_task-LRClick_channels.tsv
+2e10630736d240fd57be637a9854057d49f313f590113e7ed034e921a55e3861 131045376 sub-18/eeg/sub-18_task-LRClick_eeg.eeg
+4ee112b53e4fe15fee14876dbd01e3b7c59778ff28390ae9e323f8eaa1ba6477 491 sub-18/eeg/sub-18_task-LRClick_eeg.json
+8200de2937129c1173775686044d418f83a730426e3235e0934a2d347a16a6a4 1823 sub-18/eeg/sub-18_task-LRClick_eeg.vhdr
+178e286647e45d20349d38fa5ae0f11f703ce12cc3d2591e4639696527d45e8b 25100 sub-18/eeg/sub-18_task-LRClick_eeg.vmrk
+c445f0ae3448aff05e7f98396d17b1ec1d8dfca66bf765f275543a771de0bc29 29734 sub-18/eeg/sub-18_task-LRClick_events.tsv
+e3b18cc9148838394f7707ef8961253bc8c8b4d71c98f1cca8ee78f2afd80cd8 82 sub-18/sub-18_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-19/eeg/sub-19_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-19/eeg/sub-19_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-19/eeg/sub-19_task-LRClick_channels.tsv
+c59d3c6495410cf426b4dc85672574538a7cb88448a6d279ee5f3815ab591f9e 150374400 sub-19/eeg/sub-19_task-LRClick_eeg.eeg
+5e148f94b7aaa59dc50645159020e7b6551f95cf3194bf3588ea761644df17b9 491 sub-19/eeg/sub-19_task-LRClick_eeg.json
+a5b97d6573dfcf5c8fa6f3a2ee7c737e812b2c40f501607e61c16d29b597e6c4 1823 sub-19/eeg/sub-19_task-LRClick_eeg.vhdr
+1c748dfb441a4f814569f3410dd70aa3e7e1033aef391cf4649049eefbc3706d 25095 sub-19/eeg/sub-19_task-LRClick_eeg.vmrk
+c0de4831079d6d8eb6ba6583fe5d9305cd02a957109859a35c59f118de1abeec 29712 sub-19/eeg/sub-19_task-LRClick_events.tsv
+35eb6262cfe4944f98efaff53d6d1dcbb7bac7026fb9692cda75033084c25cae 82 sub-19/sub-19_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-20/eeg/sub-20_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-20/eeg/sub-20_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-20/eeg/sub-20_task-LRClick_channels.tsv
+b328b9ee98ae71aec39f73dc366232e9582bada88becc14cfb156744a1e0b44d 115838976 sub-20/eeg/sub-20_task-LRClick_eeg.eeg
+e3fcab9d564217c92f0047b1d30ceb2a906fe763659c909c3bba7cbf195025fa 491 sub-20/eeg/sub-20_task-LRClick_eeg.json
+9a52cc4dc124dc93aa65c117db74203641e9ab6c6b1db498d5ec5083b9a2f5e9 1823 sub-20/eeg/sub-20_task-LRClick_eeg.vhdr
+e81855fd8ca86947a1c91b02b4d2d0f0833f58bbb8af96e3fbb0b83b9bf4e593 25062 sub-20/eeg/sub-20_task-LRClick_eeg.vmrk
+666bad50a6c6dc723bcb5fc2a929a56544b9f24217942a944f2c5eea6e2c5e93 29542 sub-20/eeg/sub-20_task-LRClick_events.tsv
+f73a3420c925ce6104687f398a54372eca969a0b93801ead8d4f244763d45e48 82 sub-20/sub-20_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-21/eeg/sub-21_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-21/eeg/sub-21_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-21/eeg/sub-21_task-LRClick_channels.tsv
+2f1cd9bceca384c4c8f6bea83e38b0307d6882041a182520ee17dd0e92d31619 185450496 sub-21/eeg/sub-21_task-LRClick_eeg.eeg
+3ee3589a2afb60a186781284a076dcb4abc94de15aa5db8d50f472fa88285327 491 sub-21/eeg/sub-21_task-LRClick_eeg.json
+d6829c1519b5c58c8e42326685c4e706fbac5023bfd319da81a604c2113c7d15 1823 sub-21/eeg/sub-21_task-LRClick_eeg.vhdr
+61ff82961fc740126d7dd06b9881895185b91c0dff3c3cec0f852f6c9f0a54a8 25147 sub-21/eeg/sub-21_task-LRClick_eeg.vmrk
+36f7afe31fdc521c60db3ef88830623236b250908d8be39cbcbe86165653e4e5 29839 sub-21/eeg/sub-21_task-LRClick_events.tsv
+063549a044fa8b77dd982e347ec65a0497a9b74b8fdfaf1a1b5abc02c00d32be 82 sub-21/sub-21_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-22/eeg/sub-22_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-22/eeg/sub-22_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-22/eeg/sub-22_task-LRClick_channels.tsv
+6d953181dd9a7d5c1c947704b8a6230fdf69f11efb9ff579d6d503e69f273c1f 185856000 sub-22/eeg/sub-22_task-LRClick_eeg.eeg
+e024fd80e7d057e967a705a7b03c4d3fbd3a28969f03637eaff9a929441776d0 491 sub-22/eeg/sub-22_task-LRClick_eeg.json
+540981179314896d8b4864adf5cd64399ca6e4d3f9189daf5eb532c52492bf8e 1823 sub-22/eeg/sub-22_task-LRClick_eeg.vhdr
+6d57d5e341dfc6acfe338760ce732af60eff1f6e21ce9bd2d45018edd52a6a58 25144 sub-22/eeg/sub-22_task-LRClick_eeg.vmrk
+c66b56f65738b158cff1c83759bda55fd086af6f85c5d73ba950e15f9e7fbefb 29832 sub-22/eeg/sub-22_task-LRClick_events.tsv
+33773c0f207ea2791166ef688403a220b8bb8d66f4e09f1036d567a5ae888f85 82 sub-22/sub-22_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-23/eeg/sub-23_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-23/eeg/sub-23_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-23/eeg/sub-23_task-LRClick_channels.tsv
+466cbea82d5f01c4b551c619325cef6e01542426fd887bbb517179bdeba68133 155848704 sub-23/eeg/sub-23_task-LRClick_eeg.eeg
+be13c9012f26bcac44f6fefb7c7237764e2bffa7abba3d546bc3ee822326fc21 491 sub-23/eeg/sub-23_task-LRClick_eeg.json
+9af57a045283cadb13e0eafcbb7d7511831159e55f64db49f0fe37f6f7484d49 1823 sub-23/eeg/sub-23_task-LRClick_eeg.vhdr
+06eaafa5f6a710bcc8052824eb4639b9458ac7ee8684dde67b4f349bdaae633c 25172 sub-23/eeg/sub-23_task-LRClick_eeg.vmrk
+b3dd356751e74b2dc634cd1bd5909bb54967819750cb83d725a7658718278649 29854 sub-23/eeg/sub-23_task-LRClick_events.tsv
+fcddc6e62cb037215d1f87482c1d87cbc6ee586e42199d3ee49dcaa12d2dcfaa 82 sub-23/sub-23_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-24/eeg/sub-24_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-24/eeg/sub-24_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-24/eeg/sub-24_task-LRClick_channels.tsv
+27c2d9fcc3e86dec3a84c3457220e45769a5540d5ea2196af71a4ea3d1c45436 170919936 sub-24/eeg/sub-24_task-LRClick_eeg.eeg
+0b7b82cb5ca371198308392d0e10b626406dfff727bdef13a2130c5fed799527 491 sub-24/eeg/sub-24_task-LRClick_eeg.json
+2e2b0e41e4b12484e3dd9116be23f68780b4d7dac519de3ca6aac7c81bce37b1 1823 sub-24/eeg/sub-24_task-LRClick_eeg.vhdr
+3a6704f1e29b502aeb5ea91e769bdeb07500347168c58c7af8b479f0c27b7f16 25178 sub-24/eeg/sub-24_task-LRClick_eeg.vmrk
+ec9f1e3f87f60d88860a4d2ebefa9d3660a45a669d0abb697ed6f208ffbb5e76 29903 sub-24/eeg/sub-24_task-LRClick_events.tsv
+6fca76973c663e2cb77525c63c11a38d2ecd75c18241dd793d28e5163b7a4d73 82 sub-24/sub-24_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-25/eeg/sub-25_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-25/eeg/sub-25_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-25/eeg/sub-25_task-LRClick_channels.tsv
+82a6f0ae85eeac5f8294322473041ec7c1c01aa532104dd3af91661005813659 204779520 sub-25/eeg/sub-25_task-LRClick_eeg.eeg
+16a755eefe5755adf4e2ac1e4fa6dafc19a23a89eab50aaf402596bc08d58cf4 491 sub-25/eeg/sub-25_task-LRClick_eeg.json
+e8bb7dc60dbefcbdcdf9614626c00b2d88f83d4a1471862af8ae514d5c45527c 1823 sub-25/eeg/sub-25_task-LRClick_eeg.vhdr
+f018895f7d070379e081fd3ab0b6bfb17960b2e831a340d04ead88fc9a9c8550 25167 sub-25/eeg/sub-25_task-LRClick_eeg.vmrk
+4dd19ae91717ed92f7123d1e8fb94d63a13b315c56b78471d64be43081cd8f49 29948 sub-25/eeg/sub-25_task-LRClick_events.tsv
+e37e67da63738d7ebefab935eae4b309d1d0cb55af8967200796c8d752076115 82 sub-25/sub-25_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-26/eeg/sub-26_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-26/eeg/sub-26_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-26/eeg/sub-26_task-LRClick_channels.tsv
+6d87b5516fd48e84f2feb99b5e0ba15c68fcab680b484fa5543f5e0ed97f5111 179367936 sub-26/eeg/sub-26_task-LRClick_eeg.eeg
+6e6f11885ec9ac719d39a7176013b8cd826029f67da74f03312388cb93fdd8ca 491 sub-26/eeg/sub-26_task-LRClick_eeg.json
+2170332ab7b6eaaa2ed3febf04f1f45b3f2f1f324318a6a915483de60cafaaf5 1823 sub-26/eeg/sub-26_task-LRClick_eeg.vhdr
+f2c9b73f274f65655933244f11207ad6a5be306701e488dccb1b4995280cebdc 25147 sub-26/eeg/sub-26_task-LRClick_eeg.vmrk
+f044909bf03eab038ef414b65efd8b15e5bc37191d9a33a114216e8ce732953d 29864 sub-26/eeg/sub-26_task-LRClick_events.tsv
+2d1a21950fe104795b5b51d782fd347603e08323bdc6cc2756f66ec667e6ad33 82 sub-26/sub-26_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-27/eeg/sub-27_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-27/eeg/sub-27_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-27/eeg/sub-27_task-LRClick_channels.tsv
+aafc26e9f63fdead3b90e08cdb2971d93a3602b3d2110cc47d212fefc99357c3 150306816 sub-27/eeg/sub-27_task-LRClick_eeg.eeg
+65e7d02445c67b45e22e85f2c093d7fdc01f9723bfcc2e7012b950e336be6537 491 sub-27/eeg/sub-27_task-LRClick_eeg.json
+5d051d8ded78cbfefe7a5d1cc35e4ecb57a5a299e228eb10a913844b4ce336aa 1823 sub-27/eeg/sub-27_task-LRClick_eeg.vhdr
+cd3bbdf3a661451fb95e80ade88e496db2d1ec5c7896aaf8ad08791a9d721b90 25147 sub-27/eeg/sub-27_task-LRClick_eeg.vmrk
+b95924f0519a0baee78aadfd2c71b29fabeaf0d966bf2ee8fd643023ca599692 29788 sub-27/eeg/sub-27_task-LRClick_events.tsv
+b03ad38ba1206a4771eede4a008bd23094d765ec49ac7c23d399c3342eac4528 82 sub-27/sub-27_scans.tsv
+6251caf0c888fd048533d842ea74a25def4dfe8895a317c60376306c723cc933 1024 sub-28/eeg/sub-28_coordsystem.json
+f5cc857c6fe64fb0c0eff20f17b02ca745ba991de2bfb48742879e9cdb98526c 4221 sub-28/eeg/sub-28_electrodes.tsv
+85764804ab537f34f93b2b2f68500cbb8f0e57294922a7a23069c1e4903c11be 3826 sub-28/eeg/sub-28_task-LRClick_channels.tsv
+1ed9809a3120933955893f6cbf11bd7365f69b024f2f72fc4fd0b546aa8d342e 177408000 sub-28/eeg/sub-28_task-LRClick_eeg.eeg
+4e4338c9c0d51262fef6558bbc44817702feb16250c1e1e616ed54b1b3bcb4b3 491 sub-28/eeg/sub-28_task-LRClick_eeg.json
+cd6762084ad81b6edde7a9ae785ac603fa5eb49fddfb50b403974965583cd57e 1823 sub-28/eeg/sub-28_task-LRClick_eeg.vhdr
+48dc98469e6a1a26ce7c349dc711ffa8e7e2481381f3316fb034ebf03800dfba 25162 sub-28/eeg/sub-28_task-LRClick_eeg.vmrk
+a52ac59dffb1ff094e475e6f9ae2488d87123e94bc032051d2b0a97a07f83b8d 29932 sub-28/eeg/sub-28_task-LRClick_events.tsv
+145a74e26817a51d7632546451e9c8a90d1fcaeaaab6e37daf7e3b778ddaafd7 82 sub-28/sub-28_scans.tsv
+```
+
+Not written from the zips: 1444 'E1.wav'; 98304 'inpout32.dll'; 98304 'inpoutx64.dll'.
