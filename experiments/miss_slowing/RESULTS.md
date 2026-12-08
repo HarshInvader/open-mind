@@ -35,3 +35,9 @@ Sealed 2026-12-07T21:09:33Z (commit bc4c7da; hashes in `docs/prereg/HASHES.txt`)
 - `out/run_real.log`
 - `out/killtest.json`
 - `DESIGN.md`
+
+## Family-wise context (2026-12-08)
+- This is one of 10 sealed confirmatory calls run in rounds 20-24 (ledger: `docs/test_ledger.csv`, script `experiments/rules/familywise.py`).
+- Re-applying the sealed rule unchanged at a Bonferroni level across that family (alpha 0.0050 per study; intervals widened to match) gives **INCONCLUSIVE**, not FASTER.
+- Detail: one-sided p_neg 0.0057 vs 0.0050.
+- The sealed verdict stands as sealed. Read it as tentative: it does not survive correction for the number of tests run in these rounds.

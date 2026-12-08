@@ -25,3 +25,8 @@ Sealed 2026-12-08T00:23:43Z (commit 6b0dff6; hashes in `docs/prereg/HASHES.txt`)
 - `out/run_real.log`
 - `out/killtest.json`
 - `DESIGN.md`
+
+## Family-wise context (2026-12-08)
+- This is one of 10 sealed confirmatory calls run in rounds 20-24 (ledger: `docs/test_ledger.csv`, script `experiments/rules/familywise.py`).
+- Re-applying the sealed rule unchanged at a Bonferroni level across that family (alpha 0.0050 per study; intervals widened to match) gives **FLAT-WITHIN-25%** — the same call.
+- Detail: D_late fw interval [-0.105, 0.131].

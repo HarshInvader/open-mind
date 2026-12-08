@@ -32,3 +32,8 @@ True sample times are shifted by about 6.8 ms from the labels, because of the 64
 - `out/run_real.log`
 - `out/killtest.json`
 - `DESIGN.md`
+
+## Family-wise context (2026-12-08)
+- This is one of 10 sealed confirmatory calls run in rounds 20-24 (ledger: `docs/test_ledger.csv`, script `experiments/rules/familywise.py`).
+- Re-applying the sealed rule unchanged at a Bonferroni level across that family (alpha 0.0050 per study; intervals widened to match) gives **FIRST-PASS** — the same call.
+- Detail: D1 fw interval [0.036, 0.144].

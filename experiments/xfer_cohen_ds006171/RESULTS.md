@@ -63,3 +63,12 @@ False alarms vs correct rejections could not be tested (median 1 false alarm per
 - `posthoc/` (harness scripts)
 - `PRIVATE_APPENDIX.md`
 - Trial-level features derived from the Cohen data (`out/cohen_feat.npz`, `out/feat*/`) are not committed: the data have no stated licence and are not redistributed.
+
+## Family-wise context (2026-12-08)
+- This is one of 10 sealed confirmatory calls run in rounds 20-24 (ledger: `docs/test_ledger.csv`, script `experiments/rules/familywise.py`).
+- Re-applying the sealed rule unchanged at a Bonferroni level across that family (alpha 0.0050 per study; intervals widened to match) gives **LATE ONLY**, not EARLY TRANSFER.
+- Detail: early p 0.0143, late p 0.0001; thresholds 0.0025/0.0050.
+- The sealed verdict stands as sealed. Read it as tentative: it does not survive correction for the number of tests run in these rounds.
+
+## Red team (pending)
+An independent red-team review (Fable, briefed only with the prereg, code and data) was started 2026-12-08. Nothing builds on this result, and it gets no further site use, until its verdict is recorded here and in `RED_TEAM.md`.

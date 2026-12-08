@@ -33,3 +33,9 @@ Sealed 2026-12-08T00:15:07Z (commit dc2de5d; hashes in `docs/prereg/HASHES.txt`)
 - `out/run_real.log`
 - `out/killtest.json`
 - `DESIGN.md`
+
+## Family-wise context (2026-12-08)
+- This is one of 10 sealed confirmatory calls run in rounds 20-24 (ledger: `docs/test_ledger.csv`, script `experiments/rules/familywise.py`).
+- Re-applying the sealed rule unchanged at a Bonferroni level across that family (alpha 0.0050 per study; intervals widened to match) gives **INCONCLUSIVE**, not BELOW-FULL-SIZE.
+- Detail: D_late fw interval [-0.083, 0.171].
+- The sealed verdict stands as sealed. Read it as tentative: it does not survive correction for the number of tests run in these rounds.

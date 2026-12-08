@@ -1195,3 +1195,10 @@ Full list: `experiments/rules/round25_draft.md`. The data source is new: Eklund,
 4. **ORIGINAL:** does an unheard click still carry its side in the EEG? Needs a 3.8 GB sister set and is conditional, with power 0.35. **Parked.**
 - **Prior-art flag (unverified):** Eklund et al. 2020 may be prior art for round 24 #1. To check before any site write-up.
 - Next: build #1 (logs only).
+
+### Coordinator method check (2026-12-08)
+- **Round 20 #1 red team:** an independent Fable agent, briefed only with DESIGN, code, data and out/, is checking leaks (transductive scaling, dataset overlap, timing, montage), stimulus residue and the as-run vs to-spec kill-test history. Its verdict will go in `xfer_cohen_ds006171/RED_TEAM.md` and RESULTS.md. Until then nothing builds on it.
+- **Multiple-testing ledger:** rows for all of rounds 20-24 are now in `docs/test_ledger.csv` (10 sealed, 8 dropped, 1 descriptive), via `experiments/rules/familywise.py`; explainer `docs/MULTIPLE_TESTING.md`.
+  - Bonferroni across the 10 sealed calls (alpha 0.005 each). Four sealed calls do not survive: R20 #1 becomes LATE ONLY (early p .014), and R21 #4 FASTER, R23 #1 STIMULUS-BOUND and R24 #1 BELOW-FULL-SIZE become INCONCLUSIVE.
+  - Each RESULTS.md has a family-wise section; site entries carry the note. Sealed verdicts stand as sealed and are marked tentative where they do not survive.
+  - Rule from now on: rerun familywise.py after every sealed run; m grows.

@@ -52,3 +52,8 @@ One decoder (37 posterior channels, EOG regressed out within folds) was tested o
 
 ## Timing note (2026-12-08, from the round 23 #3 pre-seal review)
 The 64 Hz resampling in `tg_jitter_audit/prep_tg.py` leaves data about 6.8 ms later than their time labels. Window names here are nominal: true sample centres are about 7 ms later. No call changes.
+
+## Family-wise context (2026-12-08)
+- This is one of 10 sealed confirmatory calls run in rounds 20-24 (ledger: `docs/test_ledger.csv`, script `experiments/rules/familywise.py`).
+- Re-applying the sealed rule unchanged at a Bonferroni level across that family (alpha 0.0050 per study; intervals widened to match) gives **INCONCLUSIVE** — the same call.
+- Detail: unseen late code p 0.0018 (secondary 'robust' claim) survives alpha 0.0050.
