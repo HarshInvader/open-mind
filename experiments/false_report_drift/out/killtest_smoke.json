@@ -1,0 +1,54 @@
+{
+ "studies": 20,
+ "seed": 20261228,
+ "bound": 0.0106,
+ "subjects": 52,
+ "real_heard_rate_drift": 0.040552884615384616,
+ "sigma_criterion": 0.2452282174881942,
+ "criterion_world_expected": {
+  "drift": 0.04055288461538432,
+  "drift_from_criterion": 0.029962902669587503,
+  "C": 0.01031181129402927
+ },
+ "null_se_exact": 0.0022142907805090743,
+ "worlds": {
+  "NULL": {
+   "FALSE-REPORTS-FOLLOW": 0.0,
+   "BELOW-CRITERION-SIZE": 0.95,
+   "INCONCLUSIVE": 0.05,
+   "mean_C": -5.248397435897289e-05,
+   "sd_C": 0.002676391775493314,
+   "median_half_width": 0.004220978029900357,
+   "mean_drift": 0.04055288461538462,
+   "mean_false_reports": 240.0
+  },
+  "CRITERION": {
+   "FALSE-REPORTS-FOLLOW": 1.0,
+   "BELOW-CRITERION-SIZE": 0.0,
+   "INCONCLUSIVE": 0.0,
+   "mean_C": 0.010796073717948718,
+   "sd_C": 0.002367906108784923,
+   "median_half_width": 0.005784868004039913,
+   "mean_drift": 0.040474959935897434,
+   "mean_false_reports": 238.0
+  },
+  "SENS": {
+   "FALSE-REPORTS-FOLLOW": 0.0,
+   "BELOW-CRITERION-SIZE": 0.95,
+   "INCONCLUSIVE": 0.05,
+   "mean_C": -0.00025841346153846227,
+   "sd_C": 0.001811604402718022,
+   "median_half_width": 0.0045460660940199165,
+   "mean_drift": 0.040474959935897434,
+   "mean_false_reports": 242.7
+  }
+ },
+ "gates": {
+  "G1 NULL BELOW >= 0.80": true,
+  "G2 CRITERION FOLLOW >= 0.80": true,
+  "G3 NULL FOLLOW <= 0.07": true,
+  "G4 CRITERION BELOW <= 0.07": true
+ },
+ "PASS": null,
+ "seconds": 0.04231977462768555
+}

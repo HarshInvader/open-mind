@@ -1,0 +1,6 @@
+NULL       FOLLOW 0.000 BELOW 0.950 INCONCL 0.050 | C mean -0.00005 sd 0.00268 half-width 0.00422 | drift 0.0406 false reports 240
+CRITERION  FOLLOW 1.000 BELOW 0.000 INCONCL 0.000 | C mean +0.01080 sd 0.00237 half-width 0.00578 | drift 0.0405 false reports 238
+SENS       FOLLOW 0.000 BELOW 0.950 INCONCL 0.050 | C mean -0.00026 sd 0.00181 half-width 0.00455 | drift 0.0405 false reports 243
+sigma 0.2452; real drift 0.0406; criterion world expected C 0.01031; exact null SE 0.00221
+gates: {'G1 NULL BELOW >= 0.80': True, 'G2 CRITERION FOLLOW >= 0.80': True, 'G3 NULL FOLLOW <= 0.07': True, 'G4 CRITERION BELOW <= 0.07': True}
+KILL TEST: smoke (no verdict) 0 s

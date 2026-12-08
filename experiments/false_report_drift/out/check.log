@@ -1,0 +1,14 @@
+52 subjects (1 excluded: {50: "authors' exclusion: stopped after half the experiment (AAN4_behavior.R; 52 subjects in the paper)"}); 'press if not heard' is gonogo == 0
+heard rate, threshold tone: press-if-heard 0.431, press-if-not-heard 0.464; all 0.447
+false reports (totals only): 240 in 3120 no-tone trials; rate press-if-heard 0.064, press-if-not-heard 0.090; subjects with none 7; per subject median 3 (max 15)
+audible tones rated 'not heard' (rival d tag): mean share 0.024; blocks with any 0.173
+heard-rate drift (sum over blocks of centred heard rate squared): mean 0.0406 (spec 0.029); binomial expectation 0.0110; ratio 3.70; excess 0.0296
+NULL arithmetic (exact, no simulation): SE of mean C 0.00221; half-width 0.00445; per-subject SD median 0.0119
+   G1 BELOW at 0 needs C < 0.00615: z 2.78, P 0.972 (minus the 0.025 called FOLLOW);  G3 FOLLOW at 0: 0.025
+CRITERION world arithmetic (no simulation): sigma 0.2452 z units gives expected drift 0.0406, of which criterion 0.0300 and binomial 0.0106
+   expected C 0.01031 (bound 0.0106; ratio 0.97); implied slope C / criterion part 0.344 (spec 0.365)
+   with null SE: G2 FOLLOW needs C > 0.00445: P 0.996;  G4 BELOW needs C < 0.00615: P 0.030
+   with null SE x 1.15: G2 FOLLOW needs C > 0.00511: P 0.979;  G4 BELOW needs C < 0.00549: P 0.029
+   ONE RANDOM DEAL (pipeline check only, no meaning): BELOW-CRITERION-SIZE; C +0.00076 [-0.00415, +0.00567] n 52; clean-block C n 50
+inputs manifest: matches
+check OK: no no-tone answer was paired with its block
