@@ -1,0 +1,283 @@
+{
+ "verdict": "BELOW-FULL-SIZE",
+ "D_late": {
+  "mean": 0.04392358695058719,
+  "se": 0.03914346770036324,
+  "lo": -0.03886114476123578,
+  "hi": 0.12670831866241017,
+  "n": 18,
+  "n_eff": 17.479284778430852
+ },
+ "full_size_bound": 0.15,
+ "window_ms": [
+  250.0,
+  600.0
+ ],
+ "n_eligible": 18,
+ "per_subject": {
+  "S1": {
+   "D": -0.03410721610243775,
+   "weight": 57.02178674794014,
+   "n_bc": 269,
+   "n_cor": 141
+  },
+  "S2": {
+   "D": -0.11558245610597573,
+   "weight": 60.09798618686436,
+   "n_bc": 270,
+   "n_cor": 148
+  },
+  "S3": {
+   "D": 0.10294494708570173,
+   "weight": 68.8529881041834,
+   "n_bc": 315,
+   "n_cor": 180
+  },
+  "S5": {
+   "D": 0.03160981031314559,
+   "weight": 58.00554645697342,
+   "n_bc": 250,
+   "n_cor": 125
+  },
+  "S6": {
+   "D": 0.186369027870199,
+   "weight": 63.18022275917363,
+   "n_bc": 286,
+   "n_cor": 165
+  },
+  "S7": {
+   "D": 0.38929878612229335,
+   "weight": 86.9057705963107,
+   "n_bc": 383,
+   "n_cor": 226
+  },
+  "S8": {
+   "D": -0.20612860799155824,
+   "weight": 53.1523162643132,
+   "n_bc": 233,
+   "n_cor": 124
+  },
+  "S9": {
+   "D": -0.22482890945794576,
+   "weight": 57.05179227158042,
+   "n_bc": 284,
+   "n_cor": 151
+  },
+  "S10": {
+   "D": 0.2061599353515965,
+   "weight": 68.36459195762458,
+   "n_bc": 320,
+   "n_cor": 189
+  },
+  "S12": {
+   "D": 0.003167864184590811,
+   "weight": 69.21485122232733,
+   "n_bc": 309,
+   "n_cor": 159
+  },
+  "S13": {
+   "D": -0.06039864564528148,
+   "weight": 73.54738726235234,
+   "n_bc": 319,
+   "n_cor": 158
+  },
+  "S14": {
+   "D": -0.08988228514894785,
+   "weight": 55.12308835960339,
+   "n_bc": 254,
+   "n_cor": 156
+  },
+  "S15": {
+   "D": -0.12184168116922559,
+   "weight": 73.5254588862192,
+   "n_bc": 321,
+   "n_cor": 156
+  },
+  "S16": {
+   "D": 0.14396438524973493,
+   "weight": 98.37362673043646,
+   "n_bc": 450,
+   "n_cor": 275
+  },
+  "S17": {
+   "D": -0.04809638820923961,
+   "weight": 65.26454670110223,
+   "n_bc": 293,
+   "n_cor": 169
+  },
+  "S18": {
+   "D": 0.17442381010577235,
+   "weight": 61.28528684671348,
+   "n_bc": 269,
+   "n_cor": 149
+  },
+  "S19": {
+   "D": 0.05984339721182422,
+   "weight": 84.0041514178903,
+   "n_bc": 378,
+   "n_cor": 221
+  },
+  "S20": {
+   "D": 0.13445985614710712,
+   "weight": 67.26597134111697,
+   "n_bc": 333,
+   "n_cor": 197
+  }
+ },
+ "secondaries_interval_only_no_call": {
+  "early_100_250": {
+   "mean": 0.02490172599348955,
+   "se": 0.023357899049751874,
+   "lo": -0.0244980211364156,
+   "hi": 0.0743014731233947,
+   "n": 18,
+   "n_eff": 17.479284778430852,
+   "subjects": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20"
+   ]
+  },
+  "rated0_only": {
+   "mean": -0.04386303989564802,
+   "se": 0.035951138505750754,
+   "lo": -0.12022556980324023,
+   "hi": 0.03249949001194419,
+   "n": 18,
+   "n_eff": 16.623543668009518,
+   "subjects": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20"
+   ]
+  },
+  "answer_terms_added": {
+   "mean": 0.04287470341696346,
+   "se": 0.040531719792049184,
+   "lo": -0.042873676465534825,
+   "hi": 0.12862308329946173,
+   "n": 18,
+   "n_eff": 17.41213684683917,
+   "subjects": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20"
+   ]
+  },
+  "rated12_vs_0_at_m13_m11": {
+   "mean": 0.1108125405267125,
+   "se": 0.04667468736809002,
+   "lo": 0.011801757434963672,
+   "hi": 0.20982332361846132,
+   "n": 18,
+   "n_eff": 16.872049392158534,
+   "subjects": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20"
+   ]
+  },
+  "no_sound_nominal_vowel": {
+   "mean": 0.023866802620031994,
+   "se": 0.0416829586956848,
+   "lo": -0.06419721074879989,
+   "hi": 0.11193081598886387,
+   "n": 18,
+   "n_eff": 17.6996118816071,
+   "subjects": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20"
+   ]
+  }
+ },
+ "behaviour_factors": {
+  "weight_sum": 1220.2373701127256,
+  "answer_factor": -0.10980704496336077,
+  "rating_factor": 0.099318584343603
+ },
+ "reading": "Verdict = the call on D_late alone (DESIGN.md 5, 8). LINKED-BELOW-CUT: among trials rated < 3, the late output is higher on correctly named vowels; it does not say those trials were unheard (trials rated 1-2 are in the set; see rated0_only) or that the late pattern causes identification. BELOW-FULL-SIZE: D is below 0.15, the size expected if the trials named beyond guessing carried a heard-size pattern; a smaller link is not excluded. Secondaries are intervals only.",
+ "sha": {
+  "experiments/below_cut_identity/DESIGN.md": "912ca42ed5d83ab44977330006a3c7af96f8f0e9c4ccf61f57be154becbe400a",
+  "experiments/below_cut_identity/run.py": "1c64cfe306767aa4b58d1c9caeedb57c3dc39f4ff9fb138613a81eb9857564cd",
+  "experiments/below_cut_identity/killtest.py": "6b92d42bd21c9499c595eaa60150152d5f403a4c1728b48fa14d66188cabc8f3",
+  "experiments/below_cut_identity/out/killtest.json": "808653b021821327984b56fd646ec3756caba38cb47497908b82946b884887c9",
+  "experiments/below_cut_identity/inputs_manifest.txt": "cf0aafe544f69a15ab3caf195b6b9c1101cf3313cc501556aa9887744b0edf93",
+  "experiments/false_alarm_late/run.py": "182a755f73a4e6f5099a75f1d28a6dc8e14d423c6ad58f5f9c3a78a4a74615cf"
+ }
+}

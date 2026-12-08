@@ -1175,3 +1175,7 @@ Full list: `experiments/rules/round24_draft.md`. All four studies use the Sergen
   - #3 vs round 21 #2: different dataset, and a stimulus factor rather than the previous report;
   - #4 vs round 19: that was a one-line rejection at planning, with no look.
   - Both stay, ranked below #1 and #2.
+- **Round 24 #1 (below_cut_identity): sealed (dc2de5d) and run once. Result: BELOW-FULL-SIZE.**
+  - D_late, correct − incorrect naming below the cut, is +0.044 [−0.039, 0.127] (N 18). With answer terms the upper bound is 0.129 < 0.15.
+  - Rated 1–2 vs 0 is +0.111 [0.012, 0.210] (no call).
+  - Round 24 #2 (session-drift audit) may now proceed.
