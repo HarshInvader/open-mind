@@ -16,20 +16,19 @@ Sealed 2026-12-08T02:49:17Z together with round 26 #2 (commit 129f9da; hashes in
 
 - The bound for pure sensitivity drift (proportional-d′ model, pooled) is 0.0449. The interval lies above 0 and below that bound, so both labels hold.
 
-## How to read it (pending red team)
-- **What it says:** part of the set-to-set drift in "heard" at an unchanged sound is a drift in what the listener can do with the sound, not only in willingness to say "heard". The point estimate is about 70% of the pure-sensitivity size.
-- **Open points, for the red team and the reader:**
-  - ρ⁻ equals ρ⁺, so the order of answer and rating does not matter at this scale.
-  - Most of the effect is in same-stimulus pairs. A drift that is specific to one ear or pitch (rival g) fits that.
-  - The bound is a model's size, and pooled; it is not a per-dataset statement.
-- **Not claimed:** a mechanism (attention, arousal, earphone fit); anything about EEG; that the drift is all sensitivity.
+## How to read it (after the red team)
+- **What it shows:** in sets where a fixed sound is rated "heard" more often, answers about the sound on other trials of the set are more often correct. This holds in each dataset, without the reversed-key subject, leaving out any one subject or the 10 largest, after linear detrending (+0.027), and inside blocks (+0.017).
+- **What it does not show: a sensitivity drift.** The red team built a pure criterion-drift world in which people answer carefully only on trials they rate "heard" (rating-gated answers). That world gives ρ⁺ +0.028 and the same joint label in all 300 simulated studies; the kill test had no such world. In the real data, the part of ρ⁺ that does not run through the later trial's own rating is +0.0049 [−0.0006, +0.0103], about 15%. So the result is consistent with criterion drift plus rating-gated answering, and does not separate it from sensitivity drift. The sealed reading "part of the drift is in what the listener can do with the sound" is withdrawn.
+- **About half is slow trend** across the session: heard rate falls from 0.56 to 0.45 and accuracy from 0.72 to 0.69. The within-block part is still above 0.
+- **Correction:** the same- vs other-stimulus gap (0.054 vs 0.013) is mostly a centring artefact of the secondary (totals pooled over both stimuli). With per-stimulus centring: same +0.042, other +0.026 [+0.016, +0.036]. The co-movement is mostly shared across stimuli.
+- **The "below" half is fragile.** It fails family-wise (0.046), fails at a d′ floor of 1.0 (bound 0.0384), and is carried by AAN3 only (LRclick sits exactly on its model size).
 
 ## Family-wise context (2026-12-08)
 - This is the 13th sealed confirmatory call in rounds 20–26 (`docs/test_ledger.csv`). At Bonferroni across the 14 sealed calls (alpha 0.0036 each), the interval widens to [0.018, 0.046].
 - ACCURACY-FOLLOWS still holds. BELOW-SENSITIVITY-SIZE does not (0.046 > 0.0449). The family-wise call is **ACCURACY-FOLLOWS** only.
 
-## Red team
-**Pending.** An independent Fable red team, briefed only with the prereg, code and data, is checking the positive half. Nothing builds on this result, and it does not go on the site, until its verdict is recorded here and in `RED_TEAM.md`.
+## Red team (2026-12-08): SURVIVES WITH CAVEATS
+An independent Fable agent was briefed only with the prereg, code and data. Full report: `RED_TEAM.md`. It confirmed the seal, reproduced ρ⁺ exactly and found no upward bug. The positive half is robust as a co-movement. Its caveats (rating-gated criterion world, slow trend, centring artefact, fragile "below" half) are applied above. Building on this result may use only "accuracy co-moves with the set heard rate", not "sensitivity drifts".
 
 ## Kill test (before sealing)
 7/7 gates passed: SENS world FOLLOWS 0.978; null, criterion and hysteresis worlds BELOW 0.980–0.987, with no false FOLLOWS. The pre-seal review found no blockers; its wording fixes are recorded in DESIGN.md.

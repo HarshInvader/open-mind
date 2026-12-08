@@ -16,7 +16,7 @@ Sealed 2026-12-08T02:49:17Z together with round 26 #1 (commit 129f9da). Run once
 - Bound for pure set-level criterion drift (pooled) 0.0132. The interval is above 0 and below it.
 - In units of each study's own bound: this study 0.66 [0.36, 0.96]; round 25 #2 (AAN4) 0.30 [−0.25, 0.87].
 
-## How to read it (pending red team)
+## How to read it (after the red team)
 - **Against round 25 #2:** this does **not** overturn it. By the sealed DESIGN, only FOLLOW alone would; the joint label is also earned by upper-limit trial-to-trial carry-over in 0.226 of kill-test studies. The two estimates overlap in bound units. Read together: false reports move with the heard rate by roughly a third to two thirds of pure criterion drift, and AAN3 shows the most.
 - **Not claimed:**
   - that the drift is a set-level criterion and not trial-to-trial carry-over;
@@ -27,8 +27,18 @@ Sealed 2026-12-08T02:49:17Z together with round 26 #1 (commit 129f9da). Run once
 - This is the 14th sealed call. At Bonferroni alpha 0.0036, the interval widens to [0.0027, 0.0147]. That still excludes 0 but now crosses the bound, so the family-wise call is **FALSE-REPORTS-FOLLOW** alone.
 - That is the label the DESIGN says would overturn round 25 #2. It is context, not the sealed call: the sealed verdict stands as sealed.
 
-## Red team
-**Pending** (as for round 26 #1).
+## Red team (2026-12-08): SURVIVES WITH CAVEATS
+An independent Fable agent (`RED_TEAM.md`) confirmed the seal and reproduced C exactly. A shuffle null sits 8.9 SD below the real value.
+- **Positive half: robust.**
+  - Carry-over reaches ±2 trials, one more than the sealed rule removes. Widening the exclusion to 2–6 trials still gives +0.0077 to +0.0079.
+  - Linear detrending: +0.0077. Inside blocks: +0.0038 [0.0016, 0.0059]. Neighbouring sets only: +0.0039.
+  - Leaving out the 10 largest subjects: +0.0033 [0.0012, 0.0054].
+- **Caveats:**
+  - AAN3 carries it. LRclick is not above 0 (16 of 26 positive), and the two differ (Welch p 0.012).
+  - Five subjects make 47% of the sum.
+  - About half is between-block trend.
+- **The "below" half is fragile.** Its margin is 0.0005. It fails with the plain set rate, at 99%, and at 0.05/14. The leave-one-out highest upper bound is 0.0131 against 0.0132.
+- **Against round 25 #2:** read the two together as "false reports move with the heard rate by roughly a third to two thirds of pure criterion drift, more in AAN3". Neither result alone settles criterion vs sensitivity.
 
 ## Kill test (before sealing)
 6/6 gates passed: CRITERION world FOLLOW 0.954; NULL and SENS worlds BELOW 0.974–0.978. Pre-seal review: no blockers; wording fixes recorded in DESIGN.md.
