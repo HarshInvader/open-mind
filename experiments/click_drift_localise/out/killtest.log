@@ -1,0 +1,8 @@
+SHUFFLE    FOLLOWS 0.000 BELOW 0.981 JOINT 0.019 INCONCL 0.000 | rho+ mean +0.00003 sd 0.00245 half-width 0.00511 | rho- +0.00012 set var 0.0333 heard 0.489 correct 0.701
+CRIT       FOLLOWS 0.000 BELOW 0.987 JOINT 0.013 INCONCL 0.000 | rho+ mean -0.00056 sd 0.00244 half-width 0.00491 | rho- -0.00043 set var 0.0333 heard 0.489 correct 0.701
+CRIT+HYST  FOLLOWS 0.000 BELOW 0.980 JOINT 0.020 INCONCL 0.000 | rho+ mean -0.00055 sd 0.00294 half-width 0.00570 | rho- +0.00870 set var 0.0440 heard 0.489 correct 0.701
+SENS       FOLLOWS 0.978 BELOW 0.000 JOINT 0.022 INCONCL 0.000 | rho+ mean +0.04512 sd 0.00732 half-width 0.01569 | rho- +0.04509 set var 0.0333 heard 0.489 correct 0.702
+HALF       FOLLOWS 0.222 BELOW 0.000 JOINT 0.778 INCONCL 0.000 | rho+ mean +0.02809 sd 0.00570 half-width 0.01157 | rho- +0.02814 set var 0.0333 heard 0.489 correct 0.702
+bound 0.0449; subjects 54 {'LRclick': 26, 'AAN3': 28}; exact shuffle SE 0.00256
+gates: {'G1 SHUFFLE BELOW >= 0.80': True, 'G2 CRIT BELOW >= 0.80': True, 'G3 SENS FOLLOWS >= 0.80': True, 'G4 SHUFFLE FOLLOWS (alone or joint) <= 0.07': True, 'G5 CRIT FOLLOWS (alone or joint) <= 0.07': True, 'G6 CRIT+HYST FOLLOWS (alone or joint) <= 0.07': True, 'G7 SENS BELOW (alone or joint) <= 0.07': True}
+KILL TEST: PASS 4 s

@@ -1,0 +1,9 @@
+SHUFFLE    FOLLOWS 0.000 BELOW 1.000 JOINT 0.000 INCONCL 0.000 | rho+ mean +0.00013 sd 0.00266 half-width 0.00527 | rho- -0.00092 set var 0.0333 heard 0.489 correct 0.701
+CRIT       FOLLOWS 0.000 BELOW 1.000 JOINT 0.000 INCONCL 0.000 | rho+ mean -0.00082 sd 0.00237 half-width 0.00486 | rho- -0.00046 set var 0.0330 heard 0.495 correct 0.705
+CRIT+HYST  FOLLOWS 0.000 BELOW 1.000 JOINT 0.000 INCONCL 0.000 | rho+ mean -0.00120 sd 0.00265 half-width 0.00573 | rho- +0.00917 set var 0.0445 heard 0.481 correct 0.697
+SENS       FOLLOWS 1.000 BELOW 0.000 JOINT 0.000 INCONCL 0.000 | rho+ mean +0.04523 sd 0.00774 half-width 0.01633 | rho- +0.04536 set var 0.0334 heard 0.491 correct 0.702
+HALF       FOLLOWS 0.350 BELOW 0.000 JOINT 0.650 INCONCL 0.000 | rho+ mean +0.02928 sd 0.00547 half-width 0.01168 | rho- +0.02847 set var 0.0343 heard 0.485 correct 0.700
+bound 0.0449; subjects 54 {'LRclick': 26, 'AAN3': 28}; exact shuffle SE 0.00256
+gates: {'G1 SHUFFLE BELOW >= 0.80': True, 'G2 CRIT BELOW >= 0.80': True, 'G3 SENS FOLLOWS >= 0.80': True, 'G4 SHUFFLE FOLLOWS (alone or joint) <= 0.07': True, 'G5 CRIT FOLLOWS (alone or joint) <= 0.07': True, 'G6 CRIT+HYST FOLLOWS (alone or joint) <= 0.07': True, 'G7 SENS BELOW (alone or joint) <= 0.07': True}
+KILL TEST: smoke (no verdict) 0 s
+nice -n 20 .venv/bin/python -I experiments/$s/killtest.py smoke  0.44s user 0.04s system 99% cpu 0.478 total

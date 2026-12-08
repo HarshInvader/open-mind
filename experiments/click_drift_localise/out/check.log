@@ -1,0 +1,35 @@
+54 subjects: LRclick 26, AAN3 28; excluded LRclick [5, 10], AAN3 []
+[LRclick] totals: heard 0.523; correct 0.725, when heard 0.887; false reports 260 (rate mean 0.125, median 0.100; subjects with none 0)
+[LRclick] set heard-rate variance 0.0249, binomial 0.0129, above binomial 0.0120 (median 0.0074); lag-1 correlation of heard 0.132
+[LRclick] world fit: sigma median 0.253 (zero in 3); d0 median 1.41 (floored in 0); evidence correlation r median 0.69; Var(P) mean 0.0127; clip scale 0.981
+[AAN3] totals: heard 0.457; correct 0.680, when heard 0.837; false reports 399 (rate mean 0.178, median 0.163; subjects with none 0)
+[AAN3] set heard-rate variance 0.0410, binomial 0.0124, above binomial 0.0286 (median 0.0235); lag-1 correlation of heard 0.307
+[AAN3] world fit: sigma median 0.523 (zero in 2); d0 median 0.90 (floored in 3); evidence correlation r median 0.61; Var(P) mean 0.0302; clip scale 0.994
+[all] totals: heard 0.489; correct 0.701, when heard 0.861; false reports 659 (rate mean 0.153, median 0.119; subjects with none 0)
+[all] set heard-rate variance 0.0333, binomial 0.0127, above binomial 0.0206 (median 0.0148); lag-1 correlation of heard 0.223
+[all] world fit: sigma median 0.341 (zero in 5); d0 median 1.07 (floored in 3); evidence correlation r median 0.63; Var(P) mean 0.0218
+BOUND re-derived (pure sensitivity world, mean over subjects of E rho+): 0.04491  = mean[G/sd] 0.04656 x (1 - 18/720) - mean[p(aH - a)/720/sd] 0.00048
+   spec 0.021. Mean G 0.00968; mean sd 0.2099; mean slope G/Var(P) 0.444; expected set variance 0.0333 (real 0.0333)
+   [LRclick] alone: 0.02229 (between-subject SD 0.0207)
+   [AAN3] alone: 0.06592 (between-subject SD 0.0662)
+BOUND fixed at 0.0449. t critical 2.006 (53 df)
+   shuffle  E rho+ +0.00000; SE of the group mean 0.00256 (exact, from the real ratings and totals)
+   crit     E rho+ -0.00048; SE of the group mean 0.00249 (sampling SD 0.0183, between-subject SD of the truth 0.0002)
+   sens     E rho+ +0.04491; SE of the group mean 0.00776 (sampling SD 0.0183, between-subject SD of the truth 0.0540)
+   half     E rho+ +0.02789; SE of the group mean 0.00576 (sampling SD 0.0183, between-subject SD of the truth 0.0382)
+   SE x 1.0: shuffle F 0.000 B 0.978 J 0.022; crit F 0.000 B 0.986 J 0.014; sens F 0.978 B 0.000 J 0.022; half F 0.172 B 0.002 J 0.826
+   SE x 1.3: shuffle F 0.000 B 0.978 J 0.022; crit F 0.000 B 0.984 J 0.016; sens F 0.978 B 0.007 J 0.015; half F 0.395 B 0.043 J 0.562
+   SE x 1.6: shuffle F 0.000 B 0.978 J 0.022; crit F 0.000 B 0.983 J 0.017; sens F 0.946 B 0.022 J 0.000; half F 0.564 B 0.154 J 0.282
+GATE ARITHMETIC (before any simulation; F/B = label alone, J = joint):
+   G1 SHUFFLE BELOW >= 0.80: 0.978
+   G2 CRIT BELOW >= 0.80: 0.986
+   G3 SENS FOLLOWS >= 0.80: 0.978
+   G4 SHUFFLE FOLLOWS (alone or joint) <= 0.07: 0.022
+   G5 CRIT FOLLOWS (alone or joint) <= 0.07: 0.014
+   G6 CRIT+HYST FOLLOWS (alone or joint) <= 0.07: 0.014
+   G7 SENS BELOW (alone or joint) <= 0.07: 0.022
+   G7 with the skew of the true rho+ over subjects (1.03): 0.034
+   every >= 0.80 gate is >= 0.90 by arithmetic: True 
+   ONE RANDOM SHUFFLE (pipeline check only, no meaning): BELOW-SENSITIVITY-SIZE; rho+ +0.00201 [-0.00348, +0.00751] n 54
+inputs manifest: matches
+check OK: no identification answer was paired with a rating on another trial; no no-sound answer was read by trial

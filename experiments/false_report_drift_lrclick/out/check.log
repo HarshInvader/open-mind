@@ -1,0 +1,51 @@
+54 subjects: LRclick 26, AAN3 28; excluded LRclick [5, 10], AAN3 []
+[LRclick] totals: heard 0.523; false reports 260 in 2080 (rate mean 0.125, median 0.100; subjects with none 0, with fewer than 3: 3)
+[LRclick] set heard-rate variance 0.0249, binomial 0.0129, above binomial 0.0120; Var(P) mean 0.0127; sigma median 0.253; lag-1 correlation of heard 0.132; carry-over h 0.174 (half: 0.087)
+[AAN3] totals: heard 0.457; false reports 399 in 2240 (rate mean 0.178, median 0.163; subjects with none 0, with fewer than 3: 1)
+[AAN3] set heard-rate variance 0.0410, binomial 0.0124, above binomial 0.0286; Var(P) mean 0.0302; sigma median 0.523; lag-1 correlation of heard 0.307; carry-over h 0.417 (half: 0.207)
+[all] totals: heard 0.489; false reports 659 in 4320 (rate mean 0.153, median 0.119; subjects with none 0, with fewer than 3: 4)
+[all] set heard-rate variance 0.0333, binomial 0.0127, above binomial 0.0206; Var(P) mean 0.0218; sigma median 0.341; lag-1 correlation of heard 0.223; carry-over h 0.174 (half: 0.087)
+BOUND re-derived (pure criterion world, mean over subjects of E C): 0.01325  = (39/40) x mean Cov(F_u, P_u) 0.01359
+   spec 0.0071 (planner's analytic check 0.0059). Mean slope Cov / Var(P): 0.623; mean Var(P) 0.0218
+   first-order check: mean over subjects of phi(zF)/phi(zH) x Var(P) = 0.01359; at the group means 0.591 x 0.0218
+   [LRclick] alone: 0.00688 (between-subject SD 0.0091)
+   [AAN3] alone: 0.01916 (between-subject SD 0.0162)
+BOUND fixed at 0.0132.
+[PLAIN] t critical 2.006 (53 df)
+   null  E C +0.00000; SE of the group mean 0.00096 (exact, from the real ratings and totals)
+   sens  E C +0.00000; SE of the group mean 0.00097 (sampling SD 0.0071, between-subject SD of the truth 0.0000)
+   crit  E C +0.01325; SE of the group mean 0.00224 (sampling SD 0.0077, between-subject SD of the truth 0.0146)
+   half  E C +0.00740; SE of the group mean 0.00155 (sampling SD 0.0074, between-subject SD of the truth 0.0086)
+   SE x 1.0: null F 0.000 B 0.978 J 0.022; sens F 0.000 B 0.978 J 0.022; crit F 0.979 B 0.000 J 0.021; half F 0.040 B 0.003 J 0.957
+   SE x 1.3: null F 0.000 B 0.978 J 0.022; sens F 0.000 B 0.978 J 0.022; crit F 0.978 B 0.006 J 0.016; half F 0.189 B 0.047 J 0.764
+   SE x 1.6: null F 0.000 B 0.978 J 0.022; sens F 0.000 B 0.978 J 0.022; crit F 0.954 B 0.022 J 0.000; half F 0.367 B 0.162 J 0.471
+   GATE ARITHMETIC (before any simulation; F/B = label alone, J = joint):
+      G1 NULL BELOW >= 0.80: 0.978
+      G2 SENS BELOW >= 0.80: 0.978
+      G3 CRITERION FOLLOW >= 0.80: 0.979
+      G4 NULL FOLLOW (alone or joint) <= 0.07: 0.022
+      G5 SENS FOLLOW (alone or joint) <= 0.07: 0.022
+      G6 CRITERION BELOW (alone or joint) <= 0.07: 0.021
+      G6 with the skew of the true C over subjects (1.03): 0.033
+      every >= 0.80 gate is >= 0.90 by arithmetic: True 
+   ONE RANDOM DEAL (pipeline check only, no meaning): BELOW-CRITERION-SIZE; C -0.00034 [-0.00202, +0.00133] n 54
+[NO-NEIGHBOUR] t critical 2.006 (53 df)
+   null  E C +0.00000; SE of the group mean 0.00099 (exact, from the real ratings and totals)
+   sens  E C +0.00000; SE of the group mean 0.00099 (sampling SD 0.0072, between-subject SD of the truth 0.0000)
+   crit  E C +0.01325; SE of the group mean 0.00225 (sampling SD 0.0078, between-subject SD of the truth 0.0146)
+   half  E C +0.00740; SE of the group mean 0.00156 (sampling SD 0.0076, between-subject SD of the truth 0.0086)
+   SE x 1.0: null F 0.000 B 0.978 J 0.022; sens F 0.000 B 0.978 J 0.022; crit F 0.979 B 0.000 J 0.021; half F 0.043 B 0.003 J 0.954
+   SE x 1.3: null F 0.000 B 0.978 J 0.022; sens F 0.000 B 0.978 J 0.022; crit F 0.978 B 0.006 J 0.016; half F 0.194 B 0.049 J 0.756
+   SE x 1.6: null F 0.000 B 0.978 J 0.022; sens F 0.000 B 0.978 J 0.022; crit F 0.953 B 0.022 J 0.000; half F 0.373 B 0.167 J 0.460
+   GATE ARITHMETIC (before any simulation; F/B = label alone, J = joint):
+      G1 NULL BELOW >= 0.80: 0.978
+      G2 SENS BELOW >= 0.80: 0.978
+      G3 CRITERION FOLLOW >= 0.80: 0.979
+      G4 NULL FOLLOW (alone or joint) <= 0.07: 0.022
+      G5 SENS FOLLOW (alone or joint) <= 0.07: 0.022
+      G6 CRITERION BELOW (alone or joint) <= 0.07: 0.021
+      G6 with the skew of the true C over subjects (1.02): 0.033
+      every >= 0.80 gate is >= 0.90 by arithmetic: True 
+   ONE RANDOM DEAL (pipeline check only, no meaning): BELOW-CRITERION-SIZE; C -0.00031 [-0.00224, +0.00162] n 54
+inputs manifest: matches
+check OK: no no-sound answer was paired with its set or block; no identification answer was read

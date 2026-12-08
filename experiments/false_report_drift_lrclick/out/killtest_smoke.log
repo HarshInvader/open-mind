@@ -1,0 +1,18 @@
+PLAIN        NULL       FOLLOW 0.000 BELOW 0.950 JOINT 0.050 INCONCL 0.000 | C mean -0.00052 sd 0.00119 half-width 0.00179 | false reports 659 set var 0.0333 lag-1 0.223
+PLAIN        SENS       FOLLOW 0.000 BELOW 1.000 JOINT 0.000 INCONCL 0.000 | C mean -0.00025 sd 0.00106 half-width 0.00200 | false reports 677 set var 0.0336 lag-1 0.090
+PLAIN        CRITERION  FOLLOW 0.950 BELOW 0.000 JOINT 0.050 INCONCL 0.000 | C mean +0.01299 sd 0.00217 half-width 0.00451 | false reports 652 set var 0.0327 lag-1 0.090
+PLAIN        HALF       FOLLOW 0.100 BELOW 0.000 JOINT 0.900 INCONCL 0.000 | C mean +0.00728 sd 0.00150 half-width 0.00307 | false reports 656 set var 0.0335 lag-1 0.090
+PLAIN        CARRY      FOLLOW 0.000 BELOW 0.000 JOINT 1.000 INCONCL 0.000 | C mean +0.00358 sd 0.00091 half-width 0.00153 | false reports 672 set var 0.0189 lag-1 0.219
+PLAIN        CARRY_HALF FOLLOW 0.000 BELOW 0.300 JOINT 0.700 INCONCL 0.000 | C mean +0.00160 sd 0.00050 half-width 0.00129 | false reports 660 set var 0.0158 lag-1 0.111
+NO-NEIGHBOUR NULL       FOLLOW 0.000 BELOW 1.000 JOINT 0.000 INCONCL 0.000 | C mean -0.00049 sd 0.00116 half-width 0.00186 | false reports 659 set var 0.0333 lag-1 0.223
+NO-NEIGHBOUR SENS       FOLLOW 0.000 BELOW 1.000 JOINT 0.000 INCONCL 0.000 | C mean -0.00026 sd 0.00105 half-width 0.00204 | false reports 677 set var 0.0336 lag-1 0.090
+NO-NEIGHBOUR CRITERION  FOLLOW 0.950 BELOW 0.000 JOINT 0.050 INCONCL 0.000 | C mean +0.01303 sd 0.00224 half-width 0.00452 | false reports 652 set var 0.0327 lag-1 0.090
+NO-NEIGHBOUR HALF       FOLLOW 0.100 BELOW 0.000 JOINT 0.900 INCONCL 0.000 | C mean +0.00729 sd 0.00163 half-width 0.00311 | false reports 656 set var 0.0335 lag-1 0.090
+NO-NEIGHBOUR CARRY      FOLLOW 0.000 BELOW 0.750 JOINT 0.250 INCONCL 0.000 | C mean +0.00092 sd 0.00087 half-width 0.00140 | false reports 672 set var 0.0189 lag-1 0.219
+NO-NEIGHBOUR CARRY_HALF FOLLOW 0.000 BELOW 0.950 JOINT 0.050 INCONCL 0.000 | C mean +0.00029 sd 0.00054 half-width 0.00132 | false reports 660 set var 0.0158 lag-1 0.111
+bound 0.0132; subjects 54 {'LRclick': 26, 'AAN3': 28}; carry-over h {'LRclick': 0.1740332738965878, 'AAN3': 0.416596845124181} (real lag-1 {'LRclick': 0.1319798573353231, 'AAN3': 0.3071032949333797})
+carry-over rule: CARRY called FOLLOW (alone or joint) with PLAIN in 1.000 -> measure uses the NO-NEIGHBOUR set rate (smoke: not binding)
+   with NO-NEIGHBOUR: CARRY 0.250, CARRY_HALF 0.050 (rival e; listed in the label text)
+gates (on the chosen variant): {'G1 NULL BELOW >= 0.80': True, 'G2 SENS BELOW >= 0.80': True, 'G3 CRITERION FOLLOW >= 0.80': True, 'G4 NULL FOLLOW (alone or joint) <= 0.07': True, 'G5 SENS FOLLOW (alone or joint) <= 0.07': True, 'G6 CRITERION BELOW (alone or joint) <= 0.07': True}
+KILL TEST: smoke (no verdict) 1 s
+nice -n 20 .venv/bin/python -I experiments/$s/killtest.py smoke  1.19s user 0.04s system 99% cpu 1.230 total
