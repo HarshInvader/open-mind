@@ -1151,3 +1151,12 @@ Full list: `experiments/rules/round23_draft.md`. Gates are checked by arithmetic
   - D1 (W1, true about 119–166 ms) is +0.090 [0.054, 0.126]; D2 is +0.094; W0 control +0.006 (N 29).
   - **General caveat found by the review:** all 64 Hz `prep_tg` epochs lag their time labels by about 6.8 ms. This applies to round 21 #1, round 23 #2 and round 23 #3; window labels there are nominal.
 - **Round 23 #4 (early_heard) DROPPED at its kill test.** In the no-effect world, the upper bound fell below 0.08 in only 0.752 of runs (gate ≥ 0.80). The other gates passed. No re-cut. Round 23 is now spent: #1 STIMULUS-BOUND (narrow), #2 TRIAL-SPECIFIC, #3 FIRST-PASS, #4 dropped.
+
+### 2026-12-08 00:01Z: Cohen hold ended; held outcomes published
+- **Hold terms checked:** the hold lasted until Cohen replied on reuse terms or until 2026-12-08. The send log shows the email was sent and no reply has been seen, so the hold ended at 2026-12-08T00:00Z. Trial-level Cohen features are still not committed, because the data carry no licence.
+- **Item 4 (cohen_fixed_soa): INCONCLUSIVE.** DD_norm 0.92 [0.26, 1.63], with power 0.24–0.31, as the prereg said it would be. See `RESULTS.md` and `out/s4_*`.
+- **Round 20 #1 (xfer_cohen_ds006171): EARLY TRANSFER,** with the early window tagged "F not excluded".
+  - Late transfer is robust: 0.607 [0.583, 0.631].
+  - Early transfer is weak: 0.527 [0.505, 0.551].
+  - The late window overlaps the ds006171 report screen, so it reads as a shared report-stage signature.
+  - The post-hoc appendix and harness are under `posthoc/`. `PRIVATE_APPENDIX.md` is the hashed ceiling appendix, published verbatim (sha256 627f7e12…).

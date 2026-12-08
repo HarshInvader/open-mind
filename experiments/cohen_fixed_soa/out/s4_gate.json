@@ -1,0 +1,117 @@
+{
+ "PASS": true,
+ "level": 95,
+ "prep_sha256": "f23c0b1c3460120e47500a2019d2d2f51f5b4b34826357b66d43b40e67c28424",
+ "n_subjects": 38,
+ "runs": 200,
+ "nboot": 2000,
+ "rates": {
+  "AWARE|tau0.3": {
+   "AWARE-like": 0.305,
+   "REPORT-like": 0.0,
+   "INCONCLUSIVE": 0.695,
+   "INVALID": 0.0
+  },
+  "HALF|tau0.3": {
+   "AWARE-like": 0.035,
+   "REPORT-like": 0.04,
+   "INCONCLUSIVE": 0.925,
+   "INVALID": 0.0
+  },
+  "REPORT|tau0.3": {
+   "AWARE-like": 0.0,
+   "REPORT-like": 0.275,
+   "INCONCLUSIVE": 0.725,
+   "INVALID": 0.0
+  },
+  "SHUFFLED|tau0.3": {
+   "AWARE-like": 0.0,
+   "REPORT-like": 0.0,
+   "INCONCLUSIVE": 0.02,
+   "INVALID": 0.98
+  },
+  "AWARE_delta-0.4|tau0.3": {
+   "AWARE-like": 0.86,
+   "REPORT-like": 0.0,
+   "INCONCLUSIVE": 0.14,
+   "INVALID": 0.0
+  },
+  "AWARE_delta-0.2|tau0.3": {
+   "AWARE-like": 0.57,
+   "REPORT-like": 0.0,
+   "INCONCLUSIVE": 0.43,
+   "INVALID": 0.0
+  },
+  "AWARE_delta+0.2|tau0.3": {
+   "AWARE-like": 0.13,
+   "REPORT-like": 0.0,
+   "INCONCLUSIVE": 0.87,
+   "INVALID": 0.0
+  },
+  "AWARE_delta+0.4|tau0.3": {
+   "AWARE-like": 0.01,
+   "REPORT-like": 0.03,
+   "INCONCLUSIVE": 0.96,
+   "INVALID": 0.0
+  },
+  "AWARE|tau0.6": {
+   "AWARE-like": 0.235,
+   "REPORT-like": 0.0,
+   "INCONCLUSIVE": 0.765,
+   "INVALID": 0.0
+  },
+  "HALF|tau0.6": {
+   "AWARE-like": 0.025,
+   "REPORT-like": 0.02,
+   "INCONCLUSIVE": 0.955,
+   "INVALID": 0.0
+  },
+  "REPORT|tau0.6": {
+   "AWARE-like": 0.0,
+   "REPORT-like": 0.285,
+   "INCONCLUSIVE": 0.715,
+   "INVALID": 0.0
+  },
+  "SHUFFLED|tau0.6": {
+   "AWARE-like": 0.005,
+   "REPORT-like": 0.0,
+   "INCONCLUSIVE": 0.025,
+   "INVALID": 0.97
+  },
+  "AWARE_delta-0.4|tau0.6": {
+   "AWARE-like": 0.805,
+   "REPORT-like": 0.0,
+   "INCONCLUSIVE": 0.195,
+   "INVALID": 0.0
+  },
+  "AWARE_delta-0.2|tau0.6": {
+   "AWARE-like": 0.605,
+   "REPORT-like": 0.0,
+   "INCONCLUSIVE": 0.395,
+   "INVALID": 0.0
+  },
+  "AWARE_delta+0.2|tau0.6": {
+   "AWARE-like": 0.085,
+   "REPORT-like": 0.005,
+   "INCONCLUSIVE": 0.91,
+   "INVALID": 0.0
+  },
+  "AWARE_delta+0.4|tau0.6": {
+   "AWARE-like": 0.03,
+   "REPORT-like": 0.02,
+   "INCONCLUSIVE": 0.95,
+   "INVALID": 0.0
+  }
+ },
+ "power_aware_report": {
+  "0.3": [
+   0.305,
+   0.275
+  ],
+  "0.6": [
+   0.235,
+   0.285
+  ]
+ },
+ "low_power": true
+}

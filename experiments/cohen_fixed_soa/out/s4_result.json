@@ -1,0 +1,31 @@
+{
+ "n_subjects": 38,
+ "gate_pass": true,
+ "ci_level": 95,
+ "align_pass": true,
+ "verdict": "INCONCLUSIVE",
+ "VAN": {
+  "dd_norm": 0.9180216109808292,
+  "ci": [
+   0.25611381825853685,
+   1.6319931078389225
+  ],
+  "denominator_lo95": 0.5678471202943148,
+  "mean_dd_uv": 0.7095831052381203,
+  "mean_pi_delta_uv": -0.7729481493142522
+ },
+ "P1_control": {
+  "dd_norm": -0.2796079291370458,
+  "ci95": [
+   -0.846007496463067,
+   0.31130517757886994
+  ],
+  "flag": false,
+  "note": "always 95%; a flag qualifies the verdict, it does not change it"
+ },
+ "descriptive": {
+  "nf_minus_nm_uv": -1.9815166969022973,
+  "rf_minus_rm_uv": -2.6910998021404176,
+  "block_offset_mask_uv": -0.574672079877678
+ }
+}

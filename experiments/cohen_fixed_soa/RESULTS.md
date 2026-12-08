@@ -180,3 +180,23 @@ Prereg: `docs/prereg/2026-11-24_cohen_van_identity_avgref.md`. Script: `van_iden
   - No NF or NM value has been looked at.
 - **2026-11-26T21:26:03Z: study 4 pipeline launched** (`sh run_study4.sh 99913`; fetch pid 99913 confirmed dead, fetch complete 40/40). One process at nice 20 (study4.py uses no worker pool). Log: `out/run_study4.log`. The Mind lock owner was updated to this job.
   - Completed 21:25:47Z, exit 0 (prep, align, gate, run all ran; no fallback needed). Run time 10 s: prep reads the epoch files already on disk, and the gate loop is small (200 runs). Under the Cohen hold the outcome is not published here before 2026-12-08; output files stay untracked until then.
+
+## Item 4 result: INCONCLUSIVE (published 2026-12-08, after the Cohen hold)
+
+**Verdict (sealed rule, 38 eligible of 40 subjects): INCONCLUSIVE.** The no-report data cannot tell whether the face VAN follows awareness or report.
+
+- **Measure.** DD_norm scales the no-report seen-vs-unseen VAN difference by the report-block difference. 0 means awareness-like (the VAN difference is the same without report) and 1 means report-like (it disappears without report).
+- **Estimate:** DD_norm 0.92, 95% CI [0.26, 1.63].
+  - The sealed call needs the whole interval on one side of 0.5. It spans 0.5, so no call is made.
+  - The denominator's lower 95% bound is 0.57 µV, above 0, so the estimate is valid.
+- **Power was low, as the prereg said it would be (F3: "INCONCLUSIVE is the likely outcome").**
+  - The planted-proportion gate passed: wrong calls ≤ 0.005, and the shuffled world gave 0.98 INVALID.
+  - But correct-call power was only 0.24–0.31.
+- **Checks:**
+  - Alignment check passed: onset 96 ms, P1 peak 138 ms.
+  - P1 control DD_norm −0.28 [−0.85, 0.31], no flag.
+- **Descriptive only:** NF − NM −1.98 µV, RF − RM −2.69 µV; mask-block offset −0.57 µV.
+- **How to read it:**
+  - The point estimate leans report-like, but the interval covers most of the range between the two hypotheses, so we claim nothing either way.
+  - This is not evidence against a no-report VAN.
+- **Outputs:** `out/s4_result.json`, `out/s4_gate.json`, `out/s4_align.json`, `out/s4_prep_summary.csv`, `out/run_study4.log`. They were kept untracked during the hold and are committed with this section.

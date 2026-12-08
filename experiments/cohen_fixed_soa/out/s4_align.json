@@ -1,0 +1,11 @@
+{
+ "n_subjects": 40,
+ "skipped_no_clean_nf": 0,
+ "PASS": true,
+ "occipital_onset_ms": 96.0,
+ "occipital_p1_peak_ms": 137.99999999999997,
+ "occipital_100_160_uv": 3.507943162661232,
+ "t": 10.97606124100323,
+ "p": 1.715799066519941e-13,
+ "criterion": "sealed fixed-SOA criterion, applied to no-report face SOA-50 trials, all subjects"
+}

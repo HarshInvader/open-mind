@@ -1,0 +1,52 @@
+start 2026-11-26T21:25:37Z
+40 subjects, eligible 38; median rejection RF 0.016 RM 0.017 NF 0.030 NM 0.017
+ALIGN PASS onset 96.0 ms, P1 peak 137.99999999999997 ms, p 1.7e-13, n 40
+AWARE 0.3 {'AWARE-like': 0.305, 'REPORT-like': 0.0, 'INCONCLUSIVE': 0.695, 'INVALID': 0.0}
+HALF 0.3 {'AWARE-like': 0.035, 'REPORT-like': 0.04, 'INCONCLUSIVE': 0.925, 'INVALID': 0.0}
+REPORT 0.3 {'AWARE-like': 0.0, 'REPORT-like': 0.275, 'INCONCLUSIVE': 0.725, 'INVALID': 0.0}
+SHUFFLED 0.3 {'AWARE-like': 0.0, 'REPORT-like': 0.0, 'INCONCLUSIVE': 0.02, 'INVALID': 0.98}
+AWARE_delta-0.4 0.3 {'AWARE-like': 0.86, 'REPORT-like': 0.0, 'INCONCLUSIVE': 0.14, 'INVALID': 0.0}
+AWARE_delta-0.2 0.3 {'AWARE-like': 0.57, 'REPORT-like': 0.0, 'INCONCLUSIVE': 0.43, 'INVALID': 0.0}
+AWARE_delta+0.2 0.3 {'AWARE-like': 0.13, 'REPORT-like': 0.0, 'INCONCLUSIVE': 0.87, 'INVALID': 0.0}
+AWARE_delta+0.4 0.3 {'AWARE-like': 0.01, 'REPORT-like': 0.03, 'INCONCLUSIVE': 0.96, 'INVALID': 0.0}
+AWARE 0.6 {'AWARE-like': 0.235, 'REPORT-like': 0.0, 'INCONCLUSIVE': 0.765, 'INVALID': 0.0}
+HALF 0.6 {'AWARE-like': 0.025, 'REPORT-like': 0.02, 'INCONCLUSIVE': 0.955, 'INVALID': 0.0}
+REPORT 0.6 {'AWARE-like': 0.0, 'REPORT-like': 0.285, 'INCONCLUSIVE': 0.715, 'INVALID': 0.0}
+SHUFFLED 0.6 {'AWARE-like': 0.005, 'REPORT-like': 0.0, 'INCONCLUSIVE': 0.025, 'INVALID': 0.97}
+AWARE_delta-0.4 0.6 {'AWARE-like': 0.805, 'REPORT-like': 0.0, 'INCONCLUSIVE': 0.195, 'INVALID': 0.0}
+AWARE_delta-0.2 0.6 {'AWARE-like': 0.605, 'REPORT-like': 0.0, 'INCONCLUSIVE': 0.395, 'INVALID': 0.0}
+AWARE_delta+0.2 0.6 {'AWARE-like': 0.085, 'REPORT-like': 0.005, 'INCONCLUSIVE': 0.91, 'INVALID': 0.0}
+AWARE_delta+0.4 0.6 {'AWARE-like': 0.03, 'REPORT-like': 0.02, 'INCONCLUSIVE': 0.95, 'INVALID': 0.0}
+GATE PASS low power
+{
+ "n_subjects": 38,
+ "gate_pass": true,
+ "ci_level": 95,
+ "align_pass": true,
+ "verdict": "INCONCLUSIVE",
+ "VAN": {
+  "dd_norm": 0.9180216109808292,
+  "ci": [
+   0.25611381825853685,
+   1.6319931078389225
+  ],
+  "denominator_lo95": 0.5678471202943148,
+  "mean_dd_uv": 0.7095831052381203,
+  "mean_pi_delta_uv": -0.7729481493142522
+ },
+ "P1_control": {
+  "dd_norm": -0.2796079291370458,
+  "ci95": [
+   -0.846007496463067,
+   0.31130517757886994
+  ],
+  "flag": false,
+  "note": "always 95%; a flag qualifies the verdict, it does not change it"
+ },
+ "descriptive": {
+  "nf_minus_nm_uv": -1.9815166969022973,
+  "rf_minus_rm_uv": -2.6910998021404176,
+  "block_offset_mask_uv": -0.574672079877678
+ }
+}
+end 2026-11-26T21:25:47Z
