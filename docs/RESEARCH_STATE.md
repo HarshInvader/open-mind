@@ -1181,3 +1181,6 @@ Full list: `experiments/rules/round24_draft.md`. All four studies use the Sergen
   - Round 24 #2 (session-drift audit) may now proceed.
 - **Round 24 #3 (after_loud): sealed (6b0dff6) and run once. Result: FLAT-WITHIN-25%, no tags.** D is +0.013 [−0.064, 0.090] (N 18).
 - Round 24 #2: the kill test passed (4/4) and a pre-seal review is running.
+- **Round 24 #2 (session_drift_audit): sealed (ff19811) and run once. Result: NO-CONTRAST, by rule.**
+  - The label is set because D_all is 0.87 [0.70, 1.04] and its lower bound did not clear 0.73.
+  - D_w is 0.869 and the gap is +0.002 [−0.028, 0.031]: the late difference is not made by session drift.
