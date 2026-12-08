@@ -1164,3 +1164,14 @@ Full list: `experiments/rules/round23_draft.md`. Gates are checked by arithmetic
   - At never-seen SOAs (17 and 33 ms), M is −0.90% [−1.55, −0.24] (N 39), measured from mask onset.
   - This fits the head-start rival. It gives no support for all-or-none, and the physical difference between displays is not excluded.
   - ds006171 and Sergent are descriptive only and point in opposite directions.
+
+### Fable round 24 (2026-12-08 ~00:20Z)
+Full list: `experiments/rules/round24_draft.md`. All four studies use the Sergent 2021 decoded outputs (CC BY 4.0, already on disk).
+1. **ORIGINAL, top pick:** among faint vowels rated "not heard" (< 3), is the late pattern higher when the vowel is named correctly? Calls: LINKED-BELOW-CUT / BELOW-FULL-SIZE. Power 0.92; score 2.4.
+2. **AUDIT:** at a fixed level, is the late heard-vs-unheard difference made by drift over the session, or does it hold inside 7-minute blocks? It must run after #1 is sealed. Power 0.97.
+3. **ORIGINAL, label-free:** is the late pattern to a threshold sound larger or smaller just after a loud trial? Power 0.7.
+4. **ORIGINAL, behaviour only:** is a sound that was not there reported more often just after a loud trial? Power 0.6.
+- **Governance (coordinator thread):** the planner flagged #3 and #4 as close to earlier work. Neither is a re-cut under the 2026-12-07 ruling's test (same data and same contrast after a look):
+  - #3 vs round 21 #2: different dataset, and a stimulus factor rather than the previous report;
+  - #4 vs round 19: that was a one-line rejection at planning, with no look.
+  - Both stay, ranked below #1 and #2.
