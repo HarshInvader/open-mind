@@ -24,7 +24,8 @@ R = lambda d: json.load(open(E / d / "out" / "result.json"))
 
 SEALED = ["xfer_cohen_ds006171", "late_location", "miss_slowing", "false_alarm_late", "slow_state_audit",
           "first_response", "below_cut_identity", "session_drift_audit", "after_loud", "after_loud_fa",
-          "false_report_drift", "aan4_state_audit"]
+          "false_report_drift", "aan4_state_audit",
+          "click_drift_localise", "false_report_drift_lrclick"]
 M = len(SEALED)
 A = 0.05 / M
 
@@ -88,6 +89,12 @@ def fw_calls():
     v = ("NO-CONTRAST" if not D["hi"] < -0.75 else "STATE-PART+BELOW-0.30" if Gs["lo"] > 0 and Gs["hi"] < 0.30
          else "STATE-PART" if Gs["lo"] > 0 else "NO-STATE-PART-ABOVE-0.30" if Gs["hi"] < 0.30 else "INCONCLUSIVE")
     out["aan4_state_audit"] = dict(sealed=r["verdict"], familywise=v, detail=f"G fw interval [{Gs['lo']:.3f}, {Gs['hi']:.3f}] uV; D_all fw upper {D['hi']:.2f}")
+    for d, key, B, up, lo_lab in (("click_drift_localise", "rho_plus", 0.0449, "ACCURACY-FOLLOWS", "BELOW-SENSITIVITY-SIZE"),
+                                  ("false_report_drift_lrclick", "C", 0.0132, "FALSE-REPORTS-FOLLOW", "BELOW-CRITERION-SIZE")):
+        r = R(d); c = dict(r[key], se=r[key]["sd"] / r[key]["n"] ** 0.5); st = widen_t(c, A / 2, c["n"] - 1)
+        a_, b_ = st["lo"] > 0, st["hi"] < B
+        v = f"{up}-{lo_lab}" if a_ and b_ else up if a_ else lo_lab if b_ else "INCONCLUSIVE"
+        out[d] = dict(sealed=r["verdict"], familywise=v, detail=f"{key} fw interval [{st['lo']:.4f}, {st['hi']:.4f}] vs bound {B}")
     r = R("first_response"); s1, s2 = (widen_t(r[k], A / 2, df(r[k])) for k in ("D1", "D2"))
     out["first_response"] = dict(sealed=r["verdict"], familywise=mod("first_response").call(s1, s2),
                                  detail=f"D1 fw interval [{s1['lo']:.3f}, {s1['hi']:.3f}]")
@@ -121,6 +128,8 @@ ROWS = [
     ("R25-2", "25 #2", "false_report_drift", "false reports on no-tone trials move with the block heard rate at a fixed tone (AAN4, behaviour)", "C +0.0032", "[-0.0027, 0.0092]", 52, "confirmatory"),
     ("R25-3", "25 #3", "aan4_state_audit", "part of the auditory awareness negativity (AAN4, 160-260 ms) sits between 1-minute strata (slow state)", "G +0.061 uV; D_all -1.55 uV", "G [-0.084, 0.205]", 52, "confirmatory"),
     ("R25-4", "25 #4", "lrclick_unheard_side", "an unheard click still carries its side in the EEG (LRclick)", "", "", "", "dropped_before_sealing"),
+    ("R26-1", "26 #1", "click_drift_localise", "when a fixed click/tone is heard more in a set of 20, later identification accuracy follows (LRclick + AAN3, behaviour)", "rho+ 0.032", "[0.023, 0.041]", 54, "confirmatory"),
+    ("R26-2", "26 #2", "false_report_drift_lrclick", "false reports on no-sound trials follow the set heard rate (test of round 25 #2 on LRclick + AAN3)", "C 0.0087", "[0.0048, 0.0127]", 54, "confirmatory"),
 ]
 HEAD = "id,claim,area,file,statistic,p_value,p_source,ci,n,distinct_subjects,split,mode,family,family_size,replicated_independently,readme_claim,ground_truth,q_global,q_area,q_hier,q_all,note".split(",")
 
