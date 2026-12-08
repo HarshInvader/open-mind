@@ -1,0 +1,296 @@
+{
+ "verdict": "BELOW-CRITERION-SIZE",
+ "call": "BELOW-CRITERION-SIZE",
+ "C": {
+  "mean": 0.0032371794871794866,
+  "sd": 0.02149973643639045,
+  "lo": -0.002748385359656733,
+  "hi": 0.009222744334015705,
+  "n": 52
+ },
+ "bound": 0.0106,
+ "n": 52,
+ "C_clean_blocks_secondary_interval_only": {
+  "mean": 0.0018874999999999975,
+  "sd": 0.017791317665330677,
+  "lo": -0.00316873653561261,
+  "hi": 0.006943736535612605,
+  "n": 50
+ },
+ "rival_d_tag": {
+  "mean_share_audible_not_heard": 0.024358974358974356,
+  "share_of_blocks_tagged": 0.17307692307692307
+ },
+ "heard_rate_drift": 0.040552884615384616,
+ "per_subject": {
+  "1": {
+   "C": -0.004583333333333346,
+   "C_clean": -0.007708333333333324,
+   "false_reports": 10
+  },
+  "2": {
+   "C": 0.0,
+   "C_clean": 0.0,
+   "false_reports": 0
+  },
+  "3": {
+   "C": 0.0,
+   "C_clean": 0.0,
+   "false_reports": 0
+  },
+  "4": {
+   "C": 0.006250000000000019,
+   "C_clean": -0.009999999999999995,
+   "false_reports": 7
+  },
+  "5": {
+   "C": -0.015000000000000008,
+   "C_clean": -0.015000000000000008,
+   "false_reports": 3
+  },
+  "6": {
+   "C": -1.1275702593849246e-17,
+   "C_clean": -1.0842021724855044e-17,
+   "false_reports": 3
+  },
+  "7": {
+   "C": 0.0008333333333333179,
+   "C_clean": null,
+   "false_reports": 7
+  },
+  "8": {
+   "C": -0.0125,
+   "C_clean": -0.0125,
+   "false_reports": 1
+  },
+  "9": {
+   "C": 0.0,
+   "C_clean": 0.0,
+   "false_reports": 0
+  },
+  "10": {
+   "C": 0.002083333333333337,
+   "C_clean": 0.002083333333333337,
+   "false_reports": 1
+  },
+  "11": {
+   "C": -0.007499999999999988,
+   "C_clean": -0.0012500000000000098,
+   "false_reports": 13
+  },
+  "12": {
+   "C": -0.008749999999999997,
+   "C_clean": -0.0072916666666666685,
+   "false_reports": 4
+  },
+  "13": {
+   "C": -0.013749999999999997,
+   "C_clean": -0.004166666666666674,
+   "false_reports": 3
+  },
+  "14": {
+   "C": 0.0,
+   "C_clean": 0.0,
+   "false_reports": 0
+  },
+  "15": {
+   "C": -0.005833333333333352,
+   "C_clean": -0.005833333333333352,
+   "false_reports": 3
+  },
+  "16": {
+   "C": 0.009166666666666667,
+   "C_clean": -0.005833333333333335,
+   "false_reports": 2
+  },
+  "17": {
+   "C": -0.015833333333333345,
+   "C_clean": -0.015833333333333345,
+   "false_reports": 5
+  },
+  "18": {
+   "C": 0.02458333333333333,
+   "C_clean": 0.01937499999999998,
+   "false_reports": 7
+  },
+  "19": {
+   "C": -0.009583333333333364,
+   "C_clean": -0.009583333333333364,
+   "false_reports": 8
+  },
+  "20": {
+   "C": 0.009583333333333329,
+   "C_clean": 0.009583333333333329,
+   "false_reports": 3
+  },
+  "21": {
+   "C": -0.015833333333333345,
+   "C_clean": -0.015833333333333345,
+   "false_reports": 3
+  },
+  "22": {
+   "C": -0.011666666666666685,
+   "C_clean": 0.01083333333333332,
+   "false_reports": 9
+  },
+  "23": {
+   "C": 0.006250000000000004,
+   "C_clean": 0.0,
+   "false_reports": 2
+  },
+  "24": {
+   "C": 0.10625,
+   "C_clean": 0.09937499999999998,
+   "false_reports": 10
+  },
+  "25": {
+   "C": 0.002083333333333333,
+   "C_clean": null,
+   "false_reports": 2
+  },
+  "26": {
+   "C": 1.1058862159352145e-17,
+   "C_clean": -0.0012499999999999957,
+   "false_reports": 2
+  },
+  "27": {
+   "C": 0.010833333333333334,
+   "C_clean": 0.010833333333333334,
+   "false_reports": 5
+  },
+  "28": {
+   "C": 0.0,
+   "C_clean": 0.0,
+   "false_reports": 0
+  },
+  "29": {
+   "C": -0.022500000000000003,
+   "C_clean": -0.0024999999999999996,
+   "false_reports": 2
+  },
+  "30": {
+   "C": 0.013333333333333308,
+   "C_clean": 0.009166666666666667,
+   "false_reports": 9
+  },
+  "31": {
+   "C": -0.014583333333333347,
+   "C_clean": -0.01458333333333335,
+   "false_reports": 7
+  },
+  "32": {
+   "C": -0.0012500000000000067,
+   "C_clean": -0.0012500000000000067,
+   "false_reports": 1
+  },
+  "33": {
+   "C": 0.02291666666666664,
+   "C_clean": 0.02291666666666664,
+   "false_reports": 7
+  },
+  "34": {
+   "C": 0.01583333333333332,
+   "C_clean": 0.01583333333333332,
+   "false_reports": 2
+  },
+  "35": {
+   "C": 0.07208333333333333,
+   "C_clean": 0.008333333333333347,
+   "false_reports": 15
+  },
+  "36": {
+   "C": -0.010416666666666664,
+   "C_clean": -0.0012499999999999985,
+   "false_reports": 3
+  },
+  "37": {
+   "C": -0.002499999999999912,
+   "C_clean": -0.0056250000000000015,
+   "false_reports": 12
+  },
+  "38": {
+   "C": 0.03125,
+   "C_clean": 0.03125,
+   "false_reports": 3
+  },
+  "39": {
+   "C": -0.019999999999999997,
+   "C_clean": -0.016041666666666666,
+   "false_reports": 3
+  },
+  "40": {
+   "C": 0.019583333333333362,
+   "C_clean": -0.002083333333333337,
+   "false_reports": 6
+  },
+  "41": {
+   "C": 0.020000000000000007,
+   "C_clean": 0.02000000000000001,
+   "false_reports": 6
+  },
+  "42": {
+   "C": -0.0029166666666666976,
+   "C_clean": -0.006041666666666691,
+   "false_reports": 8
+  },
+  "43": {
+   "C": -0.01333333333333333,
+   "C_clean": -0.00625,
+   "false_reports": 1
+  },
+  "44": {
+   "C": 0.01791666666666667,
+   "C_clean": 0.01791666666666667,
+   "false_reports": 4
+  },
+  "45": {
+   "C": 0.0075000000000000275,
+   "C_clean": -0.0012499999999999838,
+   "false_reports": 10
+  },
+  "46": {
+   "C": 0.009166666666666712,
+   "C_clean": 0.009166666666666712,
+   "false_reports": 7
+  },
+  "47": {
+   "C": -0.02291666666666662,
+   "C_clean": -0.02291666666666662,
+   "false_reports": 8
+  },
+  "48": {
+   "C": 0.0,
+   "C_clean": 0.0,
+   "false_reports": 0
+  },
+  "49": {
+   "C": -0.00375000000000002,
+   "C_clean": -0.001249999999999996,
+   "false_reports": 7
+  },
+  "51": {
+   "C": -0.005000000000000006,
+   "C_clean": 0.0,
+   "false_reports": 5
+  },
+  "52": {
+   "C": 0.0008333333333333305,
+   "C_clean": 0.0008333333333333305,
+   "false_reports": 1
+  },
+  "53": {
+   "C": 0.0,
+   "C_clean": 0.0,
+   "false_reports": 0
+  }
+ },
+ "sha": {
+  "experiments/false_report_drift/DESIGN.md": "0e9da734e1899c7ee3f6a19089b3a2ad202a0a8a53dab7e388f98d47f1225880",
+  "experiments/false_report_drift/run.py": "7c3205458fbf8f79b2d4a8d0c6f11e663725679b740b9a8b99c3f1c876118d17",
+  "experiments/false_report_drift/killtest.py": "35e0129cf3798debd00d858f00f6b2e49d450169407782c35f3e4a3f936140d8",
+  "experiments/aan4_miss_rt/DATA.md": "626fa5c725aef14bb03c76cb811946b4929c391b29dde276b14d219f6c5d89d3",
+  "experiments/false_report_drift/out/killtest.json": "c9f5a5d500012b9149519a68515e774c19cfe12ab0551e223ebd7d65fb64a938",
+  "experiments/false_report_drift/inputs_manifest.txt": "cdc89e4ac64db8f7111fbdcb6114f30057b373371cbd97c2055039f10d1a1656"
+ },
+ "reading": "C = sum over blocks of (false-report rate) x (heard rate on threshold tones, centred within instruction). FALSE-REPORTS-FOLLOW: the 95% interval is above 0, nothing more. BELOW-CRITERION-SIZE: the interval is below 0.0106, the spec's size for pure criterion drift; it does not say the co-movement is zero. The clean-block C is an interval, never a call."
+}

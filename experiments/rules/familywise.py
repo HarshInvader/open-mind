@@ -23,7 +23,8 @@ E = ROOT / "experiments"
 R = lambda d: json.load(open(E / d / "out" / "result.json"))
 
 SEALED = ["xfer_cohen_ds006171", "late_location", "miss_slowing", "false_alarm_late", "slow_state_audit",
-          "first_response", "below_cut_identity", "session_drift_audit", "after_loud", "after_loud_fa"]
+          "first_response", "below_cut_identity", "session_drift_audit", "after_loud", "after_loud_fa",
+          "false_report_drift"]
 M = len(SEALED)
 A = 0.05 / M
 
@@ -78,6 +79,11 @@ def fw_calls():
                    ("after_loud", "D_late"), ("after_loud_fa", "D")):
         r = R(d); st = widen_t(r[key], A / 2, df(r[key]))
         out[d] = dict(sealed=r["verdict"], familywise=mod(d).call(st), detail=f"{key} fw interval [{st['lo']:.3f}, {st['hi']:.3f}]")
+    r = R("false_report_drift"); c = dict(r["C"], se=r["C"]["sd"] / r["C"]["n"] ** 0.5)
+    st = widen_t(c, A / 2, c["n"] - 1)
+    out["false_report_drift"] = dict(sealed=r["verdict"], familywise=(  # the sealed decide() rule, on the widened interval
+                                     "INCONCLUSIVE" if (st["lo"] > 0) == (st["hi"] < 0.0106) else "FALSE-REPORTS-FOLLOW" if st["lo"] > 0 else "BELOW-CRITERION-SIZE"),
+                                     detail=f"C fw interval [{st['lo']:.4f}, {st['hi']:.4f}] vs bound 0.0106")
     r = R("first_response"); s1, s2 = (widen_t(r[k], A / 2, df(r[k])) for k in ("D1", "D2"))
     out["first_response"] = dict(sealed=r["verdict"], familywise=mod("first_response").call(s1, s2),
                                  detail=f"D1 fw interval [{s1['lo']:.3f}, {s1['hi']:.3f}]")
@@ -108,6 +114,7 @@ ROWS = [
     ("R24-3", "24 #3", "after_loud", "late response after a loud vs quiet preceding sound", "D_late +0.013", "[-0.064, 0.090]", 18, "confirmatory"),
     ("R24-4", "24 #4", "after_loud_fa", "false-alarm rate after a loud preceding sound", "D +0.022", "[-0.013, 0.056]", 18, "confirmatory"),
     ("R25-1", "25 #1", "aan4_miss_rt", "a missed tone changes the 'not heard' press time vs no-tone trials (AAN4, behaviour)", "", "", "", "dropped_before_sealing"),
+    ("R25-2", "25 #2", "false_report_drift", "false reports on no-tone trials move with the block heard rate at a fixed tone (AAN4, behaviour)", "C +0.0032", "[-0.0027, 0.0092]", 52, "confirmatory"),
 ]
 HEAD = "id,claim,area,file,statistic,p_value,p_source,ci,n,distinct_subjects,split,mode,family,family_size,replicated_independently,readme_claim,ground_truth,q_global,q_area,q_hier,q_all,note".split(",")
 

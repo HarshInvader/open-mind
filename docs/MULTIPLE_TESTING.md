@@ -7,7 +7,7 @@ Every sealed test, every dropped item and every description has a row in `docs/t
 - **Family-wise check:** Bonferroni across the family. Each sealed call rule is re-applied unchanged, with p thresholds divided by m and intervals widened to match. Bootstrap studies use a normal approximation for the widening.
 - **How results are reported:** the sealed verdict comes first, exactly as sealed. The family-wise call is shown next to it. A sealed call that does not survive is called tentative on the site and in RESULTS.md.
 
-## Status after round 24 (m = 10, alpha 0.005 per study)
+## Status after round 25 #2 (m = 11, alpha 0.0045 per study)
 
 | study | sealed | family-wise |
 |---|---|---|
@@ -21,5 +21,8 @@ Every sealed test, every dropped item and every description has a row in `docs/t
 | R24 #2 session_drift_audit | NO-CONTRAST | NO-CONTRAST |
 | R24 #3 after_loud | FLAT-WITHIN-25% | FLAT-WITHIN-25% |
 | R24 #4 after_loud_fa | FLAT-WITHIN-8 | FLAT-WITHIN-8 |
+| R25 #2 false_report_drift | BELOW-CRITERION-SIZE | INCONCLUSIVE (upper bound 0.0121 vs 0.0106) |
 
-Bonferroni is conservative. It is used here because these tests share datasets (ds006171 for six of them) and are not independent.
+Bonferroni is conservative. It is used here because these tests share datasets (ds006171 for six of them, AAN4 for two) and are not independent.
+
+The family-wise sections in older RESULTS.md files were written at m = 10. At m = 11 every call is the same (`experiments/rules/out/familywise.json`).
