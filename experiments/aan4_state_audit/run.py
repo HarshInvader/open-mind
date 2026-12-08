@@ -233,9 +233,9 @@ def check():
     for nm, v in (("white noise inside strata", vG_white), ("with the measured spread of stratum means", vG_full)):
         se = float(np.sqrt(np.sum(v)) / S); hw = tq * se; z = (G_BOUND - hw) / se
         print(f"   SE(G), {nm}: {se:.4f} uV; half-width {hw:.4f} (spec: 0.062, 0.125)")
-        print(f"      G1 NO-STATE-PART at G = 0 needs G^ < {G_BOUND - hw:.3f}: z {z:.2f}, P {stats.norm.cdf(z) - 0.025:.3f} (0.025 of studies are called STATE-PART first)")
-        print(f"      G2 STATE-PART at G = 0.30 needs G^ > {hw:.3f}: z {z:.2f}, P {stats.norm.cdf(z):.3f}")
-    print("      G3 STATE-PART at G = 0 and G4 NO-STATE-PART at G = 0.30: truth on the bound, 0.025 each")
+        print(f"      G1 NO-STATE-PART at G = 0 needs G^ < {G_BOUND - hw:.3f}: z {z:.2f}, P {stats.norm.cdf(z) - 0.025:.3f} (0.025 of studies get the joint label)")
+        print(f"      G2 STATE-PART at G = 0.30 needs G^ > {hw:.3f}: z {z:.2f}, P {stats.norm.cdf(z) - 0.025:.3f} (0.025 get the joint label)")
+    print("      G3 STATE-PART or joint at G = 0 and G4 NO-STATE-PART or joint at G = 0.30: truth on the bound, 0.025 each")
     seD = float(np.sqrt(np.sum(vD)) / S); hwD = tq * seD; zD = (abs(ANCHOR) - PRECOND - hwD) / seD
     print(f"   SE(D_all) {seD:.4f} uV (paper, real between-subject spread: 0.173); G5 precondition needs D^_all < {-(PRECOND + hwD):.3f}: z {zD:.2f}, P {stats.norm.cdf(zD):.4f}")
     print(f"   at the paper's SE 0.173: needs D^_all < {-(PRECOND + tq * 0.173):.3f}: z {(abs(ANCHOR) - PRECOND - tq * 0.173) / 0.173:.2f}, P {stats.norm.cdf((abs(ANCHOR) - PRECOND - tq * 0.173) / 0.173):.3f}")
@@ -277,6 +277,9 @@ def run():
             excl[s] = f"fewer than {MIN_CELL} kept heard or unheard threshold trials in an instruction"
             continue
         res[s] = m
+    for r_ in rates:                                                   # per-subject polarity (pre-seal review)
+        if not (r_[0] < r_[1] < r_[2]):
+            raise RuntimeError(f"a subject's 'heard' rates are not ordered no tone < threshold < audible: {r_}")
     fa, hit, ctl = np.mean(rates, 0)                                   # answer polarity: no tone < threshold < audible
     if not (fa < 0.25 and hit > fa + 0.1 and ctl > 0.85 and ctl > hit + 0.1):
         raise RuntimeError(f"'heard' rates do not have the expected polarity: no tone {fa:.3f}, threshold {hit:.3f}, audible {ctl:.3f}")
@@ -290,7 +293,8 @@ def run():
                per_subject={int(s): res[s] for s in S}, sha={f: sha(ROOT / f) for f in FILES_SEALED},
                reading=("D_all = heard - unheard 160-260 ms amplitude with instruction terms; D_w = the same inside 1-minute strata; "
                         "G = D_w - D_all (positive: part of the negativity sits between strata). NO-CONTRAST: the interval of D_all does "
-                        "not lie beyond -0.75 uV; no call. STATE-PART: the interval of G is above 0, nothing more. "
+                        "not lie beyond -0.75 uV; no call. STATE-PART: the interval of G is above 0, nothing more. STATE-PART+BELOW-0.30: the interval of G "
+                        "lies inside (0, 0.30) uV, so both hold. "
                         "NO-STATE-PART-ABOVE-0.30: the interval of G is below 0.30 uV; it does not say the state part is zero, and "
                         "state that changes faster than a minute is not excluded. Secondaries are intervals, never calls."))
     OUT.mkdir(exist_ok=True)

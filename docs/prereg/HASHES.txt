@@ -292,3 +292,12 @@ bc1ba8ba3bd91c22a992d9265d0ac2e3c91dd9311752312b1b517324f235e9d4  experiments/se
 626fa5c725aef14bb03c76cb811946b4929c391b29dde276b14d219f6c5d89d3  experiments/aan4_miss_rt/DATA.md  2026-12-08T01:12:43Z
 c9f5a5d500012b9149519a68515e774c19cfe12ab0551e223ebd7d65fb64a938  experiments/false_report_drift/out/killtest.json  2026-12-08T01:12:43Z
 cdc89e4ac64db8f7111fbdcb6114f30057b373371cbd97c2055039f10d1a1656  experiments/false_report_drift/inputs_manifest.txt  2026-12-08T01:12:43Z
+c74d3b1ac3ba6dfd436ad8861f17b7e8943b5ad75d5f7bfd74327fa30e533415  experiments/aan4_state_audit/DESIGN.md  2026-12-08T01:48:32Z
+166fbee9f01d6e286940e2983527b42270e292d8ac98723dd9a9d244bc624a73  experiments/aan4_state_audit/DATA.md  2026-12-08T01:48:32Z
+c5de1b7ff7c405e74f26af9616bf32c61511b941129557c0743b06c58f732302  experiments/aan4_state_audit/run.py  2026-12-08T01:48:32Z
+cefd13dfb7c827a6d331f64cf24c9c6ec17c6ab8882feb2c27354e4d171fb88e  experiments/aan4_state_audit/prep.py  2026-12-08T01:48:32Z
+1ba7272ab7f11b7a01b6531d91420e0e64ffbfe5888072caf7d12600e37f0ac9  experiments/aan4_state_audit/killtest.py  2026-12-08T01:48:32Z
+d50a80f96706e40c29c21dab4a203804bb131fb237e92b1cb5e1000c3fbcb584  experiments/aan4_state_audit/fetch.py  2026-12-08T01:48:32Z
+52c88a54e318ffeb952a006ff1a17b88a97eb90939a0d435d80f3c94a0f21e57  experiments/aan4_state_audit/out/killtest.json  2026-12-08T01:48:32Z
+3eb53eb23d6306f0c3982c16a4509cce5df8e7c6a082ead7837e7d715a8b61ca  experiments/aan4_state_audit/inputs_manifest.txt  2026-12-08T01:48:32Z
+7c3205458fbf8f79b2d4a8d0c6f11e663725679b740b9a8b99c3f1c876118d17  experiments/false_report_drift/run.py  2026-12-08T01:48:32Z

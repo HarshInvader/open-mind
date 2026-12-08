@@ -1,0 +1,24 @@
+52 subjects; kept trials median 578 (min 498); rejected in all 1348 = 4.32% (paper: M 25.92 per subject, 4.32%)
+   160-260 ms amplitude, threshold tone        : -1.05 uV [-1.41, -0.70]
+   160-260 ms amplitude, clearly audible tone  : -4.35 uV [-5.13, -3.57]
+   160-260 ms amplitude, no tone               : -0.03 uV [-0.49, +0.44]
+   160-260 ms amplitude, audible - no tone     : -4.32 uV [-5.23, -3.41]
+   160-260 ms amplitude, threshold - no tone   : -1.03 uV [-1.43, -0.62]
+   kill-test plant: -1.53 uV = 0.354 x the group clearly-audible-minus-no-tone wave
+single-trial SD inside strata: median 9.07 uV (min 6.61, max 12.47); spec inferred 11.7
+SD of 16-tone stratum means inside instruction: median 2.48 uV (white noise alone would give 2.30)
+heard rate on threshold tones (answers alone): median 0.44 (0.12-0.87)
+information kept by 16-tone strata (real answers, kept trials): median 0.888 (0.61-0.94); spec 0.886
+NULL-WORLD ARITHMETIC (stated before any simulation; answers and EEG enter only as separate per-subject summaries):
+   SE(G), white noise inside strata: 0.0481 uV; half-width 0.0965 (spec: 0.062, 0.125)
+      G1 NO-STATE-PART at G = 0 needs G^ < 0.203: z 4.23, P 0.975 (0.025 of studies get the joint label)
+      G2 STATE-PART at G = 0.30 needs G^ > 0.097: z 4.23, P 0.975 (0.025 get the joint label)
+   SE(G), with the measured spread of stratum means: 0.0507 uV; half-width 0.1019 (spec: 0.062, 0.125)
+      G1 NO-STATE-PART at G = 0 needs G^ < 0.198: z 3.91, P 0.975 (0.025 of studies get the joint label)
+      G2 STATE-PART at G = 0.30 needs G^ > 0.102: z 3.91, P 0.975 (0.025 get the joint label)
+      G3 STATE-PART or joint at G = 0 and G4 NO-STATE-PART or joint at G = 0.30: truth on the bound, 0.025 each
+   SE(D_all) 0.1296 uV (paper, real between-subject spread: 0.173); G5 precondition needs D^_all < -1.010: z 4.01, P 1.0000
+   at the paper's SE 0.173: needs D^_all < -1.097: z 2.50, P 0.994
+   ONE SHIFTED PASS, NOTHING PLANTED (pipeline check only, no meaning): NO-CONTRAST; n 52; D_all +0.015 (SE 0.125); G -0.042 (SE 0.058) [-0.158, +0.073]
+inputs manifest: matches
+check OK: no unshifted answer was paired with an EEG trial
