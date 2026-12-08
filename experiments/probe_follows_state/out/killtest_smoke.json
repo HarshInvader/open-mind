@@ -1,0 +1,537 @@
+{
+ "PASS": true,
+ "n_studies": 300,
+ "seed": 20270104,
+ "gates": {
+  "N1 PROBE-FOLLOWS <= 0.07": {
+   "value": 0.023333333333333334,
+   "arithmetic": 0.025,
+   "ok": true
+  },
+  "N1 PROBE-OPPOSES <= 0.07": {
+   "value": 0.016666666666666666,
+   "arithmetic": 0.025,
+   "ok": true
+  },
+  "N2 PROBE-FOLLOWS <= 0.07": {
+   "value": 0.013333333333333334,
+   "arithmetic": 0.025,
+   "ok": true
+  },
+  "N2 PROBE-OPPOSES <= 0.07": {
+   "value": 0.04,
+   "arithmetic": 0.025,
+   "ok": true
+  },
+  "N3 PROBE-FOLLOWS <= 0.07": {
+   "value": 0.006666666666666667,
+   "arithmetic": 0.025,
+   "ok": true
+  },
+  "N3 PROBE-OPPOSES <= 0.07": {
+   "value": 0.03,
+   "arithmetic": 0.025,
+   "ok": true
+  }
+ },
+ "worlds": {
+  "N1 permute inside blocks, plant 0": {
+   "mean_S": 0.021511735099877603,
+   "sd_S": 0.5380912457901074,
+   "mean_est_se": 0.541633839792112,
+   "follows": 0.023333333333333334,
+   "opposes": 0.016666666666666666,
+   "inconclusive": 0.96,
+   "n_min": 70,
+   "mean_aan4": 0.032957105580113444,
+   "mean_sergent": -0.011552668509692613
+  },
+  "N2 AAN4 sets permuted over the session, plant 0": {
+   "mean_S": -0.029931626913209993,
+   "sd_S": 0.4018725442863107,
+   "mean_est_se": 0.41504634132841917,
+   "follows": 0.013333333333333334,
+   "opposes": 0.04,
+   "inconclusive": 0.9466666666666667,
+   "n_min": 70,
+   "mean_aan4": -0.049885805008403984,
+   "mean_sergent": 0.027713776472905995
+  },
+  "N3 N1 + between-subject SD 5.65, mean 0": {
+   "mean_S": 0.011419235076646087,
+   "sd_S": 0.8216135986724006,
+   "mean_est_se": 0.868045758005415,
+   "follows": 0.006666666666666667,
+   "opposes": 0.03,
+   "inconclusive": 0.9633333333333333,
+   "n_min": 70,
+   "mean_aan4": 0.00012653659391129206,
+   "mean_sergent": 0.04404258624899102
+  },
+  "P1 plant 1": {
+   "mean_S": 0.9998194081269199,
+   "sd_S": 0.551340489046846,
+   "mean_est_se": 0.5381837865392243,
+   "follows": 0.47,
+   "opposes": 0.0,
+   "inconclusive": 0.53,
+   "n_min": 70,
+   "mean_aan4": 1.0160463978294023,
+   "mean_sergent": 0.9529414378753049
+  },
+  "P0.5 plant 0.5": {
+   "mean_S": 0.49981940812692,
+   "sd_S": 0.551340489046846,
+   "mean_est_se": 0.5381837865392243,
+   "follows": 0.14666666666666667,
+   "opposes": 0.0033333333333333335,
+   "inconclusive": 0.85,
+   "n_min": 70,
+   "mean_aan4": 0.5160463978294021,
+   "mean_sergent": 0.45294143787530494
+  },
+  "P1b13 plant 1, between-subject SD 3.76": {
+   "mean_S": 1.0185536255222585,
+   "sd_S": 0.6819591906149938,
+   "mean_est_se": 0.7006369598029875,
+   "follows": 0.27666666666666667,
+   "opposes": 0.0,
+   "inconclusive": 0.7233333333333334,
+   "n_min": 70,
+   "mean_aan4": 1.0245243952221532,
+   "mean_sergent": 1.0013047352781184
+  },
+  "P1b16 plant 1, between-subject SD 5.65": {
+   "mean_S": 0.9939776224072652,
+   "sd_S": 0.8858806009351649,
+   "mean_est_se": 0.8610585811512033,
+   "follows": 0.21,
+   "opposes": 0.0,
+   "inconclusive": 0.79,
+   "n_min": 70,
+   "mean_aan4": 0.9909766724208385,
+   "mean_sergent": 1.0026470334791642
+  },
+  "Y0 synthetic drift, probe flat": {
+   "mean_S": 0.030789762947096063,
+   "sd_S": 0.4905321976510039,
+   "mean_est_se": 0.5107497386109288,
+   "follows": 0.02666666666666667,
+   "opposes": 0.016666666666666666,
+   "inconclusive": 0.9566666666666667,
+   "n_min": 70,
+   "mean_aan4": 0.03173334321683591,
+   "mean_sergent": 0.02806386439006983
+  },
+  "Y0 synthetic drift, probe flat | detrended secondary": {
+   "mean_S": 0.048451220063286664,
+   "sd_S": 0.5061721836345203,
+   "mean_est_se": 0.5304618631501297,
+   "follows": 0.016666666666666666,
+   "opposes": 0.01,
+   "inconclusive": 0.9733333333333333,
+   "n_min": 70,
+   "mean_aan4": 0.05732926058393502,
+   "mean_sergent": 0.022803547448080243
+  },
+  "Y1 synthetic full gain world": {
+   "mean_S": 1.042263286750436,
+   "sd_S": 0.48942733763738666,
+   "mean_est_se": 0.5093941107055501,
+   "follows": 0.5033333333333333,
+   "opposes": 0.0,
+   "inconclusive": 0.4966666666666667,
+   "n_min": 70,
+   "mean_aan4": 0.987187590106809,
+   "mean_sergent": 1.201370854832025
+  },
+  "Y1 synthetic full gain world | detrended secondary": {
+   "mean_S": 1.0295218641654924,
+   "sd_S": 0.5068647625348792,
+   "mean_est_se": 0.5257804620731612,
+   "follows": 0.47333333333333333,
+   "opposes": 0.0,
+   "inconclusive": 0.5266666666666666,
+   "n_min": 70,
+   "mean_aan4": 0.9723274276038968,
+   "mean_sergent": 1.1947502364545464
+  },
+  "T1 time-on-task rival, measured trends": {
+   "mean_S": 0.05912261361355536,
+   "sd_S": 0.507574109639027,
+   "mean_est_se": 0.5137791900986499,
+   "follows": 0.03,
+   "opposes": 0.01,
+   "inconclusive": 0.96,
+   "n_min": 70,
+   "mean_aan4": -0.035179158808177555,
+   "mean_sergent": 0.3315499561652282
+  },
+  "T1 time-on-task rival, measured trends | detrended secondary": {
+   "mean_S": -0.025148499424061825,
+   "sd_S": 0.5270246758408985,
+   "mean_est_se": 0.5342682556488576,
+   "follows": 0.02,
+   "opposes": 0.023333333333333334,
+   "inconclusive": 0.9566666666666667,
+   "n_min": 70,
+   "mean_aan4": -0.04224304347291829,
+   "mean_sergent": 0.02423573893930129
+  },
+  "T2 time-on-task rival, trends + 2 SE": {
+   "mean_S": 0.5161805186150239,
+   "sd_S": 0.4791481294123803,
+   "mean_est_se": 0.5071209248484907,
+   "follows": 0.14333333333333334,
+   "opposes": 0.0033333333333333335,
+   "inconclusive": 0.8533333333333334,
+   "n_min": 70,
+   "mean_aan4": 0.30208291831990747,
+   "mean_sergent": 1.1346846972453601
+  },
+  "T2 time-on-task rival, trends + 2 SE | detrended secondary": {
+   "mean_S": 0.010920073113177699,
+   "sd_S": 0.5153293482320556,
+   "mean_est_se": 0.5309835023422176,
+   "follows": 0.023333333333333334,
+   "opposes": 0.01,
+   "inconclusive": 0.9666666666666667,
+   "n_min": 70,
+   "mean_aan4": 0.013122232816138975,
+   "mean_sergent": 0.004558278415733991
+  }
+ },
+ "arithmetic": {
+  "se_N1": 0.541,
+  "se_N2": 0.42,
+  "se_N3": 0.87,
+  "false_call_each_direction": 0.025,
+  "P1": 0.44,
+  "P1b13": 0.28,
+  "P1b16": 0.2,
+  "P05": 0.14,
+  "Y1_mean": 0.97,
+  "Y1_follows": 0.42,
+  "T1_shift": 0.1,
+  "T1_follows": 0.035,
+  "T2_shift": 0.52,
+  "T2_follows": 0.15
+ },
+ "calibration": {
+  "rho": 0.35000000000000003,
+  "sd_within": 0.12193423105054227,
+  "sd_block": 0.09955382359340754,
+  "sd_sergent": 0.06933992789719849,
+  "target_ratio": 0.4293163990421565
+ },
+ "realised": {
+  "aan4_rate_var_inside_blocks_on_probes": 0.011556546033583467,
+  "sergent_state_var_on_probes": 0.008957771615693451
+ },
+ "trend_worlds": {
+  "T1": {
+   "a_dy": 0.16,
+   "a_dx": -0.052,
+   "s_dy": -0.288,
+   "s_dx": -0.065
+  },
+  "T2": {
+   "a_dy": 1.38,
+   "a_dx": -0.084,
+   "s_dy": -0.492,
+   "s_dx": -0.144
+  }
+ },
+ "n_subjects": 70,
+ "no_detection_gate": "rule 3 and coordinator ruling 5: arithmetic detection is under 0.90",
+ "behaviour_counts": {
+  "A01": [
+   193,
+   480
+  ],
+  "A02": [
+   239,
+   480
+  ],
+  "A03": [
+   247,
+   480
+  ],
+  "A04": [
+   189,
+   480
+  ],
+  "A05": [
+   214,
+   480
+  ],
+  "A06": [
+   299,
+   480
+  ],
+  "A07": [
+   181,
+   480
+  ],
+  "A08": [
+   166,
+   480
+  ],
+  "A09": [
+   189,
+   480
+  ],
+  "A10": [
+   161,
+   480
+  ],
+  "A11": [
+   215,
+   480
+  ],
+  "A12": [
+   255,
+   480
+  ],
+  "A13": [
+   349,
+   480
+  ],
+  "A14": [
+   176,
+   480
+  ],
+  "A15": [
+   179,
+   480
+  ],
+  "A16": [
+   194,
+   480
+  ],
+  "A17": [
+   248,
+   480
+  ],
+  "A18": [
+   231,
+   480
+  ],
+  "A19": [
+   257,
+   480
+  ],
+  "A20": [
+   175,
+   480
+  ],
+  "A21": [
+   359,
+   480
+  ],
+  "A22": [
+   134,
+   480
+  ],
+  "A23": [
+   125,
+   480
+  ],
+  "A24": [
+   280,
+   480
+  ],
+  "A25": [
+   124,
+   480
+  ],
+  "A26": [
+   342,
+   480
+  ],
+  "A27": [
+   225,
+   480
+  ],
+  "A28": [
+   104,
+   480
+  ],
+  "A29": [
+   78,
+   480
+  ],
+  "A30": [
+   249,
+   480
+  ],
+  "A31": [
+   152,
+   480
+  ],
+  "A32": [
+   237,
+   480
+  ],
+  "A33": [
+   210,
+   480
+  ],
+  "A34": [
+   205,
+   480
+  ],
+  "A35": [
+   157,
+   480
+  ],
+  "A36": [
+   122,
+   480
+  ],
+  "A37": [
+   225,
+   480
+  ],
+  "A38": [
+   279,
+   480
+  ],
+  "A39": [
+   127,
+   480
+  ],
+  "A40": [
+   321,
+   480
+  ],
+  "A41": [
+   213,
+   480
+  ],
+  "A42": [
+   246,
+   480
+  ],
+  "A43": [
+   238,
+   480
+  ],
+  "A44": [
+   184,
+   480
+  ],
+  "A45": [
+   267,
+   480
+  ],
+  "A46": [
+   418,
+   480
+  ],
+  "A47": [
+   328,
+   480
+  ],
+  "A48": [
+   310,
+   480
+  ],
+  "A49": [
+   237,
+   480
+  ],
+  "A51": [
+   102,
+   480
+  ],
+  "A52": [
+   157,
+   480
+  ],
+  "A53": [
+   57,
+   480
+  ],
+  "S1": [
+   272,
+   565
+  ],
+  "S2": [
+   299,
+   578
+  ],
+  "S3": [
+   274,
+   608
+  ],
+  "S5": [
+   325,
+   579
+  ],
+  "S6": [
+   304,
+   602
+  ],
+  "S7": [
+   142,
+   591
+  ],
+  "S8": [
+   344,
+   584
+  ],
+  "S9": [
+   329,
+   623
+  ],
+  "S10": [
+   289,
+   626
+  ],
+  "S12": [
+   295,
+   617
+  ],
+  "S13": [
+   271,
+   607
+  ],
+  "S14": [
+   367,
+   623
+  ],
+  "S15": [
+   295,
+   628
+  ],
+  "S16": [
+   112,
+   633
+  ],
+  "S17": [
+   322,
+   624
+  ],
+  "S18": [
+   356,
+   636
+  ],
+  "S19": [
+   195,
+   610
+  ],
+  "S20": [
+   268,
+   625
+  ]
+ },
+ "code_sha": {
+  "experiments/probe_follows_state/run.py": "28dcf31e19247620a7ecc22fb8742086b97f3feefb7c02f38bbb102dfb8b8ee9",
+  "experiments/probe_follows_state/killtest.py": "df0db3775ddf2b67c9571bfa4a1750e01154ea058087f316797512df519127be",
+  "experiments/aan4_state_audit/prep.py": "cefd13dfb7c827a6d331f64cf24c9c6ec17c6ab8882feb2c27354e4d171fb88e",
+  "experiments/false_report_drift/run.py": "7c3205458fbf8f79b2d4a8d0c6f11e663725679b740b9a8b99c3f1c876118d17",
+  "experiments/false_alarm_late/run.py": "182a755f73a4e6f5099a75f1d28a6dc8e14d423c6ad58f5f9c3a78a4a74615cf"
+ },
+ "blind": "the real order of the local rates never entered: rates are sorted before any draw; synthetic worlds generate answers"
+}

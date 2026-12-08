@@ -1,0 +1,28 @@
+300 studies per world; 70 subjects; seed 20270104; 2 s
+synthetic state: AAN4 rho 0.35, SD inside blocks 0.122, SD between blocks 0.100; Sergent SD 0.069
+   realised in Y0: AAN4 rate variance inside blocks 0.0116 (real data 0.0123); Sergent state variance 0.0090 (0.0098)
+world                                                       mean S  SD(S) est SE  FOLLOWS  OPPOSES   AAN4   Serg
+N1 permute inside blocks, plant 0                           +0.022  0.538  0.542   0.0233   0.0167  +0.03  -0.01
+N2 AAN4 sets permuted over the session, plant 0             -0.030  0.402  0.415   0.0133   0.0400  -0.05  +0.03
+N3 N1 + between-subject SD 5.65, mean 0                     +0.011  0.822  0.868   0.0067   0.0300  +0.00  +0.04
+P1 plant 1                                                  +1.000  0.551  0.538   0.4700   0.0000  +1.02  +0.95
+P0.5 plant 0.5                                              +0.500  0.551  0.538   0.1467   0.0033  +0.52  +0.45
+P1b13 plant 1, between-subject SD 3.76                      +1.019  0.682  0.701   0.2767   0.0000  +1.02  +1.00
+P1b16 plant 1, between-subject SD 5.65                      +0.994  0.886  0.861   0.2100   0.0000  +0.99  +1.00
+Y0 synthetic drift, probe flat                              +0.031  0.491  0.511   0.0267   0.0167  +0.03  +0.03
+Y0 synthetic drift, probe flat | detrended secondary        +0.048  0.506  0.530   0.0167   0.0100  +0.06  +0.02
+Y1 synthetic full gain world                                +1.042  0.489  0.509   0.5033   0.0000  +0.99  +1.20
+Y1 synthetic full gain world | detrended secondary          +1.030  0.507  0.526   0.4733   0.0000  +0.97  +1.19
+T1 time-on-task rival, measured trends                      +0.059  0.508  0.514   0.0300   0.0100  -0.04  +0.33
+T1 time-on-task rival, measured trends | detrended seconda  -0.025  0.527  0.534   0.0200   0.0233  -0.04  +0.02
+T2 time-on-task rival, trends + 2 SE                        +0.516  0.479  0.507   0.1433   0.0033  +0.30  +1.13
+T2 time-on-task rival, trends + 2 SE | detrended secondary  +0.011  0.515  0.531   0.0233   0.0100  +0.01  +0.00
+arithmetic (DESIGN 7): {"se_N1": 0.541, "se_N2": 0.42, "se_N3": 0.87, "false_call_each_direction": 0.025, "P1": 0.44, "P1b13": 0.28, "P1b16": 0.2, "P05": 0.14, "Y1_mean": 0.97, "Y1_follows": 0.42, "T1_shift": 0.1, "T1_follows": 0.035, "T2_shift": 0.52, "T2_follows": 0.15}
+GATE N1 PROBE-FOLLOWS <= 0.07: 0.0233 (arithmetic 0.025) ok
+GATE N1 PROBE-OPPOSES <= 0.07: 0.0167 (arithmetic 0.025) ok
+GATE N2 PROBE-FOLLOWS <= 0.07: 0.0133 (arithmetic 0.025) ok
+GATE N2 PROBE-OPPOSES <= 0.07: 0.0400 (arithmetic 0.025) ok
+GATE N3 PROBE-FOLLOWS <= 0.07: 0.0067 (arithmetic 0.025) ok
+GATE N3 PROBE-OPPOSES <= 0.07: 0.0300 (arithmetic 0.025) ok
+no detection gate (rule 3; coordinator ruling 5)
+KILL TEST PASS

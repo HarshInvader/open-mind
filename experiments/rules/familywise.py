@@ -130,6 +130,8 @@ ROWS = [
     ("R25-4", "25 #4", "lrclick_unheard_side", "an unheard click still carries its side in the EEG (LRclick)", "", "", "", "dropped_before_sealing"),
     ("R26-1", "26 #1", "click_drift_localise", "when a fixed click/tone is heard more in a set of 20, later identification accuracy follows (LRclick + AAN3, behaviour)", "rho+ 0.032", "[0.023, 0.041]", 54, "confirmatory"),
     ("R26-2", "26 #2", "false_report_drift_lrclick", "false reports on no-sound trials follow the set heard rate (test of round 25 #2 on LRclick + AAN3)", "C 0.0087", "[0.0048, 0.0127]", 54, "confirmatory"),
+    ("R26-3", "26 #3", "probe_follows_state", "early probe response follows the local heard rate (AAN4 + Sergent EEG)", "", "", "", "dropped_before_sealing"),
+    ("R26-4", "26 #4", "(not built)", "a missed click differs from silence at 350-550 ms (LRclick)", "", "", "", "dropped_before_sealing"),
 ]
 HEAD = "id,claim,area,file,statistic,p_value,p_source,ci,n,distinct_subjects,split,mode,family,family_size,replicated_independently,readme_claim,ground_truth,q_global,q_area,q_hier,q_all,note".split(",")
 

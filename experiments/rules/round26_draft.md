@@ -210,3 +210,8 @@ Rules used for every study (rounds 23–25, unchanged):
 3. **#4 is allowed, last in order.** The "no re-cut" rulings (round 19 #3, round 21 #3) forbid the same contrast on the same data after a drop. #4 is a different dataset and window, with a sign prediction fixed in advance. Its predicted size comes from AAN4, which is no longer blind for that contrast; it must say so, and LRclick's click − no-click difference must stay uncomputed until it is sealed.
 4. **Model-based bounds** (#1: 0.021; #2: 0.0071) are re-derived by the builder and checked by the pre-seal review before sealing. If the re-derivation changes a bound, the new value and its arithmetic go in the DESIGN before any kill test runs.
 5. #3 has no detection gate, by the 0.90 rule. Its power is low (about 0.45, family-wise about 0.2), so it is built only if #1 and #2 are done or dropped.
+
+## Coordinator decision (2026-12-08): #3 and #4 shelved
+- **#3:** built, kill test passed. Label-free `check` puts power at about 0.25 (family-wise about 0.1), and a time-trend rival can mimic PROBE-FOLLOWS. Shelved before sealing; see `experiments/probe_follows_state/DESIGN.md`.
+- **#4:** not built. Power about 0.4, neither call survives family-wise on LRclick alone, and its size forecast comes from non-blind AAN4. Shelved. The 8.7 GB AAN3 EEG download is not made.
+- Round 26 is closed: #1 and #2 run (both red-teamed, SURVIVES WITH CAVEATS), #3 and #4 shelved.

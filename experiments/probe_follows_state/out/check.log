@@ -1,0 +1,41 @@
+52 AAN4 + 18 Sergent subjects = 70
+   kept probe trials: AAN4 median 58 (min 49, mean 57.1; planner 58); Sergent median 151 (min 144)
+ANCHORS BY STIMULUS CODE (no answer):
+   AAN4 audible - no tone, 80-260 ms: -4.43 uV [-5.10, -3.76] (planner -4.43)
+   AAN4 audible - no tone, 350-550 ms: +2.20 uV [+1.59, +2.80] (planner +2.20)
+   Sergent -5 dB - no sound, early 100-248 ms: +1.02 no-sound SD [+0.78, +1.26] (planner +1.10)
+   Sergent -5 dB - no sound, late 250-600 ms: +1.98 no-sound SD [+1.69, +2.28] (planner +2.12)
+BEHAVIOUR ALONE (no EEG):
+   AAN4 heard rate of threshold tones: mean 0.447 (planner 0.447)
+   AAN4 share of probes (audible tones) answered heard: mean 0.976, min 0.80, subjects under 0.90: 1
+   Sergent share rated >= 3 by level: 0.09 0.15 0.28 0.55 0.87 0.98 (planner 0.09 0.15 0.28 0.55 0.87 0.98)
+   AAN4 variance of the 3-set local rate: mean 0.0227; binomial part 0.0102; real 0.0125 (planner 0.0132), reliability 0.55 (planner 0.48)
+   Sergent variance of the block state: mean 0.0098 (planner real 0.0047, reliability 0.39)
+   AAN4 INSIDE blocks (block terms are removed by the measure): variance of the 3-set rate 0.0123, with the block's heard count dealt at random 0.0072: real 0.0052, reliability 0.42
+      one set: 0.0362, dealt 0.0242; between blocks: variance of the block rate 0.0126, binomial 0.0027
+      a full gain world (true slope -5.00 uV per unit of real rate) therefore gives an AAN4 slope of 0.87 gain-world units, not 1
+   Sergent block state: variance 0.0098, with each level's heard count dealt at random 0.0050: real 0.0048, reliability 0.49; a full gain world (true slope 1.205) gives 1.26 gain-world units
+      so a full gain world gives S = 0.97
+NULL-WORLD ARITHMETIC (stated before any simulation; EEG and answers enter only as separate per-subject summaries):
+   eligible subjects 70 (AAN4 52, Sergent 18)
+   per-subject slope SD, gain-world units: AAN4 median 4.39, Sergent median 1.92
+   SE of the dataset mean: AAN4 0.707 = 1.70 uV per unit (planner 1.20); Sergent 0.509 = 0.239 SD per unit (planner 0.25)
+   SE(S), unweighted mean over 70: 0.541 gain-world units (spec 0.34); half-width 1.079
+   each direction at truth 0: 0.025 (two-sided 95% t-interval; the permutation null is symmetric about 0)
+   plant of 1 gain-world unit at kill-test SE: z -0.15, P(PROBE-FOLLOWS) 0.442 (no gate: under 0.90, rule 3)
+   plant of 1 gain-world unit at 1.3 x: z -0.57, P(PROBE-FOLLOWS) 0.283 (no gate: under 0.90, rule 3)
+   plant of 1 gain-world unit at 1.6 x: z -0.84, P(PROBE-FOLLOWS) 0.201 (no gate: under 0.90, rule 3)
+   family-wise alpha 0.00385: t 2.99; plant of 1 detected in 0.126 at the kill-test SE, 0.058 at 1.3 x
+   family-wise alpha 0.00313: t 3.06; plant of 1 detected in 0.112 at the kill-test SE, 0.050 at 1.3 x
+TIME-ON-TASK RIVAL, EACH TREND ALONE (group mean, SE over subjects; EEG and answers are never paired per subject):
+   AAN4 probe response, uV per block length: +0.1606 (SE 0.6119; SD over subjects 4.4122)
+   AAN4 heard rate, per block length: -0.0520 (SE 0.0161; SD over subjects 0.1160)
+   Sergent probe output, SD units per session: -0.2876 (SE 0.1022; SD over subjects 0.4337)
+   Sergent block state, per session: -0.0651 (SE 0.0393; SD over subjects 0.1668)
+ONE PERMUTED PASS, NOTHING PLANTED (pipeline check only, no meaning): INCONCLUSIVE; n 70; S +0.367 (SE 0.622) [-0.874, +1.609]
+   secondary late: n 70, SE 0.880
+   secondary n1: n 52, SE 0.909
+   secondary before: n 70, SE 0.371
+   secondary detrended: n 70, SE 0.625
+inputs manifest: matches
+check OK: the real local rate was not paired with the real probe response
