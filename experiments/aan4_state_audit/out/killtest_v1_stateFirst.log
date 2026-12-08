@@ -1,0 +1,11 @@
+kill test run 2026-12-08T01:32:55Z
+wave: audible - no tone = -4.321 uV in the window; plant scale 0.354
+STATE world: -10.73 uV per unit of local heard rate (state SD 0.070 -> 1.51 uV across +-1 SD); trial part -1.225 uV; per unit state: G -0.0280, D_all +0.0285
+TRIAL  STATE-PART 0.011 NO-STATE-PART 0.989 INCONCL 0.000 NO-CONTRAST 0.000 | precond 1.000 | G mean -0.0158 sd 0.0469 half-width 0.0964 | D_all -1.510 sd 0.127 D_w -1.526 | min n 52
+STATE  STATE-PART 1.000 NO-STATE-PART 0.000 INCONCL 0.000 NO-CONTRAST 0.000 | precond 1.000 | G mean +0.2838 sd 0.0472 half-width 0.1163 | D_all -1.510 sd 0.127 D_w -1.226 | min n 52
+G1 TRIAL (G = 0) called NO-STATE-PART-ABOVE-0.30 >= 0.80: 0.989 PASS
+G2 STATE (G = 0.30) called STATE-PART >= 0.80: 1.000 PASS
+G3 TRIAL (G = 0) called STATE-PART <= 0.07: 0.011 PASS
+G4 STATE (G = 0.30) called NO-STATE-PART-ABOVE-0.30 <= 0.07: 0.000 PASS
+G5 precondition met >= 0.80 in both: 1.000 PASS
+KILL TEST: PASS  8.8 s
