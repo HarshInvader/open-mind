@@ -39,3 +39,8 @@ Sealed 2026-12-08T00:15:07Z (commit dc2de5d; hashes in `docs/prereg/HASHES.txt`)
 - Re-applying the sealed rule unchanged at a Bonferroni level across that family (alpha 0.0050 per study; intervals widened to match) gives **INCONCLUSIVE**, not BELOW-FULL-SIZE.
 - Detail: D_late fw interval [-0.083, 0.171].
 - The sealed verdict stands as sealed. Read it as tentative: it does not survive correction for the number of tests run in these rounds.
+
+## Prior-art check (2026-12-08, search summaries only; papers not opened)
+- **Eklund, Gerdfeldter & Wiens 2020** (Conscious Cogn 83:102954), "Is auditory awareness negativity confounded by performance?" is an ERP study of tones at threshold, testing whether the AAN reflects performance rather than awareness. It overlaps in question (is the heard/unheard difference tied to what is reported?). From the summary it does not use decoding or this below-cut identity contrast.
+- **Eklund et al. 2024** (iScience) reports neural response strength rising gradually with a six-point rating, which is relevant to graded vs cut-off readings.
+- Both should be cited and read before any write-up beyond RESULTS.md. Novelty is not claimed.
