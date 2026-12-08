@@ -1,0 +1,224 @@
+{
+ "verdict": "FLAT-WITHIN-25%",
+ "tags": [],
+ "D_late": {
+  "mean": 0.013225062874772318,
+  "se": 0.036606835411991445,
+  "lo": -0.0640459833934368,
+  "hi": 0.09049610914298144,
+  "n": 18,
+  "n_eff": 17.892735807258592
+ },
+ "bound": 0.19,
+ "window_ms": [
+  250.0,
+  600.0
+ ],
+ "no_sound_contrast": {
+  "mean": -0.05570781213423861,
+  "se": 0.05497110631034481,
+  "lo": -0.17179206830628388,
+  "hi": 0.06037644403780667,
+  "n": 18,
+  "n_eff": 17.799823787752757
+ },
+ "baseline_contrast_m400_0": {
+  "mean": -0.010400406291771977,
+  "se": 0.013887593282704624,
+  "lo": -0.039714845822658516,
+  "hi": 0.018914033239114558,
+  "n": 18,
+  "n_eff": 17.892735807258592
+ },
+ "per_subject": {
+  "S1": {
+   "D": 0.13224648534227468,
+   "weight": 59.20954,
+   "n": 847,
+   "n_true_pred": 766,
+   "loud": 121,
+   "quiet": 129,
+   "ns_loud": 46,
+   "ns_quiet": 38
+  },
+  "S2": {
+   "D": -0.14782414331738253,
+   "weight": 57.687976,
+   "n": 868,
+   "n_true_pred": 777,
+   "loud": 117,
+   "quiet": 136,
+   "ns_loud": 50,
+   "ns_quiet": 27
+  },
+  "S3": {
+   "D": -0.08505125663607423,
+   "weight": 65.81174,
+   "n": 910,
+   "n_true_pred": 849,
+   "loud": 127,
+   "quiet": 156,
+   "ns_loud": 55,
+   "ns_quiet": 36
+  },
+  "S5": {
+   "D": 0.2007541266973173,
+   "weight": 60.04367,
+   "n": 878,
+   "n_true_pred": 790,
+   "loud": 121,
+   "quiet": 137,
+   "ns_loud": 53,
+   "ns_quiet": 33
+  },
+  "S6": {
+   "D": -0.10090379543913712,
+   "weight": 65.883094,
+   "n": 899,
+   "n_true_pred": 844,
+   "loud": 124,
+   "quiet": 155,
+   "ns_loud": 56,
+   "ns_quiet": 34
+  },
+  "S7": {
+   "D": -0.0704389910408571,
+   "weight": 62.143637,
+   "n": 890,
+   "n_true_pred": 811,
+   "loud": 128,
+   "quiet": 139,
+   "ns_loud": 58,
+   "ns_quiet": 26
+  },
+  "S8": {
+   "D": -0.3942431287926293,
+   "weight": 60.253352,
+   "n": 872,
+   "n_true_pred": 778,
+   "loud": 117,
+   "quiet": 141,
+   "ns_loud": 56,
+   "ns_quiet": 29
+  },
+  "S9": {
+   "D": -0.11672227705028664,
+   "weight": 70.548519,
+   "n": 929,
+   "n_true_pred": 883,
+   "loud": 133,
+   "quiet": 162,
+   "ns_loud": 53,
+   "ns_quiet": 38
+  },
+  "S10": {
+   "D": -0.10583804045470381,
+   "weight": 69.140212,
+   "n": 930,
+   "n_true_pred": 884,
+   "loud": 132,
+   "quiet": 162,
+   "ns_loud": 56,
+   "ns_quiet": 34
+  },
+  "S12": {
+   "D": 0.07289004936189862,
+   "weight": 66.819138,
+   "n": 919,
+   "n_true_pred": 866,
+   "loud": 126,
+   "quiet": 159,
+   "ns_loud": 52,
+   "ns_quiet": 36
+  },
+  "S13": {
+   "D": -0.006294013697106482,
+   "weight": 67.260347,
+   "n": 903,
+   "n_true_pred": 845,
+   "loud": 127,
+   "quiet": 156,
+   "ns_loud": 55,
+   "ns_quiet": 33
+  },
+  "S14": {
+   "D": 0.20642898136679344,
+   "weight": 71.450404,
+   "n": 934,
+   "n_true_pred": 894,
+   "loud": 139,
+   "quiet": 160,
+   "ns_loud": 59,
+   "ns_quiet": 34
+  },
+  "S15": {
+   "D": 0.029810084299959363,
+   "weight": 75.143379,
+   "n": 938,
+   "n_true_pred": 901,
+   "loud": 153,
+   "quiet": 160,
+   "ns_loud": 41,
+   "ns_quiet": 57
+  },
+  "S16": {
+   "D": 0.23325563804627514,
+   "weight": 70.395004,
+   "n": 950,
+   "n_true_pred": 925,
+   "loud": 144,
+   "quiet": 152,
+   "ns_loud": 62,
+   "ns_quiet": 51
+  },
+  "S17": {
+   "D": 0.21745415876058075,
+   "weight": 73.939093,
+   "n": 935,
+   "n_true_pred": 894,
+   "loud": 155,
+   "quiet": 152,
+   "ns_loud": 39,
+   "ns_quiet": 57
+  },
+  "S18": {
+   "D": 0.039886038676443025,
+   "weight": 73.167364,
+   "n": 955,
+   "n_true_pred": 931,
+   "loud": 141,
+   "quiet": 166,
+   "ns_loud": 61,
+   "ns_quiet": 38
+  },
+  "S19": {
+   "D": 0.07276090865717975,
+   "weight": 67.668567,
+   "n": 917,
+   "n_true_pred": 864,
+   "loud": 133,
+   "quiet": 153,
+   "ns_loud": 55,
+   "ns_quiet": 35
+  },
+  "S20": {
+   "D": -0.017341220158354344,
+   "weight": 71.095467,
+   "n": 935,
+   "n_true_pred": 893,
+   "loud": 136,
+   "quiet": 164,
+   "ns_loud": 56,
+   "ns_quiet": 37
+  }
+ },
+ "n_eligible": 18,
+ "sha": {
+  "experiments/after_loud/DESIGN.md": "26da52affd305ef6e7eefe0513c383a3e0dc184a7fb1f2c3e2935d79d9974e21",
+  "experiments/after_loud/run.py": "07226148cb1fee97c8208335473f19f60fdc2252ecb795369488fe5548e479e7",
+  "experiments/after_loud/killtest.py": "a510651f271fd832447e0906cd61b4c4a8cdf6ca18c6028c7acaf31e5b21c1b6",
+  "experiments/after_loud/out/killtest.json": "7494bc6d662774c17c3a35f0a1fb97ae4ddf3c0b713e1d894d72831e13b656fe",
+  "experiments/after_loud/inputs_manifest.txt": "cf0aafe544f69a15ab3caf195b6b9c1101cf3313cc501556aa9887744b0edf93"
+ },
+ "reading": "Verdict = the call on D_late alone (DESIGN.md 5, 8). A directional label says the late output differs by the level of the previous trial; it does not say why, and with a tag set it is not separated from carry-over of the previous trial's own response. FLAT-WITHIN-25% says |D| < 0.19 no-sound SD units over one-trial history, not that D is 0. An unset tag does not exclude carry-over below about 0.12."
+}

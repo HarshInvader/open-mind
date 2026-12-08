@@ -1179,3 +1179,5 @@ Full list: `experiments/rules/round24_draft.md`. All four studies use the Sergen
   - D_late, correct − incorrect naming below the cut, is +0.044 [−0.039, 0.127] (N 18). With answer terms the upper bound is 0.129 < 0.15.
   - Rated 1–2 vs 0 is +0.111 [0.012, 0.210] (no call).
   - Round 24 #2 (session-drift audit) may now proceed.
+- **Round 24 #3 (after_loud): sealed (6b0dff6) and run once. Result: FLAT-WITHIN-25%, no tags.** D is +0.013 [−0.064, 0.090] (N 18).
+- Round 24 #2: the kill test passed (4/4) and a pre-seal review is running.
