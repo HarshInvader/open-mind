@@ -1,8 +1,8 @@
 # Open Mind library
 
-Generated from `library.json` on 2026-12-07. Do not edit by hand.
+Generated from `library.json` on 2026-12-10. Do not edit by hand.
 
-248 entries: 52 read in full, 196 from the abstract only. Every DOI was opened and its title and authors checked.
+250 entries: 53 read in full, 197 from the abstract only. Every DOI was opened and its title and authors checked.
 
 Relevance: **core** bears on a current study; **useful** may shape one; **context** is background.
 
@@ -853,7 +853,7 @@ Botvinick et al. (1998). *Nature 391:756-756*. [doi:10.1038/35784](https://doi.o
 - **For us:** Evidence grade B in the constraint ledger; every theory on the scorecard is checked against it.
 - **Touches:** constraint_ledger, C53
 
-## Measuring consciousness (116)
+## Measuring consciousness (117)
 
 ### Bifurcation dynamics in a shared network beyond sensory areas characterize conscious auditory perception independently of report
 
@@ -1888,6 +1888,17 @@ Hassan G, Cuntis ID, Gaglioti G, et al. (2026). *bioRxiv (21 Sep 2026)*. [doi:10
 - **Limits:** Small.
 - **For us:** Context.
 
+### Optimizing biophysical large-scale brain circuit models with deep neural networks
+
+Zeng T, Tian F, Zhang S, Li X, Tan AP, ... Satterthwaite TD, Deco G, Holmes AJ, Yeo BTT, Alzheimer's Disease Neuroimaging Initiative (2026). *Nature Methods*. [doi:10.1038/s41592-026-03292-7](https://doi.org/10.1038/s41592-026-03292-7). Paper, full text, **context**.
+
+- **Question:** Can a deep network replace numerical integration when fitting large-scale mean-field brain models, so that a cortical excitation/inhibition (E/I) ratio can be estimated per person at population scale?
+- **Idea tested:** Predict directly whether a parameter set will produce realistic fMRI dynamics (FC and FCD costs) instead of simulating it (DELSSOME), and embed that predictor in CMA-ES.
+- **Data and method:** Feedback-inhibition-control (FIC) mean-field model and two other circuit models. Trained on HCP-YA (1,029 participants split 680/180/169; 640,000 training samples). Transferred without retuning to PNC (885 participants aged 8-23). Normative E/I trajectories over 12,005 people from 14 datasets aged 4.5-98.4 years, fitted with GAMLSS. Code: github.com/ThomasYeoLab/CBIG (Zeng2026_DELSSOME).
+- **Results:** 1,500-8,000x faster at predicting model realism and 50-100x faster parameter estimation. On held-out HCP-YA samples it predicted the FC correlation cost with r = 0.97, the FC mean-difference cost with r = 0.86 and the FCD KS cost with r = 0.92. On PNC, the 29 age-group mean E/I estimates correlated 0.96 with standard integration, replicating the fall in E/I with age.
+- **Limits:** No formal uncertainty quantification (the CMA-ES spread is not a posterior). Resting fMRI only, no consciousness-state contrasts. The E/I ratio is a model parameter whose validity rests on earlier pharmacological fMRI and PET work.
+- **For us:** Context for our aperiodic-slope work: the EEG slope is often read as an E/I proxy, and this gives an independent, model-based E/I estimate from fMRI with open code. If we ever have paired fMRI and EEG across sedation, the two E/I readouts could be checked against each other before either is used as a consciousness marker.
+
 ### Pharmacological evidence for propagation dynamics of TMS-evoked potentials in the human brain
 
 Bai Z, Belardinelli P, Gordon PC, Ziemann U (2026). *Brain Stimulation*. [doi:10.1016/j.brs.2026.103178](https://doi.org/10.1016/j.brs.2026.103178). Paper, abstract only, **context**.
@@ -2213,7 +2224,7 @@ Vogel EK, Luck SJ, Shapiro KL (1998). *Journal of Experimental Psychology: Human
 - **For us:** Background for which ERPs should not differ in a T2 identification contrast.
 - **Touches:** hypothesis-generator
 
-## Sleep and dreams (24)
+## Sleep and dreams (25)
 
 ### Cross-Laboratory Validation of EEG Classification of Reported Dream Experience
 
@@ -2423,6 +2434,17 @@ Wang X, Peters E, Strelen J, Lockhart N, Franklin M, LaBerge S, Koenig T, Dresle
 - **Limits:** Sample size not in the abstract; lucidity is a content change, not presence vs absence of experience.
 - **For us:** Context only.
 - **Touches:** #42
+
+### Ring, resonance, and renormalization: A selectionist perspective on sleep function
+
+Tononi G, Cirelli C (2026). *Neuron*. [doi:10.1016/j.neuron.2026.10.027](https://doi.org/10.1016/j.neuron.2026.10.027). Review, abstract only, **context**.
+
+- **Question:** What does sleep's spontaneous, network-specific activity do for the brain?
+- **Idea tested:** Sleep events (slow waves, spindles and ripples in NREM; sawtooth and PGO waves in REM) 'ring' the brain, probe which circuits 'resonate', and drive synaptic 'renormalization' that keeps resonant synapses and downselects the rest. Sleep selects rather than instructs.
+- **Data and method:** Perspective drawing on evidence from cortico-cortical, thalamo-cortical, hippocampo-cortical, limbic and brainstem circuits, with ontogenetic and phylogenetic aspects.
+- **Results:** No new data; offers predictions about network renormalization during sleep. (abstract only)
+- **Limits:** (abstract only) A perspective, not a test. Extends the authors' synaptic homeostasis hypothesis; the predictions are not listed in the abstract.
+- **For us:** Context. It concerns what sleep is for, not the level of consciousness our sleep EEG measures track.
 
 ### Sleep homeostasis has circaseptan and circatrigintan cycles over year-long timescales
 
