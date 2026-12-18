@@ -365,6 +365,39 @@ def draw(key, a):
         a.trace(360, 160, 180, lambda i: noisy(18, 7)(i) * 0.92 + 2, AMB, 1.6)
         a.trace(360, 260, 180, noisy(14, 8), INK, 2.4)
         a.trace(360, 260, 180, lambda i: noisy(14, 8)(i) * 0.9 - 2, AMB, 1.6)
+    elif key == "milinkovic-digital-twins-psilocybin-doc":   # a person, their wiring copied into a model brain, a pulse in, a richer echo out
+        a.person(90, 170, 1.4, MUTE, CARD)
+        a.dashed([(130, 200), (178, 200)], MUTE, 2)
+        f = a.brain(190, 120, 1.9)
+        nodes = [(30, 30), (52, 22), (78, 18), (98, 30), (88, 50), (60, 50), (36, 48)]
+        links = [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 0), (1, 5), (2, 4)]
+        for i, j in links:
+            if (i, j) in ((2, 4), (6, 0)):
+                a.dashed([f(*nodes[i]), f(*nodes[j])], MUTE, 1.6)   # damaged links
+            else:
+                a.line([f(*nodes[i]), f(*nodes[j])], IND, 2.2)
+        for p in nodes:
+            a.circle(*f(*p), 7, IND_SOFT, IND, 2)
+        x0, y0 = f(52, 22)
+        a.arrow(x0 - 10, y0 - 70, x0 - 2, y0 - 12, INK, 2.4, 10)   # the simulated pulse
+        a.circle(x0, y0, 6, AMB, None)
+        a.trace(440, 170, 120, lambda i: 10 * math.exp(-i / 30) * math.sin(i / 4), MUTE, 2)
+        a.trace(440, 250, 120, lambda i: noisy(22, 3)(i) * math.exp(-i / 90), IND, 2.4)
+        a.arrow(420, 210, 436, 210, INK, 2, 8)
+    elif key == "phan-sentience-engineering":   # a chip; twelve test bars, each pulled down to about half, one barely moved
+        a.rect(60, 140, 120, 120, CARD, 12, INK)
+        a.rect(88, 168, 64, 64, IND_SOFT, 6, IND)
+        for k in range(4):
+            for side in (0, 1):
+                y = 158 + k * 28
+                a.line([(60 - 18 + side * 138, y), (60 + side * 138 - (0 if side else 0), y)], INK, 2.2)
+        a.arrow(200, 200, 250, 200, INK, 2.2)
+        lv = [0.45, 0.5, 0.35, 0.55, 0.4, 0.5, 0.3, 0.45, 0.6, 0.92, 0.4, 0.5]
+        for k, v in enumerate(lv):
+            x = 270 + k * 24
+            a.rect(x, 110, 16, 190, CARD, 3, MUTE, 1.6)
+            a.rect(x, 300 - 190 * v, 16, 190 * v, IND, 3, None)
+        a.circle(270 + 9 * 24 + 8, 92, 6, AMB, None)
     elif key == "onoda-local-phi-nrem":   # a tightly joined four-part knot loosens in sleep; the spike rows thin out too
         for cx, awake in ((170, True), (430, False)):
             pts = [(cx - 52, 130), (cx + 52, 130), (cx + 52, 226), (cx - 52, 226)]
@@ -460,6 +493,8 @@ def draw(key, a):
 
 
 ALT = {
+    "milinkovic-digital-twins-psilocybin-doc": "A pale figure beside a model brain wired as a network with two broken links; an arrow pulses into one node, and the echo that comes out is richer than a faint one above it.",
+    "phan-sentience-engineering": "A computer chip with an arrow to twelve tall bar outlines, each filled only about halfway, except one filled almost to the top.",
     "onoda-local-phi-nrem": "Four filled squares all joined by lines above dense rows of spike ticks, an arrow, then the same four squares pale and barely joined above sparse ticks.",
     "zhou-alpha-coherence-doc-recovery": "Two schematic brains: on the left, four pale dots at the back barely linked; on the right, the same four dots filled and all joined, under a small even wave.",
     "rochas-n2-dreaming-hdeeg": "A schematic brain with small fast waves at the back and a slow wave at the front, beside a thought bubble holding lines of text-like strokes.",

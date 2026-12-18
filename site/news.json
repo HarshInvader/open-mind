@@ -763,6 +763,46 @@
   },
   "items": [
     {
+      "id": "milinkovic-digital-twins-psilocybin-doc",
+      "section": "latest",
+      "date": "2026-12-17",
+      "kind": "Preprint",
+      "head": "Simulated brains of 179 people suggest psilocybin would raise brain complexity most in minimally conscious patients, but the model's groups were set by diagnosis (Milinkovic et al.)",
+      "who": "Milinkovic B, Alnagger NL, Thibaut A, Gosseries O, Ramaekers JG, Laureys S, Annen J, Destexhe A",
+      "venue": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.12.15.774331",
+      "verified": true,
+      "gist": "Whole-brain models built from each patient's wiring, given a simulated psilocybin effect and a simulated magnetic pulse, gained complexity most in minimally conscious patients and least where wiring was most damaged.",
+      "plain": "Some patients who seem unaware after brain injury may be more aware than they look, and psychedelics have been proposed as a way to help. This team built a computer model of each of 179 people's brains from their own wiring scans, gave the model a simulated dose of psilocybin, and measured how complex its response to a simulated magnetic pulse became. About half the minimally conscious models responded strongly, but few of the vegetative-state models did, and more damage meant less response. No patient took the drug. The model also had a setting chosen by each patient's diagnosis, which builds part of the group differences in from the start.",
+      "tech": "AdEx mean-field model on 90 regions (The Virtual Brain), individual diffusion-MRI connectomes, 179 people (51 UWS, 75 MCS, 18 EMCS, 35 controls). Psilocybin = potassium-leak reduction scaled by occupancy (up to 0.766) and a normative 5-HT2A PET map. Simulated 10-ms pulse, PCI by Lempel-Ziv on firing rates. Baseline: 50 of 51 UWS below 0.31, 45 of 75 MCS above it; rho 0.745 with CRS-R. Top-dose gain: MCS 0.106, UWS 0.040, EMCS 0.0145, controls 0.0034; 38/75 MCS and 3/51 UWS gained over 0.10. Disconnection vs gain: rho -0.546 (MCS), -0.475 (UWS). Two of seven UWS patients with covert-consciousness notes were among the three top UWS responders. Caveat: adaptation was fixed by diagnosis (5, 15, 32, 40 pA), and the authors say between-group differences 'cannot be disentangled from cohort-assigned adaptation', so 'not fitted to PCI' does not make the group match independent. Read in full (bioRxiv, CC BY).",
+      "borrow": "A clear case for a rule we already apply: a model parameter set from the label it is meant to predict leaks the answer. Before any model-based marker enters our theory scorecard or the constraint ledger, we ask whether it survives with label-blind parameters. Here only the within-group result (more damage, smaller gain) passes that check, and it is in-sample.",
+      "status": "context",
+      "topic": "Measuring consciousness",
+      "library_ids": [
+        "milinkovic-2026-digital-twins-psilocybin-doc"
+      ]
+    },
+    {
+      "id": "phan-sentience-engineering",
+      "section": "latest",
+      "date": "2026-12-15",
+      "kind": "Preprint",
+      "head": "Fine-tuning roughly halved language models' scores on proposed consciousness and emotion tests while keeping their skills (Phan, Lim, Mazeika et al.)",
+      "who": "Phan L, Lim JJ, Mazeika M, ... Hendrycks D",
+      "venue": "arXiv 2612.25026",
+      "url": "https://doi.org/10.48550/arXiv.2612.25026",
+      "verified": true,
+      "gist": "A twelve-test suite for 'functional sentience' in language models, and a training method that pushes those scores down by about half with almost no loss in capability; the tests themselves are unvalidated.",
+      "plain": "People who think AI might be conscious usually point to particular things a model does: holding information in a shared workspace, noticing changes to its own internal state, talking about experience, showing a range of emotions. This team turned those into twelve tests. They then trained five open models so that their internal states for emotions and attention stay near neutral. Scores on the tests fell by about half, while the models kept almost all their ordinary skills. The authors say this does not prove the models are not conscious. No one has shown that any of these tests measures consciousness in the first place.",
+      "tech": "Twelve evaluations (five emotional range; seven consciousness: workspace recall, capacity, directed modulation, experiential language, spontaneous exploration, concept-injection introspection, perturbation localization), each as % of base. Adaptive Subspace Anchoring: a low-rank adapter that pulls a ten-concept (six emotions, four attention states) activation subspace toward its neutral mean, with a capability-retention loss, trained on generic scenarios. Five open-weight models. Emotional range fell to 24.1% of base (Qwen4-35B-A3B) to 61.3% (Inkling-2-Mini); capability retained 97.7-99.0%. Effects uneven: perturbation localization stayed at 91.7% on Qwen3.8-27B. A system prompt and single-direction steering did far less (87.9% and 91.0% emotional range on Qwen3.8-27B, against 38.5%). No seed spread found. Read in full (arXiv HTML).",
+      "borrow": "It bears on our AI3 question (is a model's 'I notice an injected thought' just sensing a disturbance?): under one intervention their concept-injection score fell while perturbation localization on Qwen3.8-27B barely moved, a dissociation AI3 would want to test with its trivial-signal baseline. For AI1, the twelve tests are a ready list to trace back to the human marker each borrows and that marker's validation status.",
+      "status": "planned",
+      "topic": "AI",
+      "library_ids": [
+        "phan-2026-sentience-engineering"
+      ]
+    },
+    {
       "id": "onoda-local-phi-nrem",
       "section": "latest",
       "date": "2026-11-20",

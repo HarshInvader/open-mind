@@ -109,3 +109,19 @@ Source: arXiv:2609.33366 (doi:10.48550/arXiv.2609.33366, full text read). Their 
 - **What is untested.** Whether our surrogate gate (#8) flags bursty signals as "spectral/shape" rather than "integrative", and whether LZ-type measures on neonatal sleep EEG pass it.
 - **Open data.** An open neonatal sleep EEG set would be needed; none is checked yet.
 - **Bears on a current study.** #8 as a planted-case check: add a synthetic bursting signal to the gate's test set.
+
+## Added 2026-12-18 (paper watch)
+
+### Label-blind parameters before any model-based marker counts (bears on the theory scorecard and constraint ledger)
+
+- **Source.** Milinkovic, ... Laureys, Annen, Destexhe 2026, bioRxiv, doi:10.64898/2026.12.15.774331 (full text). Digital twins of 179 patients reproduce the diagnostic ordering of PCI, but adaptation was set by diagnosis (5, 15, 32, 40 pA), and the authors say group differences cannot be disentangled from it.
+- **What is untested.** Whether simulated PCI still separates UWS from MCS when adaptation is one value for everyone, or fitted blind to diagnosis. The code is open (TVBToolkit), but the patient connectomes are on request only.
+- **Open data.** Needs connectomes; none open. Without them it stays a rule: any model-based marker we score must be shown to work with parameters not set from the label.
+- **Bears on a current study.** Not a study; a check added to how we score model-based evidence.
+
+### Exact feedforward twins as planted cases for phi_proxy (bears on phi_proxy and the theory scorecard)
+
+- **Source.** Portillo & Soler-Toscano 2026, arXiv 2612.26452 (full text). Under the 2026 version of IIT, some noisy integrated systems have exact feedforward twins with no complex (one extra unit per noisy unit) and some have none of their own size. PyPhi values for two to four units, with code and certificates on Zenodo (10.5281/zenodo.25288428).
+- **What is untested.** Whether the Phi proxies in phi_proxy tell a system from its behaviour-identical twin. A proxy that scores them the same tracks behaviour, not IIT's Phi.
+- **Open data.** The Zenodo certificates and scripts; small enough for the laptop.
+- **Bears on a current study.** phi_proxy, as an extra planted case if that line reopens; it needs a sealed prereg first.
