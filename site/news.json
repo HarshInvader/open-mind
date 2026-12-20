@@ -1,22 +1,22 @@
 {
   "_about": "News page. Add new items at the top of items. verified=true only after someone opened the DOI/URL and checked who, venue, date and every number in gist/plain/tech. Fields: gist (one line), plain (a short story for anyone), tech (for specialists), borrow (what this project takes from it or tests), status (planned, running, done). topic: one of the names in topics (add a new topic only when five or more items need it). field_now: a short summary of where the field is, with library ids (docs/library/library.json).",
   "landscape": {
-    "updated": "2026-11-19",
+    "updated": "2026-12-20",
     "method": "Counts are estimates from keyword matches in OpenAlex titles and abstracts, journal articles and reviews only, for the 12 months to the update date. A paper can match more than one direction, and the headline removes people counted twice. Distinct authors and institutions are exact up to 400 papers per direction and extrapolated from the newest 400 above that. Each direction lists its exact query so anyone can check it.",
-    "headline": "Roughly 6,300 researchers published journal papers on consciousness science in the past year, across these 11 directions.",
+    "headline": "Roughly 6,500 researchers published journal papers on consciousness science in the past year, across these 11 directions.",
     "totals": {
-      "authors": 6324,
-      "works_sum": 1661,
-      "overlap_ratio": 0.884
+      "authors": 6531,
+      "works_sum": 1710,
+      "overlap_ratio": 0.894
     },
     "directions": [
       {
         "id": "clinical",
         "name": "Clinical markers and disorders of consciousness",
         "bet": "Measure consciousness at the bedside: complexity indices (PCI), EEG and fMRI to find awareness in patients who cannot respond.",
-        "works": 549,
-        "authors": 3137,
-        "institutions": 1026,
+        "works": 564,
+        "authors": 3175,
+        "institutions": 992,
         "estimated": true,
         "trend": {
           "years": [
@@ -29,24 +29,24 @@
           ],
           "counts": [
             380,
-            399,
-            426,
-            400,
-            501,
-            490
+            385,
+            414,
+            401,
+            481,
+            548
           ],
           "partial_last": true,
           "word": "rising",
-          "growth": 0.057
+          "growth": 0.053
         },
         "query": {
           "search": "(\"disorders of consciousness\" OR \"perturbational complexity\" OR \"vegetative state\" OR \"minimally conscious state\" OR \"unresponsive wakefulness\" OR \"covert consciousness\" OR \"cognitive motor dissociation\")",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"disorders+of+consciousness\"+OR+\"perturbational+complexity\"+OR+\"vegetative+state\"+OR+\"minimally+conscious+state\"+OR+\"unresponsive+wakefulness\"+OR+\"covert+consciousness\"+OR+\"cognitive+motor+dissociation\"),type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"disorders+of+consciousness\"+OR+\"perturbational+complexity\"+OR+\"vegetative+state\"+OR+\"minimally+conscious+state\"+OR+\"unresponsive+wakefulness\"+OR+\"covert+consciousness\"+OR+\"cognitive+motor+dissociation\"),type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -83,9 +83,9 @@
         "id": "anaesthesia",
         "name": "Anaesthesia",
         "bet": "Switch consciousness off and on with drugs and track what the brain loses and regains.",
-        "works": 173,
-        "authors": 981,
-        "institutions": 398,
+        "works": 169,
+        "authors": 1019,
+        "institutions": 388,
         "estimated": false,
         "trend": {
           "years": [
@@ -97,25 +97,25 @@
             2026
           ],
           "counts": [
-            140,
-            133,
-            144,
-            156,
-            192,
-            152
+            132,
+            128,
+            132,
+            160,
+            174,
+            166
           ],
           "partial_last": true,
           "word": "rising",
-          "growth": 0.082
+          "growth": 0.081
         },
         "query": {
           "search": "(anesthesia OR anaesthesia OR propofol OR sevoflurane OR ketamine) AND (consciousness OR unconsciousness) AND (EEG OR cortical OR brain)",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(anesthesia+OR+anaesthesia+OR+propofol+OR+sevoflurane+OR+ketamine)+AND+(consciousness+OR+unconsciousness)+AND+(EEG+OR+cortical+OR+brain),type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(anesthesia+OR+anaesthesia+OR+propofol+OR+sevoflurane+OR+ketamine)+AND+(consciousness+OR+unconsciousness)+AND+(EEG+OR+cortical+OR+brain),type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -151,9 +151,9 @@
         "id": "sleep",
         "name": "Sleep and dreaming",
         "bet": "Sleep changes experience while the body stays still, so dreaming against dreamless sleep is a natural contrast.",
-        "works": 170,
-        "authors": 778,
-        "institutions": 321,
+        "works": 156,
+        "authors": 701,
+        "institutions": 305,
         "estimated": false,
         "trend": {
           "years": [
@@ -165,25 +165,25 @@
             2026
           ],
           "counts": [
-            131,
+            118,
+            105,
             128,
-            141,
-            137,
-            162,
+            112,
+            152,
             151
           ],
           "partial_last": true,
           "word": "rising",
-          "growth": 0.051
+          "growth": 0.059
         },
         "query": {
           "search": "(dream OR dreaming OR dreams OR \"lucid dreaming\" OR \"sleep mentation\" OR \"serial awakening\") AND sleep AND (EEG OR consciousness OR REM OR NREM OR awakening OR awakenings)",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(dream+OR+dreaming+OR+dreams+OR+\"lucid+dreaming\"+OR+\"sleep+mentation\"+OR+\"serial+awakening\")+AND+sleep+AND+(EEG+OR+consciousness+OR+REM+OR+NREM+OR+awakening+OR+awakenings),type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(dream+OR+dreaming+OR+dreams+OR+\"lucid+dreaming\"+OR+\"sleep+mentation\"+OR+\"serial+awakening\")+AND+sleep+AND+(EEG+OR+consciousness+OR+REM+OR+NREM+OR+awakening+OR+awakenings),type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -219,9 +219,9 @@
         "id": "psychedelics",
         "name": "Psychedelics",
         "bet": "Drugs that change experience a lot without sedation show which brain changes track experience itself.",
-        "works": 155,
-        "authors": 608,
-        "institutions": 290,
+        "works": 161,
+        "authors": 644,
+        "institutions": 297,
         "estimated": false,
         "trend": {
           "years": [
@@ -234,24 +234,24 @@
           ],
           "counts": [
             65,
-            87,
-            114,
-            122,
-            154,
-            134
+            89,
+            107,
+            123,
+            152,
+            156
           ],
           "partial_last": true,
           "word": "rising",
-          "growth": 0.229
+          "growth": 0.224
         },
         "query": {
           "search": "(psychedelic OR psychedelics OR psilocybin OR LSD OR DMT OR \"5-MeO-DMT\") AND (consciousness OR \"altered states\")",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(psychedelic+OR+psychedelics+OR+psilocybin+OR+LSD+OR+DMT+OR+\"5-MeO-DMT\")+AND+(consciousness+OR+\"altered+states\"),type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(psychedelic+OR+psychedelics+OR+psilocybin+OR+LSD+OR+DMT+OR+\"5-MeO-DMT\")+AND+(consciousness+OR+\"altered+states\"),type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -287,9 +287,9 @@
         "id": "ncc",
         "name": "Perception and recurrent processing",
         "bet": "Find what changes in the brain when the same stimulus is seen or missed; recurrent processing theory says local feedback in sensory cortex is enough.",
-        "works": 122,
-        "authors": 503,
-        "institutions": 317,
+        "works": 138,
+        "authors": 577,
+        "institutions": 327,
         "estimated": false,
         "trend": {
           "years": [
@@ -301,25 +301,25 @@
             2026
           ],
           "counts": [
-            113,
-            96,
-            77,
-            98,
-            116,
-            113
+            120,
+            104,
+            80,
+            108,
+            117,
+            135
           ],
           "partial_last": true,
           "word": "steady",
-          "growth": 0.007
+          "growth": -0.001
         },
         "query": {
           "search": "(\"recurrent processing\" OR \"neural correlates of consciousness\" OR \"conscious perception\" OR \"visual awareness\" OR \"conscious access\" OR \"perceptual awareness\" OR \"conscious report\") AND (consciousness OR conscious OR awareness) AND (brain OR neural OR cortex OR cortical OR EEG OR MEG OR fMRI)",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"recurrent+processing\"+OR+\"neural+correlates+of+consciousness\"+OR+\"conscious+perception\"+OR+\"visual+awareness\"+OR+\"conscious+access\"+OR+\"perceptual+awareness\"+OR+\"conscious+report\")+AND+(consciousness+OR+conscious+OR+awareness)+AND+(brain+OR+neural+OR+cortex+OR+cortical+OR+EEG+OR+MEG+OR+fMRI),type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"recurrent+processing\"+OR+\"neural+correlates+of+consciousness\"+OR+\"conscious+perception\"+OR+\"visual+awareness\"+OR+\"conscious+access\"+OR+\"perceptual+awareness\"+OR+\"conscious+report\")+AND+(consciousness+OR+conscious+OR+awareness)+AND+(brain+OR+neural+OR+cortex+OR+cortical+OR+EEG+OR+MEG+OR+fMRI),type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -355,9 +355,9 @@
         "id": "ai",
         "name": "Consciousness in AI",
         "bet": "Ask whether machines could be conscious by checking them against the indicators that theories name.",
-        "works": 223,
-        "authors": 417,
-        "institutions": 274,
+        "works": 250,
+        "authors": 498,
+        "institutions": 319,
         "estimated": false,
         "trend": {
           "years": [
@@ -369,25 +369,25 @@
             2026
           ],
           "counts": [
-            29,
-            35,
-            38,
-            87,
-            149,
-            184
+            34,
+            37,
+            42,
+            99,
+            166,
+            236
           ],
           "partial_last": true,
           "word": "rising",
-          "growth": 0.52
+          "growth": 0.515
         },
         "query": {
           "search": "\"artificial consciousness\" OR \"machine consciousness\" OR \"AI consciousness\" OR \"conscious AI\" OR \"conscious machines\" OR \"AI sentience\" OR \"consciousness in large language models\" OR \"consciousness in artificial\"",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:\"artificial+consciousness\"+OR+\"machine+consciousness\"+OR+\"AI+consciousness\"+OR+\"conscious+AI\"+OR+\"conscious+machines\"+OR+\"AI+sentience\"+OR+\"consciousness+in+large+language+models\"+OR+\"consciousness+in+artificial\",type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:\"artificial+consciousness\"+OR+\"machine+consciousness\"+OR+\"AI+consciousness\"+OR+\"conscious+AI\"+OR+\"conscious+machines\"+OR+\"AI+sentience\"+OR+\"consciousness+in+large+language+models\"+OR+\"consciousness+in+artificial\",type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -423,9 +423,9 @@
         "id": "pp",
         "name": "Predictive processing and active inference",
         "bet": "Experience is the brain's best guess about the causes of its inputs, including the body.",
-        "works": 96,
-        "authors": 221,
-        "institutions": 159,
+        "works": 97,
+        "authors": 212,
+        "institutions": 163,
         "estimated": false,
         "trend": {
           "years": [
@@ -437,25 +437,25 @@
             2026
           ],
           "counts": [
-            21,
-            17,
-            21,
+            20,
+            18,
+            22,
             31,
-            52,
-            85
+            55,
+            91
           ],
           "partial_last": true,
           "word": "rising",
-          "growth": 0.273
+          "growth": 0.293
         },
         "query": {
           "search": "(\"predictive processing\" OR \"predictive coding\" OR \"active inference\" OR \"free energy principle\") AND consciousness",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"predictive+processing\"+OR+\"predictive+coding\"+OR+\"active+inference\"+OR+\"free+energy+principle\")+AND+consciousness,type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"predictive+processing\"+OR+\"predictive+coding\"+OR+\"active+inference\"+OR+\"free+energy+principle\")+AND+consciousness,type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -491,8 +491,8 @@
         "id": "iit",
         "name": "Integrated information theory",
         "bet": "Consciousness is how much a system's causal structure is integrated, measured as phi.",
-        "works": 67,
-        "authors": 184,
+        "works": 71,
+        "authors": 173,
         "institutions": 97,
         "estimated": false,
         "trend": {
@@ -505,25 +505,25 @@
             2026
           ],
           "counts": [
-            37,
-            51,
-            26,
+            38,
             50,
-            56,
-            60
+            25,
+            52,
+            57,
+            69
           ],
           "partial_last": true,
           "word": "rising",
-          "growth": 0.084
+          "growth": 0.089
         },
         "query": {
           "search": "(\"integrated information\" OR \"integrated information theory\") AND consciousness",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"integrated+information\"+OR+\"integrated+information+theory\")+AND+consciousness,type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"integrated+information\"+OR+\"integrated+information+theory\")+AND+consciousness,type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -560,9 +560,9 @@
         "id": "hot",
         "name": "Higher-order and metacognitive theories",
         "bet": "A state is conscious when the brain represents itself as being in it, so confidence and metacognition are the signal.",
-        "works": 48,
-        "authors": 145,
-        "institutions": 76,
+        "works": 43,
+        "authors": 131,
+        "institutions": 68,
         "estimated": false,
         "trend": {
           "years": [
@@ -575,24 +575,24 @@
           ],
           "counts": [
             31,
-            34,
-            22,
-            29,
-            42,
-            40
+            32,
+            18,
+            31,
+            41,
+            42
           ],
           "partial_last": true,
-          "word": "steady",
-          "growth": 0.046
+          "word": "rising",
+          "growth": 0.054
         },
         "query": {
           "search": "(\"higher-order theory\" OR \"higher-order theories\" OR \"higher-order thought\" OR \"higher-order representation\" OR \"perceptual reality monitoring\" OR ((metacognition OR metacognitive) AND (perception OR perceptual OR confidence OR visual))) AND consciousness",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"higher-order+theory\"+OR+\"higher-order+theories\"+OR+\"higher-order+thought\"+OR+\"higher-order+representation\"+OR+\"perceptual+reality+monitoring\"+OR+((metacognition+OR+metacognitive)+AND+(perception+OR+perceptual+OR+confidence+OR+visual)))+AND+consciousness,type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"higher-order+theory\"+OR+\"higher-order+theories\"+OR+\"higher-order+thought\"+OR+\"higher-order+representation\"+OR+\"perceptual+reality+monitoring\"+OR+((metacognition+OR+metacognitive)+AND+(perception+OR+perceptual+OR+confidence+OR+visual)))+AND+consciousness,type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -627,9 +627,9 @@
         "id": "gnwt",
         "name": "Global workspace",
         "bet": "Consciousness is information broadcast across the whole brain, with a sudden 'ignition' when something becomes conscious.",
-        "works": 49,
-        "authors": 124,
-        "institutions": 63,
+        "works": 53,
+        "authors": 130,
+        "institutions": 70,
         "estimated": false,
         "trend": {
           "years": [
@@ -641,25 +641,25 @@
             2026
           ],
           "counts": [
-            23,
-            27,
-            23,
-            29,
+            24,
+            28,
+            21,
+            30,
             37,
-            47
+            52
           ],
           "partial_last": true,
           "word": "rising",
-          "growth": 0.108
+          "growth": 0.098
         },
         "query": {
           "search": "(\"global workspace\" OR \"global neuronal workspace\") AND consciousness",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"global+workspace\"+OR+\"global+neuronal+workspace\")+AND+consciousness,type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"global+workspace\"+OR+\"global+neuronal+workspace\")+AND+consciousness,type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -695,9 +695,9 @@
         "id": "adversarial",
         "name": "Adversarial collaborations",
         "bet": "Rival theories agree on a decisive experiment before the data are in.",
-        "works": 9,
-        "authors": 53,
-        "institutions": 30,
+        "works": 8,
+        "authors": 48,
+        "institutions": 25,
         "estimated": false,
         "trend": {
           "years": [
@@ -710,7 +710,7 @@
           ],
           "counts": [
             0,
-            2,
+            3,
             4,
             3,
             8,
@@ -718,16 +718,16 @@
           ],
           "partial_last": true,
           "word": "rising",
-          "growth": 0.473
+          "growth": 0.304
         },
         "query": {
           "search": "\"adversarial collaboration\" AND consciousness",
           "filter": "type:article|review,primary_location.source.type:journal",
           "window": [
-            "2025-11-20",
-            "2026-11-19"
+            "2025-12-21",
+            "2026-12-20"
           ],
-          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:\"adversarial+collaboration\"+AND+consciousness,type:article|review,primary_location.source.type:journal,from_publication_date:2025-11-20,to_publication_date:2026-11-19"
+          "url": "https://api.openalex.org/works?filter=title_and_abstract.search:\"adversarial+collaboration\"+AND+consciousness,type:article|review,primary_location.source.type:journal,from_publication_date:2025-12-21,to_publication_date:2026-12-20"
         },
         "groups": [
           {
@@ -762,6 +762,26 @@
     ]
   },
   "items": [
+    {
+      "id": "psychedelic-connectivity-sites-disagree",
+      "section": "latest",
+      "date": "2026-12-18",
+      "kind": "Paper",
+      "head": "Two leading labs found opposite psychedelic effects on brain connectivity; a joint reanalysis points to pipelines and big person-to-person differences (Moujaes, ... Carhart-Harris, Preller)",
+      "who": "Moujaes F, Girn M, Roseman L, Spreng RN, Vollenweider FX, Nutt DJ, Anticevic A, Carhart-Harris RL, Preller KH",
+      "venue": "British Journal of Clinical Pharmacology",
+      "url": "https://doi.org/10.1002/bcp.70970",
+      "verified": true,
+      "gist": "London and Zurich reported nearly opposite effects of LSD and psilocybin on 'global brain connectivity'; shared pipelines closed only part of the gap, and individual differences explain much of the rest.",
+      "plain": "Brain scans of people on LSD or psilocybin are often used to explain what psychedelics do to experience. But two of the best labs in the field, in London and Zurich, found nearly opposite effects on one popular measure of how connected the brain is. Both labs teamed up and reran all four of their datasets the same way. Matching the processing explained part of the clash, but not all of it. People differed a lot from one another, and those differences looked alike at both sites even when the group averages disagreed. LSD results were more consistent than psilocybin results. The lesson is that a group average on a whole-brain measure can mislead when people respond so differently.",
+      "tech": "Voxel-wise global brain connectivity (GBC) from resting-state fMRI; LSD and psilocybin datasets from Imperial College London (n = 20 LSD, 15 psilocybin) and the University of Zurich (n = 24 LSD, 23 psilocybin), reanalysed under multiple preprocessing and analysis pipelines at group and subject level, plus PCA on pooled drug-specific data. Preprocessing explained part of the divergence; inconsistencies persisted; PCA showed large interindividual variability with spatial patterns shared across sites. LSD more consistent than psilocybin, the latter preliminary because scan designs differed. Limited to GBC; the authors are the two sites' own groups, so this is reconciliation rather than independent replication. No effect sizes in the abstract (abstract only; the publisher page refused our client).",
+      "borrow": "It bears on IDEAS #5, our plan to use the psilocybin EEG set ds006110 as the 'more experience, same arousal' arm, and on the entropic-brain prediction in PLAN.md (complexity rises under psychedelics beyond what the spectrum explains). Before any psilocybin result counts, we will report subject-level effects and their spread and repeat it under a second preprocessing pipeline. It also adds psychedelics to A17 as a case where the data, not just the theories, disagree. No new sealed test.",
+      "status": "planned",
+      "topic": "Drugs and anaesthesia",
+      "library_ids": [
+        "moujaes-2026-psychedelic-gbc-multisite"
+      ]
+    },
     {
       "id": "milinkovic-digital-twins-psilocybin-doc",
       "section": "latest",

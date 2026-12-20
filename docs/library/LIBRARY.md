@@ -1,12 +1,12 @@
 # Open Mind library
 
-Generated from `library.json` on 2026-12-18. Do not edit by hand.
+Generated from `library.json` on 2026-12-20. Do not edit by hand.
 
-255 entries: 56 read in full, 199 from the abstract only. Every DOI was opened and its title and authors checked.
+258 entries: 57 read in full, 201 from the abstract only. Every DOI was opened and its title and authors checked.
 
 Relevance: **core** bears on a current study; **useful** may shape one; **context** is background.
 
-## Theories tested (77)
+## Theories tested (78)
 
 ### A data-driven approach to identifying and evaluating connectivity-based neural correlates of conscious visual perception
 
@@ -205,6 +205,18 @@ Owen AM, Goodale MA (2026). *Neuron*. [doi:10.1016/j.neuron.2026.08.020](https:/
 - **Limits:** Opinion.
 - **For us:** Supports our results-first, theory-light ordering; useful framing for the #42 write-up if it is a benchmark rather than a theory test.
 - **Touches:** #42, #17
+
+### Human prefrontal cortex integrates distinct features of perceptual experience
+
+Wittmann MK, Dickson C, Shea N, Lau H, Fleming SM (2026). *Journal of Neuroscience*. [doi:10.1523/jneurosci.2181-25.2026](https://doi.org/10.1523/jneurosci.2181-25.2026). Paper, abstract only, **useful**.
+
+- **Question:** Does prefrontal cortex represent perceptual content during passive viewing, with no decision to make?
+- **Idea tested:** If PFC integrates features of experience, its signal should track distance in a joint color-motion space when both features change together.
+- **Data and method:** fMRI repetition suppression during passive viewing, 41 participants (9 males, 32 females). Stimuli varied in color and motion. (abstract only)
+- **Results:** (abstract only) Ventromedial PFC tracked distances in the two-feature color-motion space, but only when color and motion changed together, not when one changed alone. Bilateral perirhinal cortex showed the inverse pattern: color and motion repetition suppression only when one feature changed and the other stayed constant.
+- **Limits:** (abstract only; jneurosci.org returned 403 to our client and there is no PMC copy) Passive viewing of visible stimuli: there is no aware-versus-unaware contrast, so it shows PFC represents combined perceptual features, not that PFC is needed for awareness. fMRI adaptation is an indirect measure. No effect sizes in the abstract.
+- **For us:** Bears on the theory scorecard's posterior-versus-prefrontal items. 'Prefrontal involvement during passive viewing' is often scored as evidence for frontal theories and against report confounds; here it is conjunction-specific, which a no-report test must match. If we ever score this, the item is 'vmPFC tracks feature conjunctions without a task', not 'PFC is necessary for experience'. Candidate region split to test with the lattice/paralattice IDEAS entry (Boly et al. 2026).
+- **Touches:** theory_scorecard, theory_tests
 
 ### Integrated information and predictive processing theories of consciousness: An adversarial collaborative review
 
@@ -877,7 +889,7 @@ Botvinick et al. (1998). *Nature 391:756-756*. [doi:10.1038/35784](https://doi.o
 - **For us:** Evidence grade B in the constraint ledger; every theory on the scorecard is checked against it.
 - **Touches:** constraint_ledger, C53
 
-## Measuring consciousness (119)
+## Measuring consciousness (120)
 
 ### Bifurcation dynamics in a shared network beyond sensory areas characterize conscious auditory perception independently of report
 
@@ -1209,6 +1221,18 @@ Rossi Sebastiano A, Russo S, Poles K, Mannini F, Favaro J, Mikulan EP, Peila C, 
 - **Limits:** (abstract only; paywalled) Sample sizes and effect sizes not readable. sPCI from touch-evoked responses is not validated against TMS-PCI in infants. 'Trend' for the newborn sleep-wake difference.
 - **For us:** A case where a complexity measure tracks a developmental function, not the level of consciousness. Add to our list of known failure modes for complexity-as-consciousness measures (lz_slope; the surrogate gate in #8): complexity rises with bursting, which is a signal-shape property that a surrogate test should catch.
 - **Touches:** lz_slope, #8, constraint_ledger
+
+### Delayed changes in model-derived corticothalamic parameters after a 10-Hz tACS protocol in disorders of consciousness: an exploratory longitudinal neural field modelling study
+
+Nunez P, De Koninck BP, Congyu L, Duclos C, Gosseries O, Blain-Moraes S, Laureys S, De Beaumont L, Tewarie PKB (2026). *bioRxiv*. [doi:10.64898/2026.12.17.774779](https://doi.org/10.64898/2026.12.17.774779). Preprint, full text, **useful**.
+
+- **Question:** Can a corticothalamic neural field model fitted to resting EEG track loop-level changes during and after five days of 10-Hz tACS in acute disorders of consciousness?
+- **Idea tested:** tACS near the alpha resonance should strengthen corticothalamic coupling, visible as changed loop gains in a model fitted to each EEG session.
+- **Data and method:** 11 patients with acute DoC (active n = 6, sham n = 5, fixed-sequence allocation). High-density resting EEG before and after each of five daily 20-minute sessions, and at 24 hours and 7 days after. The Robinson corticothalamic model was fitted to the channel-averaged power spectrum (BrainTrak, MATLAB) giving six parameters plus an EMG term. Between-group comparisons by exact Mann-Whitney U with rank-biserial effect sizes; repeated-measures correlation with CRS-R. Code on GitHub (pablonuneznovo/tACS_Robinson).
+- **Results:** No between-group difference during the five stimulation days. At one week: corticothalamic loop gain S_CT r_rb = 0.733 (95% CI 0.200 to 1.000, uncorrected p = 0.0519) and intrathalamic gain S_IT r_rb = -0.733 (CI -1.000 to -0.200, p = 0.0519). After adjusting for session, only the synaptic decay rate alpha tracked CRS-R total (partial r = 0.330, p = 0.010), and arousal was the only subscale (partial r = 0.321, p = 0.012); alpha did not differ between groups. A 1-25 Hz refit kept the directions with smaller effects (S_CT r_rb = 0.533, p = 0.1775).
+- **Limits:** Exploratory, eleven patients, non-random fixed-sequence allocation, all p-values uncorrected and none of the one-week contrasts significant. The authors say the delayed contrast cannot be told apart from different spontaneous recovery in this sample. Parameters are fitted to the channel-averaged spectrum, so they summarise spectral shape; some parameters were not stable across repeated fits.
+- **For us:** A spectral-model marker: the parameter that tracked CRS-R (alpha, a synaptic decay rate) is fitted from the power spectrum, so before it counts as a consciousness marker it must beat a spectrum-only baseline, exactly as our nested-spectrum rule asks of complexity measures (lz_slope, surrogate_gate). Unlike Milinkovic et al., the model is fitted per session without diagnosis labels, so it passes the label-blind check. Too small to enter the constraint ledger.
+- **Touches:** lz_slope, surrogate_gate, constraint_ledger
 
 ### Electrophysiological markers of surprise-induced failures of visual and auditory awareness
 
@@ -2560,7 +2584,7 @@ Horikawa et al. (2013). *Science 340:639-642*. [doi:10.1126/science.1234330](htt
 - **For us:** Evidence grade B in the constraint ledger; every theory on the scorecard is checked against it.
 - **Touches:** constraint_ledger, C18
 
-## Drugs and anaesthesia (26)
+## Drugs and anaesthesia (27)
 
 ### Convergent transcriptomic and connectomic controllers of information integration and its anaesthetic breakdown across mammalian brains
 
@@ -2689,6 +2713,18 @@ Nikolič M, Froese T, Mediano PAM, Koudelka V, Horáček J, Tylš F, Páleníče
 - **Limits:** Small; diversity not tested against a spectral baseline.
 - **For us:** A within-subject case where a complexity measure tracks experience intensity while arousal stays wake-like. If the data were open it would be a #42-style test; ask whether gamma diversity survives band-power nesting.
 - **Touches:** Study 2, lz_slope
+
+### Reconciling discrepancies in psychedelic neuroimaging: A multi-site examination
+
+Moujaes F, Girn M, Roseman L, Spreng RN, Vollenweider FX, Nutt DJ, Anticevic A, Carhart-Harris RL, Preller KH (2026). *British Journal of Clinical Pharmacology*. [doi:10.1002/bcp.70970](https://doi.org/10.1002/bcp.70970). Paper, abstract only, **useful**.
+
+- **Question:** Why have the two leading psychedelic imaging sites reported nearly opposite effects of LSD and psilocybin on global brain connectivity (GBC)?
+- **Idea tested:** Reanalyse both sites' data under shared pipelines to see whether preprocessing explains the disagreement, and look at individual differences instead of only group means.
+- **Data and method:** Four resting-state fMRI datasets: LSD and psilocybin from Imperial College London (n = 20 LSD, 15 psilocybin) and the University of Zurich (n = 24 LSD, 23 psilocybin). Multiple preprocessing and analysis pipelines; group- and subject-level voxel-wise GBC; PCA on pooled drug-specific data. (abstract only)
+- **Results:** (abstract only) Preprocessing differences accounted for part of the divergence, but inconsistencies persisted. PCA showed substantial interindividual variability and shared spatial patterns across sites despite divergent group-level effects. Findings were more consistent for LSD than psilocybin; the psilocybin comparison is called preliminary because scan designs differed.
+- **Limits:** (abstract only; the Wiley page returned 403 to our client and there is no PMC copy) Limited to voxel-wise GBC. Small samples per site. The authors include both sites' leading groups, so this is an internal reconciliation, not an outside replication. No effect sizes are given in the abstract.
+- **For us:** A warning for IDEAS #5 and the entropic-brain line in PLAN.md: a group-mean psychedelic effect on a whole-brain measure can flip sign between good labs. Before we score any psilocybin complexity result (ds006110) as support, report subject-level effects and their spread, and check the result under at least two preprocessing pipelines. For A17 (theory disagreement map), psychedelics are a case where the data themselves disagree, not only the theories.
+- **Touches:** A17, constraint_ledger, IDEAS#5
 
 ### Spectral mapping reveals a resemblance of the anesthetic brain state to both sleep and coma
 

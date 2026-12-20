@@ -144,6 +144,21 @@ def draw(key, a):
             a.circle(*g(*p), 5, IND, None)
         a.line([(300, 80), (300, 300)], INK, 2.4)
         a.circle(300, 190, 15, AMB, None)
+    elif key == "psychedelic-connectivity-sites-disagree":   # two sites, opposite group arrows, one shared spread of people
+        for x0, up in ((70, True), (330, False)):
+            a.brain(x0, 60, 1.6)
+            ax = x0 + 96
+            if up:
+                a.arrow(ax, 222, ax, 170, IND, 3)
+            else:
+                a.arrow(ax, 170, ax, 222, IND, 3)
+        a.dashed([(60, 300), (540, 300)], MUTE, 2)
+        r = random.Random(12)
+        for i in range(26):
+            x = 80 + i * 17.5 + r.uniform(-4, 4)
+            y = 300 + r.gauss(0, 26)
+            a.circle(x, y, 5, IND_SOFT, IND, 1.6)
+        a.circle(80 + 17 * 17.5, 300 - 44, 6, AMB, None)
     elif key == "intrepid-an-adversarial-collaboration-of-iit-neu":  # a plan agreed in advance, boxes still empty
         a.rect(200, 70, 200, 250, CARD, 12)
         a.rect(255, 56, 90, 30, AMB_SOFT, 8, INK)
@@ -493,6 +508,7 @@ def draw(key, a):
 
 
 ALT = {
+    "psychedelic-connectivity-sites-disagree": "Two schematic brains, one with an arrow pointing up and one with an arrow pointing down, above a dashed line with a wide scatter of small dots on both sides of it, one dot in amber.",
     "milinkovic-digital-twins-psilocybin-doc": "A pale figure beside a model brain wired as a network with two broken links; an arrow pulses into one node, and the echo that comes out is richer than a faint one above it.",
     "phan-sentience-engineering": "A computer chip with an arrow to twelve tall bar outlines, each filled only about halfway, except one filled almost to the top.",
     "onoda-local-phi-nrem": "Four filled squares all joined by lines above dense rows of spike ticks, an arrow, then the same four squares pale and barely joined above sparse ticks.",

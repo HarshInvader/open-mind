@@ -125,3 +125,12 @@ Source: arXiv:2609.33366 (doi:10.48550/arXiv.2609.33366, full text read). Their 
 - **What is untested.** Whether the Phi proxies in phi_proxy tell a system from its behaviour-identical twin. A proxy that scores them the same tracks behaviour, not IIT's Phi.
 - **Open data.** The Zenodo certificates and scripts; small enough for the laptop.
 - **Bears on a current study.** phi_proxy, as an extra planted case if that line reopens; it needs a sealed prereg first.
+
+## Added 2026-12-20 (paper watch)
+
+### Subject-level spread and a second pipeline before the psilocybin arm counts (bears on IDEAS #5 and A17)
+
+- **Source.** Moujaes, ... Carhart-Harris, Preller 2026, Br J Clin Pharmacol, doi:10.1002/bcp.70970 (abstract only). London and Zurich found nearly opposite LSD and psilocybin effects on global brain connectivity; shared pipelines closed only part of the gap, and PCA showed large person-to-person variability with shared spatial patterns across sites.
+- **What is untested.** Whether a complexity rise under psilocybin in ds006110 (IDEAS #5) holds per subject and under a second preprocessing pipeline, or only as a group mean from one pipeline.
+- **Open data.** OpenNeuro ds006110 (EEG, already listed in #5); no new data.
+- **Bears on a current study.** Adds two checks to #5 if it is preregistered: report the share of subjects whose effect goes the predicted way, and rerun with a second, pre-named pipeline. For A17, psychedelics join the list of cases where the data disagree, not only the theories.

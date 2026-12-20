@@ -1,6 +1,6 @@
 {
  "_about": "Open Mind paper library. One record per paper or dataset. read_depth says whether the full text or only the abstract was read. verified=true means the DOI was opened and its title and authors matched (Crossref or DataCite, 2026-11-19); numbers come from the text that was read. Generated LIBRARY.md and site/library.html read this file.",
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "topics": [
   "Theories tested",
   "Measuring consciousness",
@@ -6493,6 +6493,92 @@
    "limits": "(abstract only) No data; the publisher page refused our client.",
    "ideas_for_us": "Context. Decoding stimulus content is not evidence of awareness unless it survives the unconscious-processing controls our perception studies use (the stimulus-bound and below-the-cut results). Worth citing if we ever score a DoC marker.",
    "source_opened": "abstract (Europe PMC record 43197977; neurology.org returned 403)"
+  },
+  {
+   "kind": "Paper",
+   "in_news": true,
+   "verified": true,
+   "added": "2026-12-20",
+   "touches": [
+    "A17",
+    "constraint_ledger",
+    "IDEAS#5"
+   ],
+   "url": "https://doi.org/10.1002/bcp.70970",
+   "id": "moujaes-2026-psychedelic-gbc-multisite",
+   "relevance": "useful",
+   "topic": "Drugs and anaesthesia",
+   "title": "Reconciling discrepancies in psychedelic neuroimaging: A multi-site examination",
+   "authors": "Moujaes F, Girn M, Roseman L, Spreng RN, Vollenweider FX, Nutt DJ, Anticevic A, Carhart-Harris RL, Preller KH",
+   "year": 2026,
+   "venue": "British Journal of Clinical Pharmacology",
+   "doi": "10.1002/bcp.70970",
+   "date": "2026-12-18",
+   "read_depth": "abstract",
+   "question": "Why have the two leading psychedelic imaging sites reported nearly opposite effects of LSD and psilocybin on global brain connectivity (GBC)?",
+   "tried": "Reanalyse both sites' data under shared pipelines to see whether preprocessing explains the disagreement, and look at individual differences instead of only group means.",
+   "method_data": "Four resting-state fMRI datasets: LSD and psilocybin from Imperial College London (n = 20 LSD, 15 psilocybin) and the University of Zurich (n = 24 LSD, 23 psilocybin). Multiple preprocessing and analysis pipelines; group- and subject-level voxel-wise GBC; PCA on pooled drug-specific data. (abstract only)",
+   "key_results": "(abstract only) Preprocessing differences accounted for part of the divergence, but inconsistencies persisted. PCA showed substantial interindividual variability and shared spatial patterns across sites despite divergent group-level effects. Findings were more consistent for LSD than psilocybin; the psilocybin comparison is called preliminary because scan designs differed.",
+   "limits": "(abstract only; the Wiley page returned 403 to our client and there is no PMC copy) Limited to voxel-wise GBC. Small samples per site. The authors include both sites' leading groups, so this is an internal reconciliation, not an outside replication. No effect sizes are given in the abstract.",
+   "ideas_for_us": "A warning for IDEAS #5 and the entropic-brain line in PLAN.md: a group-mean psychedelic effect on a whole-brain measure can flip sign between good labs. Before we score any psilocybin complexity result (ds006110) as support, report subject-level effects and their spread, and check the result under at least two preprocessing pipelines. For A17 (theory disagreement map), psychedelics are a case where the data themselves disagree, not only the theories.",
+   "source_opened": "abstract (Europe PMC record 43212850; bpspubs.onlinelibrary.wiley.com returned 403)"
+  },
+  {
+   "kind": "Paper",
+   "in_news": false,
+   "verified": true,
+   "added": "2026-12-20",
+   "touches": [
+    "theory_scorecard",
+    "theory_tests"
+   ],
+   "url": "https://doi.org/10.1523/jneurosci.2181-25.2026",
+   "id": "wittmann-2026-vmpfc-integrates-perceptual-features",
+   "relevance": "useful",
+   "topic": "Theories tested",
+   "title": "Human prefrontal cortex integrates distinct features of perceptual experience",
+   "authors": "Wittmann MK, Dickson C, Shea N, Lau H, Fleming SM",
+   "year": 2026,
+   "venue": "Journal of Neuroscience",
+   "doi": "10.1523/jneurosci.2181-25.2026",
+   "date": "2026-12-17",
+   "read_depth": "abstract",
+   "question": "Does prefrontal cortex represent perceptual content during passive viewing, with no decision to make?",
+   "tried": "If PFC integrates features of experience, its signal should track distance in a joint color-motion space when both features change together.",
+   "method_data": "fMRI repetition suppression during passive viewing, 41 participants (9 males, 32 females). Stimuli varied in color and motion. (abstract only)",
+   "key_results": "(abstract only) Ventromedial PFC tracked distances in the two-feature color-motion space, but only when color and motion changed together, not when one changed alone. Bilateral perirhinal cortex showed the inverse pattern: color and motion repetition suppression only when one feature changed and the other stayed constant.",
+   "limits": "(abstract only; jneurosci.org returned 403 to our client and there is no PMC copy) Passive viewing of visible stimuli: there is no aware-versus-unaware contrast, so it shows PFC represents combined perceptual features, not that PFC is needed for awareness. fMRI adaptation is an indirect measure. No effect sizes in the abstract.",
+   "ideas_for_us": "Bears on the theory scorecard's posterior-versus-prefrontal items. 'Prefrontal involvement during passive viewing' is often scored as evidence for frontal theories and against report confounds; here it is conjunction-specific, which a no-report test must match. If we ever score this, the item is 'vmPFC tracks feature conjunctions without a task', not 'PFC is necessary for experience'. Candidate region split to test with the lattice/paralattice IDEAS entry (Boly et al. 2026).",
+   "source_opened": "abstract (Europe PMC record 43206130; jneurosci.org returned 403)"
+  },
+  {
+   "kind": "Preprint",
+   "in_news": false,
+   "verified": true,
+   "added": "2026-12-20",
+   "touches": [
+    "lz_slope",
+    "surrogate_gate",
+    "constraint_ledger"
+   ],
+   "url": "https://doi.org/10.64898/2026.12.17.774779",
+   "id": "nunez-2026-tacs-corticothalamic-nfm-doc",
+   "relevance": "useful",
+   "topic": "Measuring consciousness",
+   "title": "Delayed changes in model-derived corticothalamic parameters after a 10-Hz tACS protocol in disorders of consciousness: an exploratory longitudinal neural field modelling study",
+   "authors": "Nunez P, De Koninck BP, Congyu L, Duclos C, Gosseries O, Blain-Moraes S, Laureys S, De Beaumont L, Tewarie PKB",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "doi": "10.64898/2026.12.17.774779",
+   "date": "2026-12-18",
+   "read_depth": "full",
+   "question": "Can a corticothalamic neural field model fitted to resting EEG track loop-level changes during and after five days of 10-Hz tACS in acute disorders of consciousness?",
+   "tried": "tACS near the alpha resonance should strengthen corticothalamic coupling, visible as changed loop gains in a model fitted to each EEG session.",
+   "method_data": "11 patients with acute DoC (active n = 6, sham n = 5, fixed-sequence allocation). High-density resting EEG before and after each of five daily 20-minute sessions, and at 24 hours and 7 days after. The Robinson corticothalamic model was fitted to the channel-averaged power spectrum (BrainTrak, MATLAB) giving six parameters plus an EMG term. Between-group comparisons by exact Mann-Whitney U with rank-biserial effect sizes; repeated-measures correlation with CRS-R. Code on GitHub (pablonuneznovo/tACS_Robinson).",
+   "key_results": "No between-group difference during the five stimulation days. At one week: corticothalamic loop gain S_CT r_rb = 0.733 (95% CI 0.200 to 1.000, uncorrected p = 0.0519) and intrathalamic gain S_IT r_rb = -0.733 (CI -1.000 to -0.200, p = 0.0519). After adjusting for session, only the synaptic decay rate alpha tracked CRS-R total (partial r = 0.330, p = 0.010), and arousal was the only subscale (partial r = 0.321, p = 0.012); alpha did not differ between groups. A 1-25 Hz refit kept the directions with smaller effects (S_CT r_rb = 0.533, p = 0.1775).",
+   "limits": "Exploratory, eleven patients, non-random fixed-sequence allocation, all p-values uncorrected and none of the one-week contrasts significant. The authors say the delayed contrast cannot be told apart from different spontaneous recovery in this sample. Parameters are fitted to the channel-averaged spectrum, so they summarise spectral shape; some parameters were not stable across repeated fits.",
+   "ideas_for_us": "A spectral-model marker: the parameter that tracked CRS-R (alpha, a synaptic decay rate) is fitted from the power spectrum, so before it counts as a consciousness marker it must beat a spectrum-only baseline, exactly as our nested-spectrum rule asks of complexity measures (lz_slope, surrogate_gate). Unlike Milinkovic et al., the model is fitted per session without diagnosis labels, so it passes the label-blind check. Too small to enter the constraint ledger.",
+   "source_opened": "full text (bioRxiv PDF, CC BY 4.0)"
   }
  ]
 }
