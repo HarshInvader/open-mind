@@ -134,3 +134,12 @@ Source: arXiv:2609.33366 (doi:10.48550/arXiv.2609.33366, full text read). Their 
 - **What is untested.** Whether a complexity rise under psilocybin in ds006110 (IDEAS #5) holds per subject and under a second preprocessing pipeline, or only as a group mean from one pipeline.
 - **Open data.** OpenNeuro ds006110 (EEG, already listed in #5); no new data.
 - **Bears on a current study.** Adds two checks to #5 if it is preregistered: report the share of subjects whose effect goes the predicted way, and rerun with a second, pre-named pipeline. For A17, psychedelics join the list of cases where the data disagree, not only the theories.
+
+## Added 2026-12-22 (paper watch)
+
+### Check a dream marker within "feeling asleep" reports only (bears on IDEAS #2-#4 and DREAM #42)
+
+- **Source.** Wu, ... Tononi, Perogamvros 2026, Research Square, doi:10.21203/rs.3.rs-12116248/v1 (full text; preprint). Across 403 N2 awakenings in 88 people, thought intensity raised the odds of reporting "I was awake" (OR 1.48) and perceptual intensity lowered them (OR 0.68). In an exploratory 12-person source analysis, feeling-awake reports had more relative 18.5-48.5 Hz power, maximal frontally and left temporo-parietally.
+- **What is untested.** Whether a posterior-gamma "experience vs no experience" marker survives when feeling-awake reports are removed, i.e. whether it tracks having an experience or partly tracks thought-like content and lighter sleep.
+- **Open data.** DREAM packages, if they carry the awake/asleep question (to check per package). The Wisconsin data may overlap the DREAM Tononi set, which is in our exposed tier, so this would not be an independent test.
+- **Bears on a current study.** No running study. #42 is unchanged, because its frozen spectral baseline already includes 20-50 Hz power. Add as a pre-named secondary check in any later DREAM prereg.

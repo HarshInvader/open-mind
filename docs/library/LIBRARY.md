@@ -1,8 +1,8 @@
 # Open Mind library
 
-Generated from `library.json` on 2026-12-20. Do not edit by hand.
+Generated from `library.json` on 2026-12-22. Do not edit by hand.
 
-258 entries: 57 read in full, 201 from the abstract only. Every DOI was opened and its title and authors checked.
+259 entries: 58 read in full, 201 from the abstract only. Every DOI was opened and its title and authors checked.
 
 Relevance: **core** bears on a current study; **useful** may shape one; **context** is background.
 
@@ -1893,7 +1893,7 @@ Edlow BL, Fecchio M, Freeman HJ, Rapalino O, Cash SS, Young MJ (2026). *Cortex*.
 
 ### Covert consciousness is not cognitive motor dissociation and the vegetative state is not a state of mind
 
-Monti M, Schnakers C, Schiff N, Bodien Y (2026). *PsyArXiv (v2, 30 Oct 2026)*. [doi:10.31234/osf.io/kzt7j_v2](https://doi.org/10.31234/osf.io/kzt7j_v2). Preprint, abstract only, **context**.
+Monti M, Schnakers C, Schiff N, Bodien Y (2026). *Brain (published 21 Dec 2026; preprint PsyArXiv 10.31234/osf.io/kzt7j_v2)*. [doi:10.1093/brain/awag451](https://doi.org/10.1093/brain/awag451). Paper, abstract only, **context**.
 
 - **Question:** Is DoC nosology coherent once covert consciousness is known?
 - **Idea tested:** Diagnostic categories mix inferred experience with observed behaviour; CC and CMD identify different patients.
@@ -2295,7 +2295,7 @@ Vogel EK, Luck SJ, Shapiro KL (1998). *Journal of Experimental Psychology: Human
 - **For us:** Background for which ERPs should not differ in a T2 identification contrast.
 - **Touches:** hypothesis-generator
 
-## Sleep and dreams (25)
+## Sleep and dreams (26)
 
 ### Cross-Laboratory Validation of EEG Classification of Reported Dream Experience
 
@@ -2399,6 +2399,18 @@ Kemp B, et al. (2018). *PhysioNet*. [doi:10.13026/C2X676](https://doi.org/10.130
 - **Limits:** Two EEG channels only; no dream reports.
 - **For us:** Our main arousal-axis dataset; any new marker should be scored here first.
 - **Touches:** Study 2, lz_slope, nonequilibrium
+
+### Am I a man dreaming I am a butterfly? Phenomenological and EEG correlates of feeling awake during NREM sleep
+
+Wu F, Rochas V, Mammeri K, Cini E, Bayer L, Tononi G, Perogamvros L (2026). *Research Square*. [doi:10.21203/rs.3.rs-12116248/v1](https://doi.org/10.21203/rs.3.rs-12116248/v1). Preprint, full text, **useful**.
+
+- **Question:** When people woken from N2 sleep say they were awake, what was their experience like, and how did their EEG differ from times they say they were asleep?
+- **Idea tested:** Perceptual and thought-like content push the sleep-wake judgement in opposite directions: vivid perception feels like sleep, thinking feels like being awake. A metacognitive-inference account.
+- **Data and method:** Serial awakenings at the University of Wisconsin-Madison with PSG and 256-channel EEG. 88 healthy adults, 403 N2 awakenings with recalled experience (51 'feeling awake', 352 'feeling asleep'). Ratings of perceptual and thought intensity (0-5) and valence. Binomial GLMMs with a subject random intercept. Exploratory source-level power (sLORETA on fsaverage, multitaper 1-50 Hz, relative power, last 30 s) in the 12 participants with at least one trial of each kind (16 vs 28 trials), TFCE cluster test with 500 permutations.
+- **Results:** In the joint model, higher perceptual intensity lowered the odds of feeling awake (OR 0.68, 95% CI 0.55-0.86, p 0.001) and higher thought intensity raised them (OR 1.48, 1.16-1.90, p 0.002); the two coefficients differ (Wald z 4.24). Thought and perception ratings were not correlated within people (r 0.058). Feeling-awake trials were 12.7% of N2 reports with recall, against 2.5% (5 of 197) in REM. Valence (OR 0.81, p 0.30) and time of night (p 0.65) did not matter. Feeling-awake trials had more relative 18.5-48.5 Hz power across broad cortex, maximal in bilateral frontal and left temporo-parietal regions (min p 0.026), with no significant occipital difference.
+- **Limits:** Preprint, not peer reviewed. One lab. The EEG contrast is exploratory and rests on 12 people and 44 trials. Ratings are retrospective and coarse (0-5). Relative power was normalised per condition, and the authors report no arousals on visual inspection but no muscle-artefact control beyond ICA, which matters for frontal and temporal gamma. Correlational: it cannot say whether thinking causes the awake judgement.
+- **For us:** A named confound for the dream-marker ideas (IDEAS #2-#4) and for #42: high-frequency power that seems to mark 'experience' may partly mark thought-like content or the sense of being awake. Our frozen spectral baseline (20-50 Hz power) already absorbs this band; if a later DREAM study uses the awake/asleep answer, a posterior-gamma marker of experience should be checked within 'feeling asleep' trials only. The Wisconsin set may overlap the DREAM Tononi set, so it is not independent of our exposed tier. See IDEAS (2026-12-22).
+- **Touches:** #42, IDEAS #2, IDEAS #4
 
 ### Intra-thalamic coordination maintains arousability in slow-wave sleep
 

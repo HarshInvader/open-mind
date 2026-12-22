@@ -144,6 +144,21 @@ def draw(key, a):
             a.circle(*g(*p), 5, IND, None)
         a.line([(300, 80), (300, 300)], INK, 2.4)
         a.circle(300, 190, 15, AMB, None)
+    elif key == "thinking-feels-like-being-awake":   # two awakenings: thought bubble with fast frontal waves, picture bubble with none
+        f = a.brain(30, 170, 1.75)
+        for k, (px, py) in enumerate(((22, 26), (34, 16))):   # fast waves at the front (front is on the left)
+            x, y = f(px, py)
+            a.trace(x - 16, y, 32, wave(4, 5, k), IND, 2.2)
+        a.bubble(40, 50, 190, 96, CARD, INK, "left")
+        a.lines(62, 80, 150, 3, IND, 18)
+        a.circle(214, 66, 7, AMB, None)   # the "awake" report
+        g = a.brain(330, 170, 1.75)
+        x, y = g(30, 36)
+        a.trace(x - 20, y, 40, wave(7, 30), MUTE, 2)
+        a.bubble(340, 50, 200, 96, CARD, INK, "left")
+        a.poly([(360, 132), (410, 82), (446, 116), (476, 92), (526, 132)], IND_SOFT, IND, 2.2)   # a seen scene: hills
+        a.circle(500, 74, 10, None, IND, 2.2)
+        a.dashed([(300, 60), (300, 320)], MUTE, 2)
     elif key == "psychedelic-connectivity-sites-disagree":   # two sites, opposite group arrows, one shared spread of people
         for x0, up in ((70, True), (330, False)):
             a.brain(x0, 60, 1.6)
@@ -508,6 +523,7 @@ def draw(key, a):
 
 
 ALT = {
+    "thinking-feels-like-being-awake": "Two schematic brains side by side. On the left, small fast waves at the front and a thought bubble of text-like strokes with an amber dot; on the right, one slow wave and a bubble holding a simple picture of hills and a sun.",
     "psychedelic-connectivity-sites-disagree": "Two schematic brains, one with an arrow pointing up and one with an arrow pointing down, above a dashed line with a wide scatter of small dots on both sides of it, one dot in amber.",
     "milinkovic-digital-twins-psilocybin-doc": "A pale figure beside a model brain wired as a network with two broken links; an arrow pulses into one node, and the echo that comes out is richer than a faint one above it.",
     "phan-sentience-engineering": "A computer chip with an arrow to twelve tall bar outlines, each filled only about halfway, except one filled almost to the top.",

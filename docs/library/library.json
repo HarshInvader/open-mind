@@ -1,6 +1,6 @@
 {
  "_about": "Open Mind paper library. One record per paper or dataset. read_depth says whether the full text or only the abstract was read. verified=true means the DOI was opened and its title and authors matched (Crossref or DataCite, 2026-11-19); numbers come from the text that was read. Generated LIBRARY.md and site/library.html read this file.",
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "topics": [
   "Theories tested",
   "Measuring consciousness",
@@ -685,10 +685,10 @@
    "title": "Covert consciousness is not cognitive motor dissociation and the vegetative state is not a state of mind",
    "authors": "Monti M, Schnakers C, Schiff N, Bodien Y",
    "year": 2026,
-   "venue": "PsyArXiv (v2, 30 Oct 2026)",
-   "doi": "10.31234/osf.io/kzt7j_v2",
-   "url": "https://doi.org/10.31234/osf.io/kzt7j_v2",
-   "kind": "Preprint",
+   "venue": "Brain (published 21 Dec 2026; preprint PsyArXiv 10.31234/osf.io/kzt7j_v2)",
+   "doi": "10.1093/brain/awag451",
+   "url": "https://doi.org/10.1093/brain/awag451",
+   "kind": "Paper",
    "topic": "Measuring consciousness",
    "read_depth": "abstract",
    "question": "Is DoC nosology coherent once covert consciousness is known?",
@@ -704,7 +704,10 @@
    "relevance": "context",
    "in_news": false,
    "added": "2026-11-19",
-   "verified": true
+   "verified": true,
+   "date": "2026-12-21",
+   "updated": "2026-12-22",
+   "source_opened": "Crossref record and abstract (academic.oup.com returned 403); accepted manuscript licensed CC BY-NC 4.0"
   },
   {
    "id": "edlow-2026-methylphenidate-doc",
@@ -6579,6 +6582,35 @@
    "limits": "Exploratory, eleven patients, non-random fixed-sequence allocation, all p-values uncorrected and none of the one-week contrasts significant. The authors say the delayed contrast cannot be told apart from different spontaneous recovery in this sample. Parameters are fitted to the channel-averaged spectrum, so they summarise spectral shape; some parameters were not stable across repeated fits.",
    "ideas_for_us": "A spectral-model marker: the parameter that tracked CRS-R (alpha, a synaptic decay rate) is fitted from the power spectrum, so before it counts as a consciousness marker it must beat a spectrum-only baseline, exactly as our nested-spectrum rule asks of complexity measures (lz_slope, surrogate_gate). Unlike Milinkovic et al., the model is fitted per session without diagnosis labels, so it passes the label-blind check. Too small to enter the constraint ledger.",
    "source_opened": "full text (bioRxiv PDF, CC BY 4.0)"
+  },
+  {
+   "kind": "Preprint",
+   "in_news": true,
+   "verified": true,
+   "added": "2026-12-22",
+   "touches": [
+    "#42",
+    "IDEAS #2",
+    "IDEAS #4"
+   ],
+   "url": "https://doi.org/10.21203/rs.3.rs-12116248/v1",
+   "id": "wu-2026-feeling-awake-nrem",
+   "relevance": "useful",
+   "topic": "Sleep and dreams",
+   "title": "Am I a man dreaming I am a butterfly? Phenomenological and EEG correlates of feeling awake during NREM sleep",
+   "authors": "Wu F, Rochas V, Mammeri K, Cini E, Bayer L, Tononi G, Perogamvros L",
+   "year": 2026,
+   "venue": "Research Square",
+   "doi": "10.21203/rs.3.rs-12116248/v1",
+   "date": "2026-12-20",
+   "read_depth": "full",
+   "question": "When people woken from N2 sleep say they were awake, what was their experience like, and how did their EEG differ from times they say they were asleep?",
+   "tried": "Perceptual and thought-like content push the sleep-wake judgement in opposite directions: vivid perception feels like sleep, thinking feels like being awake. A metacognitive-inference account.",
+   "method_data": "Serial awakenings at the University of Wisconsin-Madison with PSG and 256-channel EEG. 88 healthy adults, 403 N2 awakenings with recalled experience (51 'feeling awake', 352 'feeling asleep'). Ratings of perceptual and thought intensity (0-5) and valence. Binomial GLMMs with a subject random intercept. Exploratory source-level power (sLORETA on fsaverage, multitaper 1-50 Hz, relative power, last 30 s) in the 12 participants with at least one trial of each kind (16 vs 28 trials), TFCE cluster test with 500 permutations.",
+   "key_results": "In the joint model, higher perceptual intensity lowered the odds of feeling awake (OR 0.68, 95% CI 0.55-0.86, p 0.001) and higher thought intensity raised them (OR 1.48, 1.16-1.90, p 0.002); the two coefficients differ (Wald z 4.24). Thought and perception ratings were not correlated within people (r 0.058). Feeling-awake trials were 12.7% of N2 reports with recall, against 2.5% (5 of 197) in REM. Valence (OR 0.81, p 0.30) and time of night (p 0.65) did not matter. Feeling-awake trials had more relative 18.5-48.5 Hz power across broad cortex, maximal in bilateral frontal and left temporo-parietal regions (min p 0.026), with no significant occipital difference.",
+   "limits": "Preprint, not peer reviewed. One lab. The EEG contrast is exploratory and rests on 12 people and 44 trials. Ratings are retrospective and coarse (0-5). Relative power was normalised per condition, and the authors report no arousals on visual inspection but no muscle-artefact control beyond ICA, which matters for frontal and temporal gamma. Correlational: it cannot say whether thinking causes the awake judgement.",
+   "ideas_for_us": "A named confound for the dream-marker ideas (IDEAS #2-#4) and for #42: high-frequency power that seems to mark 'experience' may partly mark thought-like content or the sense of being awake. Our frozen spectral baseline (20-50 Hz power) already absorbs this band; if a later DREAM study uses the awake/asleep answer, a posterior-gamma marker of experience should be checked within 'feeling asleep' trials only. The Wisconsin set may overlap the DREAM Tononi set, so it is not independent of our exposed tier. See IDEAS (2026-12-22).",
+   "source_opened": "full text (researchsquare.com HTML, CC BY 4.0)"
   }
  ]
 }

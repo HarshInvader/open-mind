@@ -763,6 +763,26 @@
   },
   "items": [
     {
+      "id": "thinking-feels-like-being-awake",
+      "section": "latest",
+      "date": "2026-12-20",
+      "kind": "Preprint",
+      "head": "Woken from light sleep, people who were thinking say they were awake, and people who were seeing a dream say they were asleep (Wu, ... Tononi, Perogamvros)",
+      "who": "Wu F, Rochas V, Mammeri K, Cini E, Bayer L, Tononi G, Perogamvros L",
+      "venue": "Research Square",
+      "url": "https://doi.org/10.21203/rs.3.rs-12116248/v1",
+      "verified": true,
+      "gist": "Across 403 awakenings, thought-like experience raised the odds of 'I was awake' and vivid perception lowered them; the awake reports came with more fast brain activity at the front.",
+      "plain": "Some people insist they were awake when the sleep recording says they were asleep. This study woke 88 people from light sleep, many times a night, and asked what was going through their mind and whether they had been awake. When the experience was mostly thinking, people were more likely to say they had been awake. When it was mostly seeing and hearing, like a film, they said they had been asleep. In a small group, the 'awake' reports came with more fast brain waves over the front and side of the head. So feeling awake during sleep may say less about being awake and more about the kind of dream. The brain part is small and exploratory, and it is a preprint from one lab.",
+      "tech": "Serial awakenings from N2, 256-channel EEG, 88 adults, 403 reports with recall (51 feeling awake). Joint binomial GLMM with subject intercept: perceptual intensity OR 0.68 (95% CI 0.55-0.86), thought intensity OR 1.48 (1.16-1.90); coefficients differ (Wald z 4.24). Feeling-awake reports were 12.7% of N2 reports, 2.5% of REM reports. Exploratory sLORETA source power in 12 participants (16 vs 28 trials): more relative 18.5-48.5 Hz power, maximal bilateral frontal and left temporo-parietal (TFCE, min p 0.026), nothing significant occipitally. Limits: one lab, a 12-person EEG contrast, coarse retrospective ratings, and frontal-temporal gamma that could carry muscle activity. Read in full (Research Square, CC BY).",
+      "borrow": "It names a confound for our dream-marker ideas (IDEAS #2-#4) and DREAM #42: fast activity that seems to mark 'having an experience' may partly mark thinking, or the sense of being awake. Our frozen spectral baseline already includes 20-50 Hz power, so #42's design is unchanged. If a later DREAM study scores a posterior-gamma marker, it should also be run within 'feeling asleep' reports only. This would be a check inside a future prereg, not a new sealed test.",
+      "status": "context",
+      "topic": "Sleep and dreams",
+      "library_ids": [
+        "wu-2026-feeling-awake-nrem"
+      ]
+    },
+    {
       "id": "psychedelic-connectivity-sites-disagree",
       "section": "latest",
       "date": "2026-12-18",
