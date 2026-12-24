@@ -144,6 +144,21 @@ def draw(key, a):
             a.circle(*g(*p), 5, IND, None)
         a.line([(300, 80), (300, 300)], INK, 2.4)
         a.circle(300, 190, 15, AMB, None)
+    elif key == "j-space-predicts-workspace-network":   # a layer stack, its middle band linked to lit hubs at the back-top and front of a brain
+        for i in range(7):
+            y = 80 + i * 34
+            mid = 2 <= i <= 4
+            a.rect(50, y, 150, 22, IND_SOFT if mid else CARD, 5, IND if mid else MUTE, 2)
+        a.circle(125, 191, 6, AMB, None)
+        f = a.brain(300, 110, 2.1)
+        for px, py, r in ((96, 22, 13), (82, 12, 10), (28, 16, 11)):   # precuneus/angular (back, right) and superior frontal (left)
+            x, y = f(px, py)
+            a.circle(x, y, r, IND_SOFT, IND, 2.2)
+        x, y = f(96, 22)
+        a.dashed([(206, 191), (x - 14, y + 4)], IND, 2.2)
+        x, y = f(28, 16)
+        a.dashed([(206, 180), (x - 12, y + 6)], IND, 2.2)
+        a.trace(320, 330, 220, wave(4, 40), MUTE, 2)
     elif key == "thinking-feels-like-being-awake":   # two awakenings: thought bubble with fast frontal waves, picture bubble with none
         f = a.brain(30, 170, 1.75)
         for k, (px, py) in enumerate(((22, 26), (34, 16))):   # fast waves at the front (front is on the left)
@@ -523,6 +538,7 @@ def draw(key, a):
 
 
 ALT = {
+    "j-space-predicts-workspace-network": "A stack of seven layers with the middle three shaded and an amber dot, joined by dashed lines to three shaded spots on a schematic brain, two at the top back and one at the front, above a faint wave.",
     "thinking-feels-like-being-awake": "Two schematic brains side by side. On the left, small fast waves at the front and a thought bubble of text-like strokes with an amber dot; on the right, one slow wave and a bubble holding a simple picture of hills and a sun.",
     "psychedelic-connectivity-sites-disagree": "Two schematic brains, one with an arrow pointing up and one with an arrow pointing down, above a dashed line with a wide scatter of small dots on both sides of it, one dot in amber.",
     "milinkovic-digital-twins-psilocybin-doc": "A pale figure beside a model brain wired as a network with two broken links; an arrow pulses into one node, and the echo that comes out is richer than a faint one above it.",

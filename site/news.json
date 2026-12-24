@@ -763,6 +763,27 @@
   },
   "items": [
     {
+      "id": "j-space-predicts-workspace-network",
+      "section": "latest",
+      "date": "2026-12-23",
+      "kind": "Preprint",
+      "head": "The part of a language model that holds what it could report best predicts the brain's parietal and frontal hubs during stories, but only by a small margin (Orhan, ... Naccache, Dehaene)",
+      "who": "Orhan P, Bonnasse-Gahot L, Jeantin L, Thual A, Thirion B, Cohen L, Naccache L, Dehaene S",
+      "venue": "arXiv",
+      "url": "https://doi.org/10.48550/arXiv.2612.38943",
+      "verified": true,
+      "gist": "A model's 'reportable' subspace predicted angular gyrus, precuneus and frontal activity beyond language features in 12 people hearing or reading stories, adding about 3% of the explainable signal.",
+      "plain": "Earlier this year, researchers found a small part of language models that holds what the model could say if asked. It behaves a bit like the brain's 'global workspace', the network some scientists think makes information conscious. This team, led by Stanislas Dehaene and Lionel Naccache, asked whether that part of a model matches the brain. They ran a model over the same stories that people heard or read in a brain scanner. The model's reportable part predicted activity in a network at the back and top of the brain and in the front, beyond what sound, words and grammar predicted. The extra was small, and the people were not tested on what they were or were not aware of. So the study shows a link between the model's reportable part and the brain's high-level hubs, not that either is conscious.",
+      "tech": "Qwen3.6-27B J-space (25 Jacobian-lens vectors) versus fMRI in Cephalonauts One (3 people, about 30 h each) and Deniz et al. 2019 (9 people, listening and reading). Searchlight RSA, one parameter per feature set, cross-validated across runs. LLM features added 14% of noise ceiling beyond controls; J-space and residual shared 9.3%; J-space added 2.9% (max 6.0%, precuneus), above a 23-shift mismatch control (p 0.042). Unique J-space regions: angular gyrus, superior frontal gyrus, precuneus, parahippocampal cortex. Listening and reading maps correlated at r 0.94. Across 24 LLMs, each model's own unique J-space part (1.8-5.4%) did not track MMLU (rho -0.24); only the part beyond Qwen3.6-27B's residual did (rho 0.93). Limits: correlational, no aware-versus-unaware contrast, and no random-subframe control. Read in full (arXiv).",
+      "borrow": "It bears on our AI sub-project. For AI1 (the transfer ledger), it is brain-side support for the Gurnee workspace analogy, but the brain network comes from story comprehension, not from an awareness contrast. So it does not change the human validation status we score. For AI4 (workspace audit), it suggests a check we can run: does a random subspace of the same size from the same middle layers predict the same regions as well? If it does, the result reflects network depth, not reportability. That check is a candidate for a sealed test, if the J-lens code and the fMRI data turn out to be available.",
+      "status": "context",
+      "topic": "AI",
+      "library_ids": [
+        "orhan-2026-j-space-brain-gnw",
+        "gurnee-2026-jacobian-lens-workspace"
+      ]
+    },
+    {
       "id": "thinking-feels-like-being-awake",
       "section": "latest",
       "date": "2026-12-20",

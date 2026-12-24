@@ -1,8 +1,8 @@
 # Open Mind library
 
-Generated from `library.json` on 2026-12-22. Do not edit by hand.
+Generated from `library.json` on 2026-12-24. Do not edit by hand.
 
-259 entries: 58 read in full, 201 from the abstract only. Every DOI was opened and its title and authors checked.
+262 entries: 61 read in full, 201 from the abstract only. Every DOI was opened and its title and authors checked.
 
 Relevance: **core** bears on a current study; **useful** may shape one; **context** is background.
 
@@ -889,7 +889,7 @@ Botvinick et al. (1998). *Nature 391:756-756*. [doi:10.1038/35784](https://doi.o
 - **For us:** Evidence grade B in the constraint ledger; every theory on the scorecard is checked against it.
 - **Touches:** constraint_ledger, C53
 
-## Measuring consciousness (120)
+## Measuring consciousness (121)
 
 ### Bifurcation dynamics in a shared network beyond sensory areas characterize conscious auditory perception independently of report
 
@@ -1185,6 +1185,18 @@ Skipper JI, Blackburne G, Cooper G, Jaglinska M, Jedlovszky K, Kuc J, McAlpine R
 - **Results:** No location significant in all ten maps; maps related selectively to aspects of consciousness; graded mixtures of maps predicted held-out papers' regions better than single maps or on/off combinations.
 - **Limits:** Abstract only. 'No core' rests partly on a failed conjunction across ten maps, an absence-of-evidence inference whose sensitivity is not stated in the abstract. Licence CC BY-NC-ND (no figure reuse).
 - **For us:** Self and ego are related to consciousness, not the same. Relevant to ego dissolution (psychedelics; Timmermann is an author) and to any self-consciousness study. A planted check of the conjunction null (could a real shared core have been detected?) would fit our null-audit style.
+
+### A witness of nonclassical information integration in artificial and living systems
+
+Faccio D (2026). *arXiv 2612.37608 (quant-ph)*. [doi:10.48550/arXiv.2612.37608](https://doi.org/10.48550/arXiv.2612.37608). Preprint, full text, **useful**.
+
+- **Question:** Can a system integrate information in a way that no classical system with the same local resources could, and can this be shown without reconstructing the full dynamics?
+- **Idea tested:** An experimentally measurable integrated-information quantity, inspired by IIT 2.0, with a classical upper bound that does not depend on network size or wiring; a measured value above the bound would rule out every classical model with that local dimension.
+- **Data and method:** Derivation of the bound (two bits for one bit per site), using the minimum over bipartitions. Test on four superconducting qubits on IBM Kingston (22 Dec 2026), comparing a ring with two disjoint pairs; 131,072 confirmation trials, simultaneous 95% bounds. Application to published dynamic-clamp recordings of two mutually inhibitory crab neurons (release versus escape regimes), binned at 50 ms.
+- **Results:** Isolating any single site gave more than two bits in both four-qubit networks; with two sites on each side of the cut, the disjoint pairs had an upper limit of 1.050 bits while the ring exceeded the two-bit classical bound across every bipartition. Both networks carried quantum information along every route, so quantum parts alone did not give nonclassical integration. In the crab neurons the measure separated the release and escape mechanisms, which produce similar activity patterns.
+- **Limits:** Single-author preprint; the author states the supplement was prepared largely with an AI system. The quantity is IIT-inspired (IIT 2.0 style), not IIT 4.0's Phi, and says nothing about consciousness itself. The neural part uses one pair of neurons and a one-bit coding choice; the author notes that allowing more states changes the bound.
+- **For us:** No new study. For phi_proxy, it is another example of a measurable integration quantity with a known ceiling: a planted-answer case where the true answer is fixed by a bound, not by a model. It also shows the need to state the local dimension before reading any integration number.
+- **Touches:** phi_proxy
 
 ### Alpha coherence is a network signature of cognitive recovery from disorders of consciousness
 
@@ -2908,7 +2920,19 @@ Muthukumaraswamy et al. (2013). *The Journal of Neuroscience 33:15171-15183*. [d
 - **For us:** Evidence grade B in the constraint ledger; every theory on the scorecard is checked against it.
 - **Touches:** constraint_ledger, C45
 
-## AI (8)
+## AI (10)
+
+### Assessing consciousness during text processing: Neural correlates of the J-space in large language models
+
+Orhan P, Bonnasse-Gahot L, Jeantin L, Thual A, Thirion B, Cohen L, Naccache L, Dehaene S (2026). *arXiv 2612.38943*. [doi:10.48550/arXiv.2612.38943](https://doi.org/10.48550/arXiv.2612.38943). Preprint, full text, **core**.
+
+- **Question:** Does the J-space of a language model (the subframe of reportable content found by the Jacobian lens) predict activity in the brain network that global workspace theory ties to conscious access, beyond ordinary language features?
+- **Idea tested:** If the J-space is an analogue of the global neuronal workspace, its contents should predict fronto-parietal and precuneus activity during story comprehension over and above sensory, lexical, syntactic and semantic features, and more so in more capable models.
+- **Data and method:** J-space of Qwen3.6-27B (25 Jacobian-lens vectors, middle layers) extracted on the story transcripts. Searchlight representational similarity analysis with one free parameter per feature set, cross-validated across runs over four folds. Data: Cephalonauts One (3 people, about 30 hours of a French podcast each in fMRI) and Deniz et al. 2019 (9 people who heard and read the same 11 English stories). Controls: auditory, visual, phonological, lexical, syntactic and semantic features, and a mismatch control using another run's LLM features (23 cyclic shifts). Comparison of the J-spaces of 24 LLMs from eight families, 2021-2026.
+- **Results:** Beyond the control features, LLM features predicted an additional 14% of the noise ceiling. J-space and the rest of the model shared 9.3%; the J-space added 2.9% on average (max 6.0% in the precuneus), above the mismatch control (p 0.042). Uniquely J-space-predicted regions: angular gyrus, superior frontal gyrus, precuneus and parahippocampal cortex (4.1-6.0% of noise ceiling), with smaller unique parts in thalamus, hippocampus and cerebellum (0.6-2.0%). Listening and reading maps of the unique J-space gain correlated at r 0.94. Each model's own J-space unique contribution stayed at 1.8-5.4% of noise ceiling and did not follow benchmarks (Spearman rho -0.24 with MMLU, -0.28 with the J-lens score, 23 models); the part of each model's J-space not explained by Qwen3.6-27B's residual tracked expert knowledge (rho 0.93).
+- **Limits:** Preprint. Purely correlational, as the authors say. No conscious-versus-unconscious contrast: the stories were attended throughout, so the result shows J-space content maps onto associative, default-mode-like cortex during comprehension, not that it marks conscious access. The unique J-space gain is small (2.9% of noise ceiling) and the mismatch test is p 0.042 with 23 shifts. The control for 'J-space' is the rest of the same model, not a random subframe of matched size. The model comparison result the abstract leads with holds only for the part measured against one reference model.
+- **For us:** A trivial-signal baseline in the spirit of AI4: does a random sparse subframe of the same size from the same middle layers, or the top principal components there, predict the same regions as well as the J-space? If yes, the result reflects depth in the network, not reportability. The Deniz et al. 2019 listening/reading set is the obvious target (its access terms and the J-lens code's availability are still to check; Cephalonauts One access is unchecked). For AI1, it is the first brain-side evidence for the Gurnee workspace analogy, but it borrows the GNW network from comprehension, not from an awareness contrast, so it does not raise the human validation status of the marker. See IDEAS (2026-12-24).
+- **Touches:** AI1, AI4, gurnee-2026-jacobian-lens-workspace
 
 ### Identifying indicators of consciousness in AI systems
 
@@ -2979,6 +3003,18 @@ van Rooyen P (2026). *arXiv 2609.22300*. [doi:10.48550/arXiv.2609.22300](https:/
 - **Limits:** Single author; method proposal.
 - **For us:** Its held-out log-score idea matches how we compare theories; context.
 - **Touches:** AI, theory_scorecard
+
+### Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate
+
+Immertreu M, Schilling A, Kinfe T, Krauss P (2026). *arXiv 2612.37772*. [doi:10.48550/arXiv.2612.37772](https://doi.org/10.48550/arXiv.2612.37772). Preprint, full text, **context**.
+
+- **Question:** Do model-free reinforcement-learning agents trained under a homeostatic reward develop internal states that combine body condition with a memory of the world, and do those states cause behaviour?
+- **Idea tested:** Probe and edit the recurrent state of survival agents to see whether it encodes body state, position, recent path and out-of-view resources, and whether need shapes what is remembered.
+- **Data and method:** 64-unit LSTM agents trained with PPO in Neural MMO (multi-agent survival grid world) under a homeostatic reward; linear probes with positive controls and floors; edits to the recurrent state (removing or rotating the encoded path, weakening a remembered water source, patching perceived thirst); five seeds for main results.
+- **Results:** The state encoded bodily condition, position, recent path and out-of-view resources. The code for the recent path peaked after 100-300 updates and lost 24-68% of its peak by update 2,000. Removing the encoded path disrupted forward movement, and rotating it redirected movement. Patching thirst 12 steps before a return trip made agents reach their main water sooner: 52-85% had reached it 4 steps after the unpatched turn, against 9-17% unpatched.
+- **Limits:** Preprint; small agents in a grid world, by design. Probes are mostly linear. No claim about awareness.
+- **For us:** Context for the AI2 self-model line (closed): a worked example of causal edits on an agent's recurrent state with probe floors and positive controls, the standard a learned self-model claim would need.
+- **Touches:** AI2
 
 ### From cacophony to hierarchy: a principled framework for assessing AI consciousness
 

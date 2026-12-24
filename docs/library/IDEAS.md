@@ -143,3 +143,12 @@ Source: arXiv:2609.33366 (doi:10.48550/arXiv.2609.33366, full text read). Their 
 - **What is untested.** Whether a posterior-gamma "experience vs no experience" marker survives when feeling-awake reports are removed, i.e. whether it tracks having an experience or partly tracks thought-like content and lighter sleep.
 - **Open data.** DREAM packages, if they carry the awake/asleep question (to check per package). The Wisconsin data may overlap the DREAM Tononi set, which is in our exposed tier, so this would not be an independent test.
 - **Bears on a current study.** No running study. #42 is unchanged, because its frozen spectral baseline already includes 20-50 Hz power. Add as a pre-named secondary check in any later DREAM prereg.
+
+## Added 2026-12-24 (paper watch)
+
+### A random-subspace baseline for "the J-space maps onto the workspace network" (bears on AI4 and AI1)
+
+- **Source.** Orhan, ... Cohen, Naccache, Dehaene 2026, arXiv 2612.38943 (full text; preprint). The J-space of Qwen3.6-27B added 2.9% of the noise ceiling beyond the rest of the model (max 6.0%, precuneus) in story fMRI, uniquely in angular gyrus, superior frontal gyrus, precuneus and parahippocampal cortex. The only null was a mismatch with another run's features (23 shifts, p 0.042).
+- **What is untested.** Whether a random sparse subframe of the same size (25 vectors) from the same middle layers, or the top principal components there, predicts the same regions as well. If it does, the map reflects depth in the network, not reportability. Also untested: whether the regions carry an aware-versus-unaware difference at all in these data (no such contrast was run).
+- **Open data.** Deniz et al. 2019 listening/reading fMRI (access terms to check); an open-weight model. The J-lens code's availability is unchecked.
+- **Bears on a current study.** AI4 (workspace audit), as its first kill test if that track opens; it needs a sealed prereg first. For AI1, the paper does not raise the human validation status of the workspace marker, because the brain network was taken from comprehension, not from an awareness contrast.
