@@ -1,8 +1,8 @@
 # Open Mind library
 
-Generated from `library.json` on 2026-12-24. Do not edit by hand.
+Generated from `library.json` on 2026-12-26. Do not edit by hand.
 
-262 entries: 61 read in full, 201 from the abstract only. Every DOI was opened and its title and authors checked.
+263 entries: 62 read in full, 201 from the abstract only. Every DOI was opened and its title and authors checked.
 
 Relevance: **core** bears on a current study; **useful** may shape one; **context** is background.
 
@@ -889,7 +889,7 @@ Botvinick et al. (1998). *Nature 391:756-756*. [doi:10.1038/35784](https://doi.o
 - **For us:** Evidence grade B in the constraint ledger; every theory on the scorecard is checked against it.
 - **Touches:** constraint_ledger, C53
 
-## Measuring consciousness (121)
+## Measuring consciousness (122)
 
 ### Bifurcation dynamics in a shared network beyond sensory areas characterize conscious auditory perception independently of report
 
@@ -1821,6 +1821,17 @@ Laureys (2005). *Trends in Cognitive Sciences 9:556-559*. [doi:10.1016/j.tics.20
 - **Limits:** C20 shows some such patients are covertly aware. Rosanova 2018: TMS triggers sleep-like OFF-periods in UWS patients (N = 16) and never in awake controls (N = 20).
 - **For us:** Evidence grade A in the constraint ledger; every theory on the scorecard is checked against it.
 - **Touches:** constraint_ledger, C21
+
+### A large-scale computer-vision mapping of the geometric structures of stroboscopically-induced visual hallucinations
+
+Grove EJ, Hewitt T, Seth AK, Macpherson F, Crook J, Schwartzman DJ (2026). *PLoS ONE*. [doi:10.1371/journal.pone.0343853](https://doi.org/10.1371/journal.pone.0343853). Paper, full text, **context**.
+
+- **Question:** What geometric forms do people actually see under closed-eye flicker, and do Klüver's four form constants (lattice, cobweb, tunnel, spiral) cover them?
+- **Idea tested:** Let an unsupervised image pipeline group a very large set of drawings of flicker hallucinations without using any prior scheme, then compare the groups with Klüver's form constants and the retinocortical neural-field models built on them.
+- **Data and method:** 9,700 drawings made by attendees after Dreamachine sessions (a 2022 public installation with stroboscopic light and music, in London, Edinburgh, Belfast and Cardiff). Embeddings from a pretrained DINOv2 vision transformer, PCA then UMAP (n_neighbors 100), HDBSCAN (min_cluster_size 100, min_samples 22, chosen by DBCV, cluster count and share unclustered), then inductive thematic coding of clusters into Klüverian, non-Klüverian and non-geometric. Drawings are public at dreamachine.world/drawings (used under licence from Collective Act); code at github.com/ejgrove/dreamachine_clustering.
+- **Results:** 15 clusters. Simple geometric content (Klüverian plus non-Klüverian) made up 50.8% of all drawings and 85.9% of the clustered subset. Six Klüverian clusters held 3,966 drawings (40.9%), and all four form constants appeared; the largest cluster was radial lines and rotationally symmetric patterns (1,377, 14.2%). Recurring non-Klüverian forms included concentric squares, crosses and hyperbolic patterns. Three non-geometric clusters held 8.3%. Cluster make-up was broadly similar across sites (Cramér's V 0.070).
+- **Limits:** Drawings are not labelled by session type: 16.4% of attendees had a no-flicker session (Deep Listening) instead, so some drawings are not of flicker hallucinations. No link between a drawing and the flicker frequency or brightness, so no parameter-to-experience inference; the authors call it exploratory. Drawings are retrospective and depend on drawing skill; social influence between attendees is not ruled out. Cluster labels come from qualitative coding of an unsupervised solution picked among several.
+- **For us:** No current study uses it. It is one of the few large open phenomenology datasets: if we ever test a theory's prediction about the structure of experience (neural-field models predict which geometries flicker can produce), this archive and pipeline are where to start. Any reuse would first need a check that clusters track content, not drawing style or pastel colour, for example by clustering on grey-scale edge maps and comparing.
 
 ### A multimodal investigation of perceptual awareness in Alzheimer's disease
 
